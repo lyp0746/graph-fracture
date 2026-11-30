@@ -1,0 +1,29 @@
+# License
+
+本仓库包含两类内容，分别适用不同许可：
+
+## 1) 书稿与文档（内容）
+
+《裂图》正文（`source/`）、总册（`MASTER.md`）、索引（`analysis/INDEX-BOOK.md`）、
+读数与推导（`analysis/*.md`、`data/derived/*.md`）与图（`source/fig*.svg`）
+采用 **知识共享署名 4.0 国际（CC BY 4.0）** 许可。
+
+你可以自由地共享与改编这些内容，用于任何目的（包括商业用途），但须：
+
+- **署名**——注明原作者（李毅芃）与出处；
+- **标注修改**——若作出改动，须说明。
+
+许可证全文见 <https://creativecommons.org/licenses/by/4.0/legalcode>，
+中文摘要见 <https://creativecommons.org/licenses/by/4.0/deed.zh>。
+
+推荐引用格式：
+
+> 李毅芃. 《裂图：切开之后，那道缝自己会怎样》. 2026-11-28. CC BY 4.0.
+
+## 2) 代码（构建与分析脚本）
+
+`analysis/*.py`、`build_markdown.py`、`scripts/*.sh` 等**软件代码**采用 **MIT 许可**，见 `LICENSE-MIT`。
+
+## 关联
+
+本书与《粗码》互为背景、各自独立授权（同为 CC BY 4.0）。

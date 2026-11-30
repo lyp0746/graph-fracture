@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="430" viewBox="0 0 720 430">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:"Noto Serif SC",serif;fill:#222}.lab{font-size:12px}.ttl{font-size:15px;font-weight:600}.sp{font-size:11.5px}.ax{stroke:#888}.g{stroke:#eee}</style>
+<text class="ttl" x="20" y="26">图 B.2　钱是摊的：前 10% 的调用只占 24% 的支出</text>
+<line class="g" x1="78" y1="340.0" x2="548" y2="340.0"/>
+<text class="lab" x="70" y="344.0" text-anchor="end">0</text>
+<line class="g" x1="78" y1="272.5" x2="548" y2="272.5"/>
+<text class="lab" x="70" y="276.5" text-anchor="end">25%</text>
+<line class="g" x1="78" y1="205.0" x2="548" y2="205.0"/>
+<text class="lab" x="70" y="209.0" text-anchor="end">50%</text>
+<line class="g" x1="78" y1="137.5" x2="548" y2="137.5"/>
+<text class="lab" x="70" y="141.5" text-anchor="end">75%</text>
+<line class="g" x1="78" y1="70.0" x2="548" y2="70.0"/>
+<text class="lab" x="70" y="74.0" text-anchor="end">100%</text>
+<text class="lab" x="78.0" y="356" text-anchor="middle">0</text>
+<text class="lab" x="195.5" y="356" text-anchor="middle">25%</text>
+<text class="lab" x="313.0" y="356" text-anchor="middle">50%</text>
+<text class="lab" x="430.5" y="356" text-anchor="middle">75%</text>
+<text class="lab" x="548.0" y="356" text-anchor="middle">100%</text>
+<line class="ax" x1="78" y1="340" x2="548" y2="340"/>
+<line class="ax" x1="78" y1="70" x2="78" y2="340"/>
+<text class="lab" x="313" y="378" text-anchor="middle">按支出排序的调用（累积份额）</text>
+<text class="lab" transform="translate(32,205) rotate(-90)" text-anchor="middle">支出（累积份额）</text>
+<line x1="78.0" y1="340.0" x2="548.0" y2="70.0" stroke="#bbb" stroke-dasharray="4 3"/>
+<path d="M85.8,316.1 L93.6,306.4 L101.5,297.8 L109.3,289.9 L117.1,282.5 L124.9,275.3 L132.8,268.3 L140.6,261.6 L148.4,255.1 L156.2,248.7 L164.1,242.5 L171.9,236.4 L179.7,230.5 L187.5,224.6 L195.4,218.9 L203.2,213.3 L211.0,207.8 L218.8,202.5 L226.7,197.2 L234.5,192.1 L242.3,187.1 L250.1,182.2 L258.0,177.3 L265.8,172.6 L273.6,168.0 L281.4,163.5 L289.3,159.1 L297.1,154.8 L304.9,150.6 L312.7,146.5 L320.6,142.5 L328.4,138.5 L336.2,134.7 L344.0,131.0 L351.9,127.3 L359.7,123.8 L367.5,120.3 L375.3,117.0 L383.2,113.7 L391.0,110.6 L398.8,107.5 L406.6,104.5 L414.5,101.6 L422.3,98.9 L430.1,96.2 L437.9,93.6 L445.8,91.1 L453.6,88.7 L461.4,86.4 L469.2,84.2 L477.1,82.1 L484.9,80.1 L492.7,78.3 L500.5,76.5 L508.4,74.9 L516.2,73.4 L524.0,72.1 L531.8,71.0 L539.7,70.2 L547.5,70.0" fill="none" stroke="#1f618d" stroke-width="2.2"/>
+<text class="sp" x="125.0" y="267.2" fill="#1f618d">前 10% → 24.0%</text>
+<text class="sp" x="82.7" y="312.8" fill="#1f618d">前 1% → 7.1%</text>
+<text class="sp" x="582" y="111" text-anchor="end" fill="#555">支出</text>
+<text class="sp" x="582" y="126" text-anchor="end" fill="#888">前 10%</text>
+<rect x="590" y="96" width="36.0" height="22" fill="#1f618d" opacity="0.8"/>
+<text class="sp" x="632.0" y="112" fill="#333">24.0%</text>
+<text class="sp" x="582" y="185" text-anchor="end" fill="#555">工具失败</text>
+<text class="sp" x="582" y="200" text-anchor="end" fill="#888">最差 6 会话</text>
+<rect x="590" y="170" width="34.8" height="22" fill="#1f618d" opacity="0.8"/>
+<text class="sp" x="630.8" y="186" fill="#333">23.2%</text>
+<text class="sp" x="582" y="259" text-anchor="end" fill="#555">断供</text>
+<text class="sp" x="582" y="274" text-anchor="end" fill="#888">最重 6 会话</text>
+<rect x="590" y="244" width="84.8" height="22" fill="#b03a2e" opacity="0.8"/>
+<text class="sp" x="680.8" y="260" fill="#333">56.5%</text>
+<text class="sp" x="78" y="404" fill="#666">同一本账：支出按调用摊开，断供按会话聚团——三个分布，三种形状。</text>
+</svg>

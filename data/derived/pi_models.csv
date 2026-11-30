@@ -1,0 +1,3 @@
+﻿model,sessions,calls,tok_in,tok_out,tok_cache_r,tok_cache_w,cost,req_err,cache_ratio
+deepseek-flash,67,30386,33182428,24065629,11679561215,0,363.036168,317,0.9972
+deepseek-v4-flash,1,308,174583,244806,65029248,0,4.614964,0,0.9973

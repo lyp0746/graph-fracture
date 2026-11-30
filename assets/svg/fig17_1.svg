@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="470" viewBox="0 0 780 470">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:"Noto Serif SC",serif;fill:#222}.lab{font-size:12px}.ttl{font-size:15px;font-weight:600}.sp{font-size:11.5px}.ax{stroke:#888}.g{stroke:#eee}</style>
+<text class="ttl" x="20" y="26">图 17.1　三种省法，三种下一轮</text>
+<text class="lab" x="24" y="84">内部加固</text>
+<text class="sp" x="24" y="102" fill="#666">省：跨块边的建设费</text>
+<text class="sp" x="24" y="118" fill="#b03a2e">付：应力留在原缝</text>
+<rect x="210" y="74" width="54" height="40" rx="4" fill="#eef3f7" stroke="#c9d6df"/>
+<rect x="290" y="74" width="54" height="40" rx="4" fill="#eef3f7" stroke="#c9d6df"/>
+<line x1="264" y1="84.0" x2="274.0" y2="84.0" stroke="#b03a2e" stroke-width="1.8"/>
+<line x1="280.0" y1="84.0" x2="290" y2="84.0" stroke="#b03a2e" stroke-width="1.8"/>
+<line x1="264" y1="94.0" x2="290" y2="94.0" stroke="#9fb6c6" stroke-width="1.4"/>
+<line x1="264" y1="104.0" x2="290" y2="104.0" stroke="#9fb6c6" stroke-width="1.4"/>
+<line x1="358" y1="94" x2="398" y2="94" stroke="#9a9a9a"/>
+<path d="M398,94 l-7,-4 l0,8 z" fill="#9a9a9a"/>
+<rect x="412" y="74" width="54" height="40" rx="4" fill="#eef3f7" stroke="#c9d6df"/>
+<rect x="492" y="74" width="54" height="40" rx="4" fill="#eef3f7" stroke="#c9d6df"/>
+<line x1="466" y1="84.0" x2="476.0" y2="84.0" stroke="#b03a2e" stroke-width="1.8"/>
+<line x1="482.0" y1="84.0" x2="492" y2="84.0" stroke="#b03a2e" stroke-width="1.8"/>
+<line x1="466" y1="94.0" x2="492" y2="94.0" stroke="#9fb6c6" stroke-width="1.4"/>
+<line x1="466" y1="104.0" x2="492" y2="104.0" stroke="#9fb6c6" stroke-width="1.4"/>
+<text class="sp" x="210" y="130" fill="#999">第 1 轮</text>
+<text class="sp" x="412" y="130" fill="#999">第 24 轮</text>
+<text class="sp" x="552" y="88" fill="#8c3b2e">复发 92.8%（接缝臂 17.4%）</text>
+<text class="sp" x="552" y="106" fill="#666">断点 24 轮只搬过 1 处</text>
+<text class="lab" x="24" y="200">hub 重连</text>
+<text class="sp" x="24" y="218" fill="#666">省：重构路由的协调</text>
+<text class="sp" x="24" y="234" fill="#b03a2e">付：新边自己成断口</text>
+<rect x="210" y="190" width="54" height="40" rx="4" fill="#eef3f7" stroke="#c9d6df"/>
+<rect x="290" y="190" width="54" height="40" rx="4" fill="#eef3f7" stroke="#c9d6df"/>
+<line x1="264" y1="200.0" x2="274.0" y2="200.0" stroke="#b03a2e" stroke-width="1.8"/>
+<line x1="280.0" y1="200.0" x2="290" y2="200.0" stroke="#b03a2e" stroke-width="1.8"/>
+<line x1="264" y1="210.0" x2="290" y2="210.0" stroke="#9fb6c6" stroke-width="1.4"/>
+<line x1="264" y1="220.0" x2="290" y2="220.0" stroke="#9fb6c6" stroke-width="1.4"/>
+<line x1="358" y1="210" x2="398" y2="210" stroke="#9a9a9a"/>
+<path d="M398,210 l-7,-4 l0,8 z" fill="#9a9a9a"/>
+<rect x="412" y="190" width="54" height="40" rx="4" fill="#eef3f7" stroke="#c9d6df"/>
+<rect x="492" y="190" width="54" height="40" rx="4" fill="#eef3f7" stroke="#c9d6df"/>
+<line x1="466" y1="200.0" x2="476.0" y2="200.0" stroke="#b03a2e" stroke-width="1.8"/>
+<line x1="482.0" y1="200.0" x2="492" y2="200.0" stroke="#b03a2e" stroke-width="1.8"/>
+<line x1="466" y1="210.0" x2="492" y2="210.0" stroke="#9fb6c6" stroke-width="1.4"/>
+<line x1="466" y1="220.0" x2="492" y2="220.0" stroke="#9fb6c6" stroke-width="1.4"/>
+<path d="M466,192 Q479.0,164 492,192" fill="none" stroke="#b03a2e" stroke-width="2.2"/>
+<text class="sp" x="210" y="246" fill="#999">第 1 轮</text>
+<text class="sp" x="412" y="246" fill="#999">第 24 轮</text>
+<text class="sp" x="552" y="204" fill="#8c3b2e">12/12 新边成最大介数</text>
+<text class="sp" x="552" y="222" fill="#666">新断口 1.569×，独吞 38.8%</text>
+<text class="lab" x="24" y="316">集中加宽</text>
+<text class="sp" x="24" y="334" fill="#666">省：多点协调</text>
+<text class="sp" x="24" y="350" fill="#b03a2e">付：4.14× 封顶</text>
+<rect x="210" y="306" width="54" height="40" rx="4" fill="#eef3f7" stroke="#c9d6df"/>
+<rect x="290" y="306" width="54" height="40" rx="4" fill="#eef3f7" stroke="#c9d6df"/>
+<line x1="264" y1="311.7" x2="274.0" y2="311.7" stroke="#b03a2e" stroke-width="1.8"/>
+<line x1="280.0" y1="311.7" x2="290" y2="311.7" stroke="#b03a2e" stroke-width="1.8"/>
+<line x1="264" y1="317.4" x2="290" y2="317.4" stroke="#9fb6c6" stroke-width="1.4"/>
+<line x1="264" y1="323.1" x2="290" y2="323.1" stroke="#9fb6c6" stroke-width="1.4"/>
+<line x1="264" y1="328.9" x2="290" y2="328.9" stroke="#9fb6c6" stroke-width="1.4"/>
+<line x1="264" y1="334.6" x2="290" y2="334.6" stroke="#9fb6c6" stroke-width="1.4"/>
+<line x1="264" y1="340.3" x2="290" y2="340.3" stroke="#9fb6c6" stroke-width="1.4"/>
+<line x1="358" y1="326" x2="398" y2="326" stroke="#9a9a9a"/>
+<path d="M398,326 l-7,-4 l0,8 z" fill="#9a9a9a"/>
+<rect x="412" y="306" width="54" height="40" rx="4" fill="#eef3f7" stroke="#c9d6df"/>
+<rect x="492" y="306" width="54" height="40" rx="4" fill="#eef3f7" stroke="#c9d6df"/>
+<line x1="466" y1="316.0" x2="476.0" y2="316.0" stroke="#b03a2e" stroke-width="1.8"/>
+<line x1="482.0" y1="316.0" x2="492" y2="316.0" stroke="#b03a2e" stroke-width="1.8"/>
+<line x1="466" y1="326.0" x2="492" y2="326.0" stroke="#9fb6c6" stroke-width="4.2"/>
+<line x1="466" y1="336.0" x2="492" y2="336.0" stroke="#9fb6c6" stroke-width="4.2"/>
+<text class="sp" x="210" y="362" fill="#999">第 1 轮</text>
+<text class="sp" x="412" y="362" fill="#999">第 24 轮</text>
+<text class="sp" x="552" y="320" fill="#8c3b2e">6 条桥加宽：3.08×</text>
+<text class="sp" x="552" y="338" fill="#666">摊到 54 条：7.83×；无穷宽：4.14×</text>
+<text class="lab" x="24" y="424" fill="#666">三种省法省的不是钱，是同一样东西：一次跨格的谈判——内部加固不必问对面，hub 只连两个最大的点，集中加宽不必协调五十四处。</text>
+<text class="lab" x="24" y="448" fill="#666">而第 15 章说，这本书里没有一个跨格签名的人（0/68）。省下来的那一刀，正好落在没有人负责的那一格上。</text>
+</svg>

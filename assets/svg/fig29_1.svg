@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:"Noto Serif SC",serif;fill:#222}.lab{font-size:12px}.ttl{font-size:15px;font-weight:600}.sp{font-size:11.5px}.ax{stroke:#888}.g{stroke:#eee}</style>
+<text class="ttl" x="20" y="26">图 29.1　三条 A 级，一百二十三条别的</text>
+<rect x="104.0" y="74.0" width="60.0" height="13" fill="#1f618d"/>
+<rect x="164.0" y="74.0" width="240.0" height="13" fill="#c9c9c9"/>
+<rect x="404.0" y="74.0" width="30.0" height="13" fill="#b03a2e"/>
+<text class="lab" x="98" y="85" text-anchor="end">分期</text>
+<text class="sp" x="440" y="85" fill="#888">11</text>
+<text class="sp" x="460" y="85" fill="#1f618d">A2</text>
+<rect x="104.0" y="93.0" width="33.0" height="13" fill="#1f618d"/>
+<rect x="137.0" y="93.0" width="231.0" height="13" fill="#c9c9c9"/>
+<rect x="368.0" y="93.0" width="66.0" height="13" fill="#b03a2e"/>
+<text class="lab" x="98" y="104" text-anchor="end">两层</text>
+<text class="sp" x="440" y="104" fill="#888">10</text>
+<text class="sp" x="460" y="104" fill="#1f618d">A1</text>
+<rect x="104.0" y="112.0" width="220.0" height="13" fill="#c9c9c9"/>
+<rect x="324.0" y="112.0" width="110.0" height="13" fill="#b03a2e"/>
+<text class="lab" x="98" y="123" text-anchor="end">同构</text>
+<text class="sp" x="440" y="123" fill="#888">9</text>
+<rect x="104.0" y="131.0" width="220.0" height="13" fill="#c9c9c9"/>
+<rect x="324.0" y="131.0" width="110.0" height="13" fill="#b03a2e"/>
+<text class="lab" x="98" y="142" text-anchor="end">术语</text>
+<text class="sp" x="440" y="142" fill="#888">9</text>
+<rect x="104.0" y="150.0" width="188.6" height="13" fill="#c9c9c9"/>
+<rect x="292.6" y="150.0" width="141.4" height="13" fill="#b03a2e"/>
+<text class="lab" x="98" y="161" text-anchor="end">优化</text>
+<text class="sp" x="440" y="161" fill="#888">7</text>
+<rect x="104.0" y="169.0" width="188.6" height="13" fill="#c9c9c9"/>
+<rect x="292.6" y="169.0" width="141.4" height="13" fill="#b03a2e"/>
+<text class="lab" x="98" y="180" text-anchor="end">残余</text>
+<text class="sp" x="440" y="180" fill="#888">7</text>
+<rect x="104.0" y="188.0" width="183.3" height="13" fill="#c9c9c9"/>
+<rect x="287.3" y="188.0" width="146.7" height="13" fill="#b03a2e"/>
+<text class="lab" x="98" y="199" text-anchor="end">领域</text>
+<text class="sp" x="440" y="199" fill="#888">9</text>
+<rect x="104.0" y="207.0" width="165.0" height="13" fill="#c9c9c9"/>
+<rect x="269.0" y="207.0" width="165.0" height="13" fill="#b03a2e"/>
+<text class="lab" x="98" y="218" text-anchor="end">对账</text>
+<text class="sp" x="440" y="218" fill="#888">6</text>
+<rect x="104.0" y="226.0" width="165.0" height="13" fill="#c9c9c9"/>
+<rect x="269.0" y="226.0" width="165.0" height="13" fill="#b03a2e"/>
+<text class="lab" x="98" y="237" text-anchor="end">接缝</text>
+<text class="sp" x="440" y="237" fill="#888">10</text>
+<rect x="104.0" y="245.0" width="165.0" height="13" fill="#c9c9c9"/>
+<rect x="269.0" y="245.0" width="165.0" height="13" fill="#b03a2e"/>
+<text class="lab" x="98" y="256" text-anchor="end">锚点</text>
+<text class="sp" x="440" y="256" fill="#888">10</text>
+<rect x="104.0" y="264.0" width="146.7" height="13" fill="#c9c9c9"/>
+<rect x="250.7" y="264.0" width="183.3" height="13" fill="#b03a2e"/>
+<text class="lab" x="98" y="275" text-anchor="end">官制</text>
+<text class="sp" x="440" y="275" fill="#888">9</text>
+<rect x="104.0" y="283.0" width="141.4" height="13" fill="#c9c9c9"/>
+<rect x="245.4" y="283.0" width="188.6" height="13" fill="#b03a2e"/>
+<text class="lab" x="98" y="294" text-anchor="end">容量</text>
+<text class="sp" x="440" y="294" fill="#888">7</text>
+<rect x="104.0" y="302.0" width="141.4" height="13" fill="#c9c9c9"/>
+<rect x="245.4" y="302.0" width="188.6" height="13" fill="#b03a2e"/>
+<text class="lab" x="98" y="313" text-anchor="end">生态</text>
+<text class="sp" x="440" y="313" fill="#888">7</text>
+<rect x="104.0" y="321.0" width="330.0" height="13" fill="#b03a2e"/>
+<text class="lab" x="98" y="332" text-anchor="end">下限</text>
+<text class="sp" x="440" y="332" fill="#888">10</text>
+<rect x="104.0" y="340.0" width="330.0" height="13" fill="#b03a2e"/>
+<text class="lab" x="98" y="351" text-anchor="end">驿道</text>
+<text class="sp" x="440" y="351" fill="#888">5</text>
+<text class="lab" x="104" y="66" fill="#666">十五篇论文（条数在右侧，长度归一为 100%）</text>
+<rect x="560" y="54" width="14" height="10" fill="#1f618d"/>
+<text class="lab" x="579" y="63">A</text>
+<rect x="612" y="54" width="14" height="10" fill="#c9c9c9"/>
+<text class="lab" x="631" y="63">B</text>
+<rect x="664" y="54" width="14" height="10" fill="#b03a2e"/>
+<text class="lab" x="683" y="63">C</text>
+<text class="lab" x="556" y="109" text-anchor="end">命题</text>
+<rect x="562" y="96.0" width="150" height="18" fill="#f3f3f3"/>
+<rect x="562" y="96.0" width="63.6" height="18" fill="#b03a2e"/>
+<text class="sp" x="718" y="109">C 39/92</text>
+<text class="sp" x="718" y="122">A 3</text>
+<text class="lab" x="556" y="143" text-anchor="end">制度</text>
+<rect x="562" y="130.0" width="150" height="18" fill="#f3f3f3"/>
+<rect x="562" y="130.0" width="107.1" height="18" fill="#b03a2e"/>
+<text class="sp" x="718" y="143">C 10/14</text>
+<text class="sp" x="718" y="156">A 0</text>
+<text class="lab" x="556" y="177" text-anchor="end">共同体</text>
+<rect x="562" y="164.0" width="150" height="18" fill="#f3f3f3"/>
+<rect x="562" y="164.0" width="86.8" height="18" fill="#b03a2e"/>
+<text class="sp" x="718" y="177">C 11/19</text>
+<text class="sp" x="718" y="190">A 0</text>
+<text class="lab" x="556" y="211" text-anchor="end">谱系</text>
+<rect x="562" y="198.0" width="150" height="18" fill="#f3f3f3"/>
+<rect x="562" y="198.0" width="0.0" height="18" fill="#b03a2e"/>
+<text class="sp" x="718" y="211">C 0/1</text>
+<text class="sp" x="718" y="224">A 0</text>
+<text class="lab" x="556" y="242" fill="#666">按落点分层：C 占比</text>
+<text class="lab" x="556" y="281" text-anchor="end">全 126 条</text>
+<rect x="562.0" y="268.0" width="3.6" height="18" fill="#1f618d"/>
+<rect x="565.6" y="268.0" width="75.0" height="18" fill="#c9c9c9"/>
+<rect x="640.6" y="268.0" width="71.4" height="18" fill="#b03a2e"/>
+<text class="sp" x="718" y="281">2.4% A</text>
+<text class="lab" x="24" y="398" fill="#666">左：A 级只出现在两篇——分期 2 条、两层 1 条；下限 10 条、驿道 5 条全 C。</text>
+<text class="lab" x="24" y="422" fill="#666">右：命题层 A 3/92（3.3%）；制度层 0/14、共同体层 0/19。</text>
+<text class="lab" x="24" y="446" fill="#666">3/126 = 2.38%。A 级要求官方可复现的记录，制度与共同体层没有这种记录。</text>
+</svg>

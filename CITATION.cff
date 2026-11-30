@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. 若使用本作，请按下述格式引用。本文件对应 2026-11-30 稿；尚未申请 DOI。"
+type: book
+title: "裂图：切开之后，那道缝自己会怎样 / Graph Fracture: What the Seam Does After the Cut"
+abstract: >-
+  与姊妹篇互为背景，不是续集、不是上下篇。姊妹篇问「码能切多细」，《裂图》问「切完之后那道缝自己会怎样」。
+  公理是两本账：体积账（实际往来）对割边账（能被计入的部分），裂就是两本账对不上的地方。
+  主量是接缝负载 L = Vol/Cap、谱隙 λ₂、孤岛数 K_island。全书八部分三十九章、四十五图、两段表号（底稿 0—45 ＋ 印张 46—106）；印刷版 728 页、阅读版 1,031 页；
+  会师在两本书的判据上：k ≤ 2√c（阈值 100 格中 6/6 充要，计数是下界 0/100 低估）。
+  所有读数标 A/B/C 三级，结论强度不超过证据强度；末章列出五种零、十八份勘误与八处自曝。
+authors:
+  - family-names: "李"
+    given-names: "毅芃"
+    alias: "Li Yipeng"
+    email: "1610369302@qq.com"
+    affiliation: "独立研究者 / Independent Researcher"
+date-released: "2026-11-30"
+version: "2026-11-30"
+license: CC-BY-4.0
+keywords:
+  - "裂图"
+  - "接缝"
+  - "两本账"
+  - "谱隙"
+  - "孤岛数"
+  - "证据等级"
+  - "可证伪"
+references:
+  - type: book
+    title: "粗码：为什么越省力分得越粗，而核实为何总是追不上 / Coarse Codes: How Saving Effort Reshapes Resolution, and Why Verification Trails Behind"
+    authors:
+      - family-names: "李"
+        given-names: "毅芃"
+    date-released: "2026-11-24"
+    version: "2026-11-24"
+    doi: "10.5281/zenodo.24535619"
+    notes: "姊妹篇（互为背景，非续篇、非镜像）。"

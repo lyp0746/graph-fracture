@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="260" viewBox="0 0 680 260">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:"Noto Serif SC",serif;fill:#222}.lab{font-size:12px}.ttl{font-size:15px;font-weight:600}</style>
+<text class="ttl" x="60" y="28">图 2.1　三十道接缝：按类型与可测性</text>
+<rect x="60.0" y="54" width="255.7" height="46" fill="#b03a2e" opacity="0.85"/>
+<text class="lab" x="187.8" y="82" text-anchor="middle" fill="#fff" font-weight="600">13</text>
+<text class="lab" x="187.8" y="118" text-anchor="middle">接口缺失</text>
+<rect x="315.7" y="54" width="157.3" height="46" fill="#b9770e" opacity="0.85"/>
+<text class="lab" x="394.3" y="82" text-anchor="middle" fill="#fff" font-weight="600">8</text>
+<text class="lab" x="394.3" y="118" text-anchor="middle">记账冲突</text>
+<rect x="473.0" y="54" width="98.3" height="46" fill="#1f618d" opacity="0.85"/>
+<text class="lab" x="522.2" y="82" text-anchor="middle" fill="#fff" font-weight="600">5</text>
+<text class="lab" x="522.2" y="118" text-anchor="middle">定理边界</text>
+<rect x="571.3" y="54" width="78.7" height="46" fill="#7d8b8f" opacity="0.85"/>
+<text class="lab" x="610.7" y="82" text-anchor="middle" fill="#fff" font-weight="600">4</text>
+<text class="lab" x="610.7" y="118" text-anchor="middle">逻辑矛盾</text>
+<text class="lab" x="60" y="154" fill="#666">按可测性：直接 4　间接 12　不可测 14（同一批三十条）</text>
+<rect x="60.0" y="178" width="78.7" height="26" fill="#117a65" opacity="0.7"/>
+<text class="lab" x="99.3" y="196" text-anchor="middle" fill="#fff">4</text>
+<text class="lab" x="99.3" y="222" text-anchor="middle">直接</text>
+<rect x="138.7" y="178" width="236.0" height="26" fill="#1f618d" opacity="0.7"/>
+<text class="lab" x="256.7" y="196" text-anchor="middle" fill="#fff">12</text>
+<text class="lab" x="256.7" y="222" text-anchor="middle">间接</text>
+<rect x="374.7" y="178" width="275.3" height="26" fill="#b03a2e" opacity="0.7"/>
+<text class="lab" x="512.3" y="196" text-anchor="middle" fill="#fff">14</text>
+<text class="lab" x="512.3" y="222" text-anchor="middle">不可测</text>
+</svg>

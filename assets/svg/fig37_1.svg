@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="470" viewBox="0 0 780 470">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:"Noto Serif SC",serif;fill:#222}.lab{font-size:12px}.ttl{font-size:15px;font-weight:600}.sp{font-size:11.5px}.ax{stroke:#888}.g{stroke:#eee}</style>
+<text class="ttl" x="20" y="26">图 37.1　两处能测的缺口：次序不可交换，缩点换单位</text>
+<text class="lab" x="24" y="86" fill="#666">12 个种子：先拆后补（实心）／先补后拆（空心）</text>
+<line class="g" x1="96" y1="332.1" x2="396" y2="332.1"/>
+<text class="lab" x="88" y="336.1" text-anchor="end" fill="#888">0.073</text>
+<line class="g" x1="96" y1="260.7" x2="396" y2="260.7"/>
+<text class="lab" x="88" y="264.7" text-anchor="end" fill="#888">0.075</text>
+<line class="g" x1="96" y1="189.3" x2="396" y2="189.3"/>
+<text class="lab" x="88" y="193.3" text-anchor="end" fill="#888">0.077</text>
+<line class="g" x1="96" y1="117.9" x2="396" y2="117.9"/>
+<text class="lab" x="88" y="121.9" text-anchor="end" fill="#888">0.079</text>
+<line x1="114" y1="208.9" x2="114" y2="230.0" stroke="#ccc"/>
+<circle cx="114" cy="208.9" r="3.6" fill="#1f618d"/>
+<circle cx="114" cy="230.0" r="3.4" fill="none" stroke="#b03a2e" stroke-width="1.6"/>
+<line x1="138" y1="278.9" x2="138" y2="306.1" stroke="#ccc"/>
+<circle cx="138" cy="278.9" r="3.6" fill="#1f618d"/>
+<circle cx="138" cy="306.1" r="3.4" fill="none" stroke="#b03a2e" stroke-width="1.6"/>
+<line x1="162" y1="144.3" x2="162" y2="180.0" stroke="#ccc"/>
+<circle cx="162" cy="144.3" r="3.6" fill="#1f618d"/>
+<circle cx="162" cy="180.0" r="3.4" fill="none" stroke="#b03a2e" stroke-width="1.6"/>
+<line x1="186" y1="177.9" x2="186" y2="219.3" stroke="#ccc"/>
+<circle cx="186" cy="177.9" r="3.6" fill="#1f618d"/>
+<circle cx="186" cy="219.3" r="3.4" fill="none" stroke="#b03a2e" stroke-width="1.6"/>
+<line x1="210" y1="210.4" x2="210" y2="260.7" stroke="#ccc"/>
+<circle cx="210" cy="210.4" r="3.6" fill="#1f618d"/>
+<circle cx="210" cy="260.7" r="3.4" fill="none" stroke="#b03a2e" stroke-width="1.6"/>
+<line x1="234" y1="299.3" x2="234" y2="312.1" stroke="#ccc"/>
+<circle cx="234" cy="299.3" r="3.6" fill="#1f618d"/>
+<circle cx="234" cy="312.1" r="3.4" fill="none" stroke="#b03a2e" stroke-width="1.6"/>
+<line x1="258" y1="215.4" x2="258" y2="257.5" stroke="#ccc"/>
+<circle cx="258" cy="215.4" r="3.6" fill="#1f618d"/>
+<circle cx="258" cy="257.5" r="3.4" fill="none" stroke="#b03a2e" stroke-width="1.6"/>
+<line x1="282" y1="227.5" x2="282" y2="256.1" stroke="#ccc"/>
+<circle cx="282" cy="227.5" r="3.6" fill="#1f618d"/>
+<circle cx="282" cy="256.1" r="3.4" fill="none" stroke="#b03a2e" stroke-width="1.6"/>
+<line x1="306" y1="276.1" x2="306" y2="300.4" stroke="#ccc"/>
+<circle cx="306" cy="276.1" r="3.6" fill="#1f618d"/>
+<circle cx="306" cy="300.4" r="3.4" fill="none" stroke="#b03a2e" stroke-width="1.6"/>
+<line x1="330" y1="182.9" x2="330" y2="212.1" stroke="#ccc"/>
+<circle cx="330" cy="182.9" r="3.6" fill="#1f618d"/>
+<circle cx="330" cy="212.1" r="3.4" fill="none" stroke="#b03a2e" stroke-width="1.6"/>
+<line x1="354" y1="227.1" x2="354" y2="255.7" stroke="#ccc"/>
+<circle cx="354" cy="227.1" r="3.6" fill="#1f618d"/>
+<circle cx="354" cy="255.7" r="3.4" fill="none" stroke="#b03a2e" stroke-width="1.6"/>
+<line x1="378" y1="243.2" x2="378" y2="288.2" stroke="#ccc"/>
+<circle cx="378" cy="243.2" r="3.6" fill="#1f618d"/>
+<circle cx="378" cy="288.2" r="3.4" fill="none" stroke="#b03a2e" stroke-width="1.6"/>
+<line class="ax" x1="96" y1="350" x2="396" y2="350"/>
+<line class="ax" x1="96" y1="100" x2="96" y2="350"/>
+<text class="lab" x="246" y="372" text-anchor="middle">种子（0—11）</text>
+<text class="lab" transform="translate(52,225) rotate(-90)" text-anchor="middle">λ₂</text>
+<text class="sp" x="392" y="102" text-anchor="end" fill="#1f618d">12/12 实心在上</text>
+<text class="lab" x="520" y="86" fill="#666">缩点：三个 λ₂，三种定义</text>
+<line class="g" x1="534.6" y1="104" x2="534.6" y2="330"/>
+<text class="lab" x="534.6" y="348" text-anchor="middle" fill="#888">0.076</text>
+<line class="g" x1="625.0" y1="104" x2="625.0" y2="330"/>
+<text class="lab" x="625.0" y="348" text-anchor="middle" fill="#888">1</text>
+<line class="g" x1="705.7" y1="104" x2="705.7" y2="330"/>
+<text class="lab" x="705.7" y="348" text-anchor="middle" fill="#888">10</text>
+<text class="lab" x="512" y="134" text-anchor="end">原图（240 点）</text>
+<rect x="520" y="120" width="14.6" height="20" fill="#1f618d" opacity="0.75"/>
+<text class="sp" x="540.6" y="135" fill="#1f618d">0.0759</text>
+<text class="lab" x="512" y="200" text-anchor="end">缩点·去重数（2 点）</text>
+<rect x="520" y="186" width="129.3" height="20" fill="#7f8c8d" opacity="0.75"/>
+<text class="sp" x="655.3" y="201" fill="#7f8c8d">2</text>
+<text class="lab" x="512" y="266" text-anchor="end">缩点·保重数（2 点）</text>
+<rect x="520" y="252" width="192.1" height="20" fill="#b03a2e" opacity="0.75"/>
+<text class="sp" x="718.1" y="267" fill="#b03a2e">12</text>
+<text class="sp" x="520" y="378" fill="#666">桥介数之和：14,400 → 1</text>
+<text class="lab" x="24" y="420" fill="#666">左：两种次序没有一个种子得到同一张图；先补的那条边，12 次里 12 次被下一步拆掉——后一步把前一步撤销。</text>
+<text class="lab" x="24" y="444" fill="#666">右：缩点后 λ₂ 从 0.076 变成 2 或 12，取决于你保不保留平行边的重数。三个数不是误差范围，是三种定义。</text>
+</svg>

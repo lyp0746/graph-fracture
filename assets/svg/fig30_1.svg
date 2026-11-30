@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="450" viewBox="0 0 760 450">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:"Noto Serif SC",serif;fill:#222}.lab{font-size:12px}.ttl{font-size:15px;font-weight:600}.sp{font-size:11.5px}.ax{stroke:#888}.g{stroke:#eee}</style>
+<text class="ttl" x="20" y="26">图 30.1　测得到的，测不到的，与标错的</text>
+<rect x="150.0" y="92.0" width="10.4" height="22" fill="#1f618d"/>
+<rect x="160.4" y="92.0" width="62.4" height="22" fill="#7fb3d5"/>
+<text class="sp" x="191.6" y="107" text-anchor="middle" fill="#fff">6</text>
+<rect x="222.8" y="92.0" width="62.4" height="22" fill="#c9c9c9"/>
+<text class="sp" x="254.0" y="107" text-anchor="middle" fill="#333">6</text>
+<text class="lab" x="142" y="107" text-anchor="end">接口缺失</text>
+<text class="sp" x="142" y="121" text-anchor="end" fill="#888">可测 7/13</text>
+<rect x="150.0" y="140.0" width="20.8" height="22" fill="#1f618d"/>
+<text class="sp" x="160.4" y="155" text-anchor="middle" fill="#fff">2</text>
+<rect x="170.8" y="140.0" width="41.6" height="22" fill="#7fb3d5"/>
+<text class="sp" x="191.6" y="155" text-anchor="middle" fill="#fff">4</text>
+<rect x="212.4" y="140.0" width="20.8" height="22" fill="#c9c9c9"/>
+<text class="sp" x="222.8" y="155" text-anchor="middle" fill="#333">2</text>
+<text class="lab" x="142" y="155" text-anchor="end">记账冲突</text>
+<text class="sp" x="142" y="169" text-anchor="end" fill="#888">可测 6/8</text>
+<rect x="150.0" y="188.0" width="10.4" height="22" fill="#1f618d"/>
+<rect x="160.4" y="188.0" width="10.4" height="22" fill="#7fb3d5"/>
+<rect x="170.8" y="188.0" width="31.2" height="22" fill="#c9c9c9"/>
+<text class="sp" x="186.4" y="203" text-anchor="middle" fill="#333">3</text>
+<text class="lab" x="142" y="203" text-anchor="end">定理边界</text>
+<text class="sp" x="142" y="217" text-anchor="end" fill="#888">可测 2/5</text>
+<rect x="150.0" y="236.0" width="10.4" height="22" fill="#7fb3d5"/>
+<rect x="160.4" y="236.0" width="31.2" height="22" fill="#c9c9c9"/>
+<text class="sp" x="176.0" y="251" text-anchor="middle" fill="#333">3</text>
+<text class="lab" x="142" y="251" text-anchor="end">逻辑矛盾</text>
+<text class="sp" x="142" y="265" text-anchor="end" fill="#888">可测 1/4</text>
+<text class="lab" x="150" y="74" fill="#666">按接缝的类型（每格 10.4 px = 一条）</text>
+<rect x="150" y="40" width="14" height="10" fill="#1f618d"/>
+<text class="lab" x="169" y="49">直接</text>
+<rect x="214" y="40" width="14" height="10" fill="#7fb3d5"/>
+<text class="lab" x="233" y="49">间接</text>
+<rect x="278" y="40" width="14" height="10" fill="#c9c9c9"/>
+<text class="lab" x="297" y="49">不可测</text>
+<text class="lab" x="556" y="74" fill="#666">可测性 × 等级</text>
+<text class="lab" x="615" y="84" text-anchor="middle">A</text>
+<text class="lab" x="661" y="84" text-anchor="middle">B</text>
+<text class="lab" x="707" y="84" text-anchor="middle">C</text>
+<text class="lab" x="584" y="116" text-anchor="end">直接</text>
+<rect x="592" y="92" width="46" height="38" fill="#1f618d" stroke="#ddd"/>
+<text class="lab" x="615" y="117" text-anchor="middle" fill="#fff" font-size="16">4</text>
+<rect x="638" y="92" width="46" height="38" fill="#fff" stroke="#ddd"/>
+<text class="lab" x="661" y="117" text-anchor="middle">0</text>
+<rect x="684" y="92" width="46" height="38" fill="#fff" stroke="#ddd"/>
+<text class="lab" x="707" y="117" text-anchor="middle">0</text>
+<text class="lab" x="584" y="154" text-anchor="end">间接</text>
+<rect x="592" y="130" width="46" height="38" fill="#fff" stroke="#ddd"/>
+<text class="lab" x="615" y="155" text-anchor="middle">0</text>
+<rect x="638" y="130" width="46" height="38" fill="#dbe7ef" stroke="#ddd"/>
+<text class="lab" x="661" y="155" text-anchor="middle">10</text>
+<rect x="684" y="130" width="46" height="38" fill="#f0dcd9" stroke="#ddd"/>
+<text class="lab" x="707" y="155" text-anchor="middle">2</text>
+<text class="lab" x="584" y="192" text-anchor="end">不可测</text>
+<rect x="592" y="168" width="46" height="38" fill="#fff" stroke="#ddd"/>
+<text class="lab" x="615" y="193" text-anchor="middle">0</text>
+<rect x="638" y="168" width="46" height="38" fill="#dbe7ef" stroke="#ddd"/>
+<text class="lab" x="661" y="193" text-anchor="middle">7</text>
+<rect x="684" y="168" width="46" height="38" fill="#f0dcd9" stroke="#ddd"/>
+<text class="lab" x="707" y="193" text-anchor="middle">7</text>
+<rect x="638" y="168" width="46" height="38" fill="none" stroke="#b03a2e" stroke-width="1.8" stroke-dasharray="5 3"/>
+<text class="sp" x="556" y="232" fill="#b03a2e">不可测却标 B 的 7 条：</text>
+<text class="sp" x="556" y="250" fill="#b03a2e">等级说的是共识，不是可测性。</text>
+<text class="lab" x="24" y="330" fill="#666">30 道接缝：直接可测 4（13.3%）、间接 12（40.0%）、不可测 14（46.7%）。</text>
+<text class="lab" x="24" y="354" fill="#666">可测率随类型掉：记账冲突 6/8、接口缺失 7/13、定理边界 2/5、逻辑矛盾 1/4。</text>
+<text class="lab" x="24" y="378" fill="#666">4 条直接可测里，只有 2 条状态是“已测”，另 1 条候选、1 条开放。</text>
+<text class="lab" x="24" y="402" fill="#666">9 条“已证定理”里，0 条直接可测：证得越干净，越不知道去测什么。</text>
+</svg>

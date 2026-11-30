@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:"Noto Serif SC",serif;fill:#222}.lab{font-size:12px}.ttl{font-size:15px;font-weight:600}.sp{font-size:11.5px}.ax{stroke:#888}.g{stroke:#eee}</style>
+<text class="ttl" x="20" y="26">图 12.2　把容量压在六条桥上：会饱和</text>
+<line class="g" x1="96" y1="352.0" x2="516" y2="352.0"/>
+<text class="lab" x="88" y="356.0" text-anchor="end">0</text>
+<line class="g" x1="96" y1="288.4" x2="516" y2="288.4"/>
+<text class="lab" x="88" y="292.4" text-anchor="end">2</text>
+<line class="g" x1="96" y1="224.9" x2="516" y2="224.9"/>
+<text class="lab" x="88" y="228.9" text-anchor="end">4</text>
+<line class="g" x1="96" y1="161.3" x2="516" y2="161.3"/>
+<text class="lab" x="88" y="165.3" text-anchor="end">6</text>
+<line class="g" x1="96" y1="97.8" x2="516" y2="97.8"/>
+<text class="lab" x="88" y="101.8" text-anchor="end">8</text>
+<text class="lab" x="96.0" y="368" text-anchor="middle">1</text>
+<text class="lab" x="208.7" y="368" text-anchor="middle">3</text>
+<text class="lab" x="332.2" y="368" text-anchor="middle">10</text>
+<text class="lab" x="444.9" y="368" text-anchor="middle">30</text>
+<text class="lab" x="516.0" y="368" text-anchor="middle">∞</text>
+<line class="ax" x1="96" y1="352" x2="516" y2="352"/>
+<line class="ax" x1="96" y1="66" x2="96" y2="352"/>
+<text class="lab" x="306.0" y="390" text-anchor="middle">每条桥的权（对数轴）</text>
+<text class="lab" transform="translate(54,209.0) rotate(-90)" text-anchor="middle">λ₂ / λ₂(A 臂末态)</text>
+<circle cx="96.0" cy="320.2" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="96.0" cy="320.2" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="96.0" cy="320.2" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="96.0" cy="320.2" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="96.0" cy="320.2" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="96.0" cy="320.2" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="96.0" cy="320.2" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="96.0" cy="320.2" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="96.0" cy="320.2" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="96.0" cy="320.2" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="96.0" cy="320.2" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="96.0" cy="320.2" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="96.0" cy="320.2" r="3.4" fill="#1f618d"/>
+<circle cx="167.1" cy="300.7" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="167.1" cy="301.4" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="167.1" cy="300.3" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="167.1" cy="300.7" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="167.1" cy="300.3" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="167.1" cy="301.6" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="167.1" cy="300.4" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="167.1" cy="300.7" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="167.1" cy="301.5" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="167.1" cy="300.7" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="167.1" cy="301.2" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="167.1" cy="301.5" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="167.1" cy="300.7" r="3.4" fill="#1f618d"/>
+<circle cx="238.2" cy="277.9" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="238.2" cy="280.0" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="238.2" cy="276.8" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="238.2" cy="278.2" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="238.2" cy="276.7" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="238.2" cy="280.8" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="238.2" cy="277.1" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="238.2" cy="277.9" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="238.2" cy="280.3" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="238.2" cy="277.9" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="238.2" cy="279.8" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="238.2" cy="280.3" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="238.2" cy="278.1" r="3.4" fill="#1f618d"/>
+<circle cx="321.4" cy="253.8" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="321.4" cy="257.5" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="321.4" cy="251.7" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="321.4" cy="254.5" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="321.4" cy="251.3" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="321.4" cy="259.5" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="321.4" cy="252.1" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="321.4" cy="253.8" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="321.4" cy="258.4" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="321.4" cy="253.9" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="321.4" cy="257.9" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="321.4" cy="258.6" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="321.4" cy="254.2" r="3.4" fill="#1f618d"/>
+<circle cx="434.1" cy="233.2" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="434.1" cy="238.2" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="434.1" cy="230.4" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="434.1" cy="234.6" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="434.1" cy="229.6" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="434.1" cy="241.9" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="434.1" cy="230.6" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="434.1" cy="233.2" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="434.1" cy="240.2" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="434.1" cy="233.5" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="434.1" cy="240.0" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="434.1" cy="240.7" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="434.1" cy="234.1" r="3.4" fill="#1f618d"/>
+<circle cx="516.0" cy="219.2" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="516.0" cy="225.4" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="516.0" cy="215.9" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="516.0" cy="221.2" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="516.0" cy="214.8" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="516.0" cy="230.1" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="516.0" cy="215.8" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="516.0" cy="219.2" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="516.0" cy="227.9" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="516.0" cy="219.4" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="516.0" cy="228.2" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="516.0" cy="228.7" r="1.5" fill="#1f618d" opacity="0.40"/>
+<circle cx="516.0" cy="220.3" r="3.4" fill="#1f618d"/>
+<path d="M96.0,320.2 L167.1,300.7 L238.2,278.1 L321.4,254.2 L434.1,234.1 L516.0,220.3" fill="none" stroke="#1f618d" stroke-width="2.4" opacity="1.0"/>
+<line x1="96.0" y1="103.3" x2="516.0" y2="103.3" stroke="#b03a2e" stroke-width="2.0" stroke-dasharray="6 4"/>
+<text class="lab" x="102" y="95.3" fill="#b03a2e">54 条桥（B 臂）：7.8 倍</text>
+<text class="lab" x="445" y="213.8" fill="#1f618d">天花板 4.1 倍</text>
+<text class="sp" x="306" y="52" text-anchor="middle" fill="#222">同样 54 个单位的总容量：摊开是 7.8 倍，压紧是 3.1 倍</text>
+<text class="lab" x="96" y="424" fill="#666">横轴 x 表示每条桥的权；x=9 时总容量为 54（与 B 臂相同），只换到 3.1 倍。实心点与粗线为中位，细点为 12 个种子。</text>
+</svg>

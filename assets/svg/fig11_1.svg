@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="440" viewBox="0 0 700 440">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:"Noto Serif SC",serif;fill:#222}.lab{font-size:12px}.ttl{font-size:15px;font-weight:600}.sp{font-size:11.5px}.ax{stroke:#888}.g{stroke:#eee}</style>
+<text class="ttl" x="20" y="26">图 11.1　招牌上的价：断 n 次是线性的，搬一次是一次性的</text>
+<line class="g" x1="90" y1="352.0" x2="510" y2="352.0"/>
+<text class="lab" x="82" y="356.0" text-anchor="end">0</text>
+<line class="g" x1="90" y1="287.0" x2="510" y2="287.0"/>
+<text class="lab" x="82" y="291.0" text-anchor="end">5</text>
+<line class="g" x1="90" y1="222.0" x2="510" y2="222.0"/>
+<text class="lab" x="82" y="226.0" text-anchor="end">10</text>
+<line class="g" x1="90" y1="157.0" x2="510" y2="157.0"/>
+<text class="lab" x="82" y="161.0" text-anchor="end">15</text>
+<line class="g" x1="90" y1="92.0" x2="510" y2="92.0"/>
+<text class="lab" x="82" y="96.0" text-anchor="end">20</text>
+<text class="lab" x="138.8" y="368" text-anchor="middle">1 次</text>
+<text class="lab" x="236.5" y="368" text-anchor="middle">2 次</text>
+<text class="lab" x="334.2" y="368" text-anchor="middle">5 次</text>
+<text class="lab" x="431.9" y="368" text-anchor="middle">15 次</text>
+<line class="ax" x1="90" y1="352" x2="510" y2="352"/>
+<line class="ax" x1="90" y1="66" x2="90" y2="352"/>
+<text class="lab" transform="translate(44,209) rotate(-90)" text-anchor="middle">以一次调用的价格为 1</text>
+<rect x="116.8" y="339.0" width="44" height="13.0" fill="#1f618d" opacity="0.75"/>
+<text class="lab" x="138.8" y="333.0" text-anchor="middle">1</text>
+<rect x="214.5" y="326.0" width="44" height="26.0" fill="#1f618d" opacity="0.75"/>
+<text class="lab" x="236.5" y="320.0" text-anchor="middle">2</text>
+<rect x="312.2" y="287.0" width="44" height="65.0" fill="#1f618d" opacity="0.75"/>
+<text class="lab" x="334.2" y="281.0" text-anchor="middle">5</text>
+<rect x="409.9" y="157.0" width="44" height="195.0" fill="#1f618d" opacity="0.75"/>
+<text class="lab" x="431.9" y="151.0" text-anchor="middle">15</text>
+<line x1="99.8" y1="111.2" x2="500.2" y2="111.2" stroke="#b03a2e" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text class="lab" x="104.7" y="103.2" fill="#b03a2e">搬一次 = 18.52（只付一次）</text>
+<text class="lab" x="431.9" y="147.0" text-anchor="middle" fill="#1f618d">十五连断才追到</text>
+<text class="lab" x="90" y="404" fill="#666">这是单价口径：断 n 次是 n，搬一次是 18.52（只付一次）。中位的一次断，招牌上留下便宜十七倍半。</text>
+<text class="lab" x="90" y="426" fill="#666">换成账单：搬一次约三毛（全年 0.08%），断十五次是二十分钟。招牌不等于账单。</text>
+</svg>

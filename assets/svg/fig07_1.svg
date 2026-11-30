@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="470" viewBox="0 0 720 470">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:"Noto Serif SC",serif;fill:#222}.lab{font-size:12px}.ttl{font-size:15px;font-weight:600}.sp{font-size:11.5px}.ax{stroke:#888}.g{stroke:#eee}</style>
+<text class="ttl" x="20" y="26">图 7.1　失灵的分类账，与重试等待的双峰</text>
+<line class="g" x1="110" y1="352.0" x2="340" y2="352.0"/>
+<text class="lab" x="102" y="356.0" text-anchor="end">0</text>
+<line class="g" x1="110" y1="267.9" x2="340" y2="267.9"/>
+<text class="lab" x="102" y="271.9" text-anchor="end">10%</text>
+<line class="g" x1="110" y1="183.8" x2="340" y2="183.8"/>
+<text class="lab" x="102" y="187.8" text-anchor="end">20%</text>
+<line class="g" x1="110" y1="99.6" x2="340" y2="99.6"/>
+<text class="lab" x="102" y="103.6" text-anchor="end">30%</text>
+<line class="ax" x1="110" y1="352" x2="340" y2="352"/>
+<line class="ax" x1="110" y1="66" x2="110" y2="352"/>
+<text class="lab" transform="translate(64,209) rotate(-90)" text-anchor="middle">占全部事件</text>
+<text class="sp" x="225" y="52" text-anchor="middle">① 1,450 条事件长什么样</text>
+<rect x="114.9" y="86.9" width="26" height="265.1" fill="#1f618d" opacity="0.75"/>
+<text class="lab" x="126.4" y="81.9" text-anchor="middle">32%</text>
+<text class="lab" x="126.4" y="368.0" text-anchor="middle" font-size="10">未归类</text>
+<rect x="147.8" y="165.8" width="26" height="186.2" fill="#1f618d" opacity="0.75"/>
+<text class="lab" x="159.3" y="160.8" text-anchor="middle">22%</text>
+<text class="lab" x="159.3" y="382.0" text-anchor="middle" font-size="10">脚本错</text>
+<rect x="180.6" y="212.2" width="26" height="139.8" fill="#1f618d" opacity="0.75"/>
+<text class="lab" x="192.1" y="207.2" text-anchor="middle">17%</text>
+<text class="lab" x="192.1" y="368.0" text-anchor="middle" font-size="10">环境</text>
+<rect x="213.5" y="249.9" width="26" height="102.1" fill="#1f618d" opacity="0.75"/>
+<text class="lab" x="225.0" y="244.9" text-anchor="middle">12%</text>
+<text class="lab" x="225.0" y="382.0" text-anchor="middle" font-size="10">路径</text>
+<rect x="246.4" y="302.7" width="26" height="49.3" fill="#1f618d" opacity="0.75"/>
+<text class="lab" x="257.9" y="297.7" text-anchor="middle">6%</text>
+<text class="lab" x="257.9" y="368.0" text-anchor="middle" font-size="10">退出码</text>
+<rect x="279.2" y="303.3" width="26" height="48.7" fill="#1f618d" opacity="0.75"/>
+<text class="lab" x="290.7" y="298.3" text-anchor="middle">6%</text>
+<text class="lab" x="290.7" y="382.0" text-anchor="middle" font-size="10">编辑</text>
+<rect x="312.1" y="320.7" width="26" height="31.3" fill="#1f618d" opacity="0.75"/>
+<text class="lab" x="323.6" y="315.7" text-anchor="middle">4%</text>
+<text class="lab" x="323.6" y="368.0" text-anchor="middle" font-size="10">输出</text>
+<line class="g" x1="470" y1="352.0" x2="670" y2="352.0"/>
+<text class="lab" x="462" y="356.0" text-anchor="end">0</text>
+<line class="g" x1="470" y1="209.0" x2="670" y2="209.0"/>
+<text class="lab" x="462" y="213.0" text-anchor="end">25</text>
+<line class="g" x1="470" y1="66.0" x2="670" y2="66.0"/>
+<text class="lab" x="462" y="70.0" text-anchor="end">51</text>
+<text class="lab" x="470.0" y="368" text-anchor="middle">1s</text>
+<text class="lab" x="510.0" y="368" text-anchor="middle">10s</text>
+<text class="lab" x="550.0" y="368" text-anchor="middle">100s</text>
+<text class="lab" x="590.0" y="368" text-anchor="middle">17m</text>
+<text class="lab" x="630.0" y="368" text-anchor="middle">2.8h</text>
+<text class="lab" x="670.0" y="368" text-anchor="middle">28h</text>
+<line class="ax" x1="470" y1="352" x2="670" y2="352"/>
+<line class="ax" x1="470" y1="66" x2="470" y2="352"/>
+<text class="lab" x="570" y="390" text-anchor="middle">重试等待（对数轴）</text>
+<text class="lab" transform="translate(424,209) rotate(-90)" text-anchor="middle">次数</text>
+<text class="sp" x="570" y="52" text-anchor="middle">② 146 次重试，等待多久</text>
+<rect x="478.0" y="66.0" width="8.0" height="286.0" fill="#b03a2e" opacity="0.7"/>
+<rect x="486.0" y="346.4" width="8.0" height="5.6" fill="#b03a2e" opacity="0.7"/>
+<rect x="494.0" y="161.3" width="8.0" height="190.7" fill="#b03a2e" opacity="0.7"/>
+<rect x="502.0" y="211.8" width="8.0" height="140.2" fill="#b03a2e" opacity="0.7"/>
+<rect x="510.0" y="295.9" width="8.0" height="56.1" fill="#b03a2e" opacity="0.7"/>
+<rect x="526.0" y="329.6" width="8.0" height="22.4" fill="#b03a2e" opacity="0.7"/>
+<rect x="534.0" y="335.2" width="8.0" height="16.8" fill="#b03a2e" opacity="0.7"/>
+<rect x="542.0" y="346.4" width="8.0" height="5.6" fill="#b03a2e" opacity="0.7"/>
+<rect x="550.0" y="295.9" width="8.0" height="56.1" fill="#b03a2e" opacity="0.7"/>
+<rect x="566.0" y="340.8" width="8.0" height="11.2" fill="#b03a2e" opacity="0.7"/>
+<rect x="574.0" y="346.4" width="8.0" height="5.6" fill="#b03a2e" opacity="0.7"/>
+<rect x="582.0" y="346.4" width="8.0" height="5.6" fill="#b03a2e" opacity="0.7"/>
+<rect x="590.0" y="346.4" width="8.0" height="5.6" fill="#b03a2e" opacity="0.7"/>
+<rect x="606.0" y="346.4" width="8.0" height="5.6" fill="#b03a2e" opacity="0.7"/>
+<rect x="654.0" y="346.4" width="8.0" height="5.6" fill="#b03a2e" opacity="0.7"/>
+<text class="lab" x="500" y="94.6" fill="#b03a2e">4 秒：机器的退避</text>
+<text class="lab" x="606" y="174.7" fill="#b03a2e">十一小时：人不在</text>
+<text class="lab" x="90" y="424" fill="#666">左：逾六成"事件"不是命令失败——环境警告、正常输出被记成事件、以及未归类的混合输出。</text>
+<text class="lab" x="90" y="446" fill="#666">右：同一字段里装着两种时间；中位 4 秒描述机器，均值 333 秒被那个十一小时的离场拖走。</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:"Noto Serif SC",serif;fill:#222}.ax{stroke:#888;stroke-width:1}.grid{stroke:#eee;stroke-width:1}.lab{font-size:13px}.ttl{font-size:15px;font-weight:600}</style>
+<line class="grid" x1="70" y1="400.0" x2="680" y2="400.0"/>
+<text class="lab" x="60" y="404.0" text-anchor="end">0.00</text>
+<line class="grid" x1="70" y1="310.0" x2="680" y2="310.0"/>
+<text class="lab" x="60" y="314.0" text-anchor="end">0.23</text>
+<line class="grid" x1="70" y1="220.0" x2="680" y2="220.0"/>
+<text class="lab" x="60" y="224.0" text-anchor="end">0.47</text>
+<line class="grid" x1="70" y1="130.0" x2="680" y2="130.0"/>
+<text class="lab" x="60" y="134.0" text-anchor="end">0.70</text>
+<line class="grid" x1="70" y1="40.0" x2="680" y2="40.0"/>
+<text class="lab" x="60" y="44.0" text-anchor="end">0.94</text>
+<text class="lab" x="70.0" y="420" text-anchor="middle">0.00</text>
+<text class="lab" x="222.5" y="420" text-anchor="middle">0.12</text>
+<text class="lab" x="375.0" y="420" text-anchor="middle">0.24</text>
+<text class="lab" x="527.5" y="420" text-anchor="middle">0.36</text>
+<text class="lab" x="680.0" y="420" text-anchor="middle">0.48</text>
+<line class="ax" x1="70" y1="400" x2="680" y2="400"/>
+<line class="ax" x1="70" y1="40" x2="70" y2="400"/>
+<text class="lab" x="375.0" y="446" text-anchor="middle">log₁₀(N / 40)</text>
+<text class="lab" transform="translate(20,220.0) rotate(-90)" text-anchor="middle">log₁₀(L / L₄₀)</text>
+<text class="ttl" x="70" y="24">图 3.1　两种往来口径的负载增长</text>
+<line x1="70.0" y1="400.0" x2="680.0" y2="40.0" stroke="#b03a2e" stroke-width="2" opacity="0.55"/>
+<circle cx="70.0" cy="400.0" r="4" fill="#b03a2e"/>
+<circle cx="295.1" cy="270.6" r="4" fill="#b03a2e"/>
+<circle cx="454.9" cy="175.3" r="4" fill="#b03a2e"/>
+<circle cx="578.8" cy="100.9" r="4" fill="#b03a2e"/>
+<circle cx="680.0" cy="40.0" r="4" fill="#b03a2e"/>
+<text class="lab" x="688.0" y="28.0" fill="#b03a2e">人人对人人　斜率 1.96</text>
+<line x1="70.0" y1="400.0" x2="680.0" y2="216.5" stroke="#1f618d" stroke-width="2" opacity="0.55"/>
+<circle cx="70.0" cy="400.0" r="4" fill="#1f618d"/>
+<circle cx="295.1" cy="332.3" r="4" fill="#1f618d"/>
+<circle cx="454.9" cy="284.2" r="4" fill="#1f618d"/>
+<circle cx="578.8" cy="247.0" r="4" fill="#1f618d"/>
+<circle cx="680.0" cy="216.5" r="4" fill="#1f618d"/>
+<text class="lab" x="688.0" y="238.5" fill="#1f618d">每家三伙伴　斜率 1.00</text>
+<text class="lab" x="70" y="442" fill="#666">B = 4 条接缝；每个点三个种子的均值；斜率由归一化点最小二乘拟合。</text>
+</svg>

@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="470" viewBox="0 0 780 470">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:"Noto Serif SC",serif;fill:#222}.lab{font-size:12px}.ttl{font-size:15px;font-weight:600}.sp{font-size:11.5px}.ax{stroke:#888}.g{stroke:#eee}</style>
+<text class="ttl" x="20" y="26">图 33.1　跨度吃掉分辨率，书内却越写越密</text>
+<line class="g" x1="92" y1="348.0" x2="408" y2="348.0"/>
+<text class="lab" x="84" y="352.0" text-anchor="end" fill="#888">10</text>
+<line class="g" x1="92" y1="270.5" x2="408" y2="270.5"/>
+<text class="lab" x="84" y="274.5" text-anchor="end" fill="#888">30</text>
+<line class="g" x1="92" y1="185.6" x2="408" y2="185.6"/>
+<text class="lab" x="84" y="189.6" text-anchor="end" fill="#888">100</text>
+<line class="g" x1="92" y1="108.1" x2="408" y2="108.1"/>
+<text class="lab" x="84" y="112.1" text-anchor="end" fill="#888">300</text>
+<line class="g" x1="111.6" y1="80" x2="111.6" y2="348"/>
+<text class="lab" x="111.6" y="364" text-anchor="middle" fill="#888">30</text>
+<line class="g" x1="192.2" y1="80" x2="192.2" y2="348"/>
+<text class="lab" x="192.2" y="364" text-anchor="middle" fill="#888">100</text>
+<line class="g" x1="265.7" y1="80" x2="265.7" y2="348"/>
+<text class="lab" x="265.7" y="364" text-anchor="middle" fill="#888">300</text>
+<line class="g" x1="346.3" y1="80" x2="346.3" y2="348"/>
+<text class="lab" x="346.3" y="364" text-anchor="middle" fill="#888">1000</text>
+<line class="g" x1="407.7" y1="80" x2="407.7" y2="348"/>
+<text class="lab" x="407.7" y="364" text-anchor="middle" fill="#888">2500</text>
+<line class="ax" x1="92" y1="348" x2="408" y2="348"/>
+<line class="ax" x1="92" y1="80" x2="92" y2="348"/>
+<text class="lab" x="250" y="382" text-anchor="middle">跨度 T（年，对数轴）</text>
+<text class="lab" transform="translate(46,214) rotate(-90)" text-anchor="middle">档宽 r = T/k（年，对数轴）</text>
+<line x1="107.0" y1="330.0" x2="397.0" y2="83.2" stroke="#b03a2e" stroke-width="1.6" stroke-dasharray="6 4"/>
+<circle cx="397.0" cy="107.0" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="397.0" cy="47.2" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="372.1" cy="109.6" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="372.1" cy="109.6" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="372.1" cy="109.6" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="372.1" cy="122.4" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="372.1" cy="122.4" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="372.1" cy="122.4" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="372.1" cy="109.6" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="370.7" cy="111.1" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="370.7" cy="111.1" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="370.7" cy="123.9" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="370.7" cy="75.0" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="369.5" cy="112.2" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="367.0" cy="163.8" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="364.6" cy="101.7" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="361.3" cy="84.9" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="344.8" cy="73.7" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="340.3" cy="127.3" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="340.3" cy="127.3" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="340.3" cy="127.3" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="340.3" cy="127.3" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="340.3" cy="127.3" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="339.3" cy="128.4" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="322.5" cy="146.1" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="322.1" cy="126.2" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="306.1" cy="143.1" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="299.9" cy="120.9" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="298.7" cy="210.6" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="292.1" cy="193.8" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="292.1" cy="178.1" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="292.1" cy="178.1" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="292.1" cy="157.8" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="292.1" cy="206.6" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="292.1" cy="178.1" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="292.1" cy="178.1" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="292.1" cy="178.1" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="278.9" cy="207.8" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="266.8" cy="184.4" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="265.7" cy="157.0" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="265.7" cy="157.0" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="264.2" cy="223.3" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="260.4" cy="162.6" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="260.4" cy="191.2" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="230.4" cy="222.8" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="208.2" cy="246.3" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="207.1" cy="267.7" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="198.0" cy="257.1" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="177.3" cy="278.7" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="155.7" cy="301.6" r="2.4" fill="#1f618d" opacity="0.65"/>
+<circle cx="107.0" cy="324.3" r="2.4" fill="#1f618d" opacity="0.65"/>
+<text class="sp" x="158.0" y="87.8" fill="#b03a2e">斜率 0.807（R² 0.864）</text>
+<text class="sp" x="158.0" y="108.1" fill="#666">51 部；r 中位 183 年</text>
+<line class="g" x1="520" y1="348.0" x2="730" y2="348.0"/>
+<text class="lab" x="512" y="352.0" text-anchor="end" fill="#888">0.02</text>
+<line class="g" x1="520" y1="263.0" x2="730" y2="263.0"/>
+<text class="lab" x="512" y="267.0" text-anchor="end" fill="#888">0.1</text>
+<line class="g" x1="520" y1="141.4" x2="730" y2="141.4"/>
+<text class="lab" x="512" y="145.4" text-anchor="end" fill="#888">1</text>
+<line class="g" x1="520" y1="83.4" x2="730" y2="83.4"/>
+<text class="lab" x="512" y="87.4" text-anchor="end" fill="#888">3</text>
+<line x1="520" y1="141.4" x2="730" y2="141.4" stroke="#999" stroke-dasharray="5 4"/>
+<line x1="520" y1="238.2" x2="730" y2="238.2" stroke="#1f618d" stroke-dasharray="5 4"/>
+<text class="sp" x="726" y="135.4" text-anchor="end" fill="#999">1.0：不加速</text>
+<text class="sp" x="726" y="232.2" text-anchor="end" fill="#1f618d">0.16：中位</text>
+<circle cx="722.7" cy="269.9" r="2.8" fill="#b03a2e" opacity="0.75"/>
+<circle cx="706.1" cy="317.7" r="2.8" fill="#b03a2e" opacity="0.75"/>
+<circle cx="706.1" cy="317.7" r="2.8" fill="#b03a2e" opacity="0.75"/>
+<circle cx="706.1" cy="314.7" r="2.8" fill="#b03a2e" opacity="0.75"/>
+<circle cx="706.1" cy="323.7" r="2.8" fill="#b03a2e" opacity="0.75"/>
+<circle cx="706.1" cy="323.7" r="2.8" fill="#b03a2e" opacity="0.75"/>
+<circle cx="706.1" cy="323.7" r="2.8" fill="#b03a2e" opacity="0.75"/>
+<circle cx="706.1" cy="328.9" r="2.8" fill="#b03a2e" opacity="0.75"/>
+<circle cx="705.2" cy="217.1" r="2.8" fill="#b03a2e" opacity="0.75"/>
+<circle cx="705.2" cy="250.0" r="2.8" fill="#b03a2e" opacity="0.75"/>
+<circle cx="705.2" cy="217.1" r="2.8" fill="#b03a2e" opacity="0.75"/>
+<circle cx="704.4" cy="219.5" r="2.8" fill="#b03a2e" opacity="0.75"/>
+<circle cx="702.8" cy="207.6" r="2.8" fill="#b03a2e" opacity="0.75"/>
+<circle cx="657.4" cy="200.2" r="2.8" fill="#b03a2e" opacity="0.75"/>
+<circle cx="653.0" cy="224.0" r="2.8" fill="#b03a2e" opacity="0.75"/>
+<circle cx="653.0" cy="226.4" r="2.8" fill="#b03a2e" opacity="0.75"/>
+<circle cx="644.2" cy="191.4" r="2.8" fill="#b03a2e" opacity="0.75"/>
+<circle cx="634.4" cy="102.2" r="2.8" fill="#b03a2e" opacity="0.75"/>
+<text class="sp" x="628.4" y="96.2" text-anchor="end" fill="#b03a2e">塔巴里</text>
+<text class="lab" x="533.0" y="364" text-anchor="middle" fill="#888">30</text>
+<text class="lab" x="586.6" y="364" text-anchor="middle" fill="#888">100</text>
+<text class="lab" x="635.5" y="364" text-anchor="middle" fill="#888">300</text>
+<text class="lab" x="689.0" y="364" text-anchor="middle" fill="#888">1000</text>
+<text class="lab" x="729.8" y="364" text-anchor="middle" fill="#888">2500</text>
+<line class="ax" x1="520" y1="348" x2="730" y2="348"/>
+<line class="ax" x1="520" y1="80" x2="520" y2="348"/>
+<text class="lab" x="625" y="382" text-anchor="middle">跨度 T（年，对数轴）</text>
+<text class="lab" transform="translate(474,214) rotate(-90)" text-anchor="middle">末间隔 / 首间隔</text>
+<text class="sp" x="520" y="72" fill="#666">18 部（k≥5）：17 部 &lt; 1</text>
+<text class="lab" x="24" y="418" fill="#666">左：跨度翻一倍，档宽只变差 1.75 倍——因为刀数几乎不随跨度涨（k ∝ T^0.19，R² 0.27）。长时段的书不增加刀，只把刀距拉长。</text>
+<text class="lab" x="24" y="442" fill="#666">右：同一部书内部，末段比首段密约六倍（中位 0.16）。唯一反向的塔巴里（2.1），是一部不以近代为终点的编年。</text>
+</svg>

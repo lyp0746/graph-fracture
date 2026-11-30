@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:"Noto Serif SC",serif;fill:#222}.lab{font-size:12px}.ttl{font-size:15px;font-weight:600}.sp{font-size:11.5px}.ax{stroke:#888}.g{stroke:#eee}</style>
+<text class="ttl" x="20" y="26">图 B.1　账本的规模律：token 按调用数的 1.89 次方长</text>
+<line class="g" x1="78" y1="350.0" x2="548" y2="350.0"/>
+<text class="lab" x="70" y="354.0" text-anchor="end">10⁴</text>
+<line class="g" x1="78" y1="294.0" x2="548" y2="294.0"/>
+<text class="lab" x="70" y="298.0" text-anchor="end">10⁵</text>
+<line class="g" x1="78" y1="238.0" x2="548" y2="238.0"/>
+<text class="lab" x="70" y="242.0" text-anchor="end">10⁶</text>
+<line class="g" x1="78" y1="182.0" x2="548" y2="182.0"/>
+<text class="lab" x="70" y="186.0" text-anchor="end">10⁷</text>
+<line class="g" x1="78" y1="126.0" x2="548" y2="126.0"/>
+<text class="lab" x="70" y="130.0" text-anchor="end">10⁸</text>
+<line class="g" x1="78" y1="70.0" x2="548" y2="70.0"/>
+<text class="lab" x="70" y="74.0" text-anchor="end">10⁹</text>
+<text class="lab" x="78.0" y="366" text-anchor="middle">10</text>
+<text class="lab" x="301.8" y="366" text-anchor="middle">100</text>
+<text class="lab" x="525.6" y="366" text-anchor="middle">1,000</text>
+<line class="ax" x1="78" y1="350" x2="548" y2="350"/>
+<line class="ax" x1="78" y1="70" x2="78" y2="350"/>
+<text class="lab" x="313" y="388" text-anchor="middle">会话的调用数 N（对数）</text>
+<text class="lab" transform="translate(32,210) rotate(-90)" text-anchor="middle">会话 token（对数）</text>
+<circle cx="386.9" cy="133.9" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="337.3" cy="158.7" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="479.8" cy="98.9" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="513.9" cy="89.6" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="486.7" cy="101.6" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="457.9" cy="105.8" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="468.6" cy="103.9" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="428.2" cy="121.3" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="478.1" cy="103.5" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="476.9" cy="98.5" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="414.9" cy="127.3" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="422.2" cy="130.2" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="494.4" cy="97.4" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="473.7" cy="103.8" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="481.2" cy="104.5" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="444.0" cy="119.6" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="440.6" cy="123.1" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="502.8" cy="96.1" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="520.7" cy="91.2" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="526.6" cy="88.6" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="530.6" cy="89.6" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="400.8" cy="132.8" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="135.1" cy="278.2" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="123.7" cy="281.2" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="135.1" cy="281.9" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="483.1" cy="104.5" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="471.8" cy="103.1" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="495.0" cy="99.5" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="490.7" cy="103.3" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="466.1" cy="112.3" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="506.2" cy="93.4" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="444.0" cy="115.6" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="443.1" cy="110.6" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="467.7" cy="106.2" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="448.0" cy="109.3" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="498.6" cy="92.2" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="455.9" cy="111.0" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="492.2" cy="95.6" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="484.6" cy="99.7" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="328.8" cy="172.6" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="382.3" cy="142.6" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="461.7" cy="115.4" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="481.9" cy="105.6" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="477.6" cy="108.0" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="351.1" cy="154.2" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="453.7" cy="113.6" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="413.6" cy="118.1" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="468.2" cy="103.9" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="308.4" cy="166.5" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="382.8" cy="135.0" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="399.4" cy="138.5" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="418.7" cy="128.6" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="318.7" cy="168.7" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="418.7" cy="124.6" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="373.5" cy="142.8" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="442.0" cy="117.7" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="369.7" cy="147.2" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="433.1" cy="121.1" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="451.4" cy="111.2" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="437.5" cy="119.8" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="381.5" cy="141.5" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="452.0" cy="108.3" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="411.2" cy="136.3" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="425.2" cy="121.8" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="407.0" cy="133.0" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="422.5" cy="125.4" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="328.1" cy="174.3" r="2.6" fill="#1f618d" opacity="0.55"/>
+<circle cx="348.1" cy="163.8" r="2.6" fill="#1f618d" opacity="0.55"/>
+<line x1="78.0" y1="290.8" x2="548.0" y2="68.3" stroke="#b03a2e" stroke-width="1.6"/>
+<text class="sp" x="324.2" y="164.2" fill="#b03a2e">斜率 1.89（R² 0.973）</text>
+<text class="sp" x="78" y="404" fill="#666">68 个会话；横轴 16—1,053 次调用。平方律只在带宽内成立，两头不外推。</text>
+</svg>

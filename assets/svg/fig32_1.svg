@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="470" viewBox="0 0 780 470">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:"Noto Serif SC",serif;fill:#222}.lab{font-size:12px}.ttl{font-size:15px;font-weight:600}.sp{font-size:11.5px}.ax{stroke:#888}.g{stroke:#eee}</style>
+<text class="ttl" x="20" y="26">图 32.1　四十部书，三十二套切线，四套在重复</text>
+<line x1="407.9" y1="72" x2="407.9" y2="353.2" stroke="#dcdcdc" stroke-dasharray="3 3"/>
+<text class="sp" x="407.9" y="64" text-anchor="middle" fill="#999">1500</text>
+<line x1="522.2" y1="72" x2="522.2" y2="353.2" stroke="#dcdcdc" stroke-dasharray="3 3"/>
+<text class="sp" x="522.2" y="64" text-anchor="middle" fill="#999">1914</text>
+<line x1="104" y1="353.2" x2="546" y2="353.2" stroke="#aaa"/>
+<text class="sp" x="104.0" y="368.2" text-anchor="middle" fill="#888">400</text>
+<text class="sp" x="214.5" y="368.2" text-anchor="middle" fill="#888">800</text>
+<text class="sp" x="325.0" y="368.2" text-anchor="middle" fill="#888">1200</text>
+<text class="sp" x="435.5" y="368.2" text-anchor="middle" fill="#888">1600</text>
+<text class="sp" x="546.0" y="368.2" text-anchor="middle" fill="#888">2000</text>
+<circle cx="269.8" cy="76.0" r="3.1" fill="#1f618d"/>
+<circle cx="407.9" cy="76.0" r="3.1" fill="#1f618d"/>
+<circle cx="476.9" cy="76.0" r="3.1" fill="#1f618d"/>
+<circle cx="522.2" cy="76.0" r="3.1" fill="#1f618d"/>
+<circle cx="125.0" cy="84.6" r="3.1" fill="#1f618d"/>
+<circle cx="394.9" cy="84.6" r="3.1" fill="#1f618d"/>
+<circle cx="448.8" cy="84.6" r="3.1" fill="#1f618d"/>
+<circle cx="487.7" cy="84.6" r="3.1" fill="#1f618d"/>
+<circle cx="522.2" cy="84.6" r="3.1" fill="#1f618d"/>
+<circle cx="530.8" cy="84.6" r="3.1" fill="#1f618d"/>
+<circle cx="407.9" cy="93.2" r="3.1" fill="#1f618d"/>
+<circle cx="446.6" cy="93.2" r="3.1" fill="#1f618d"/>
+<circle cx="523.1" cy="93.2" r="3.1" fill="#1f618d"/>
+<circle cx="530.8" cy="93.2" r="3.1" fill="#1f618d"/>
+<circle cx="125.0" cy="101.8" r="3.1" fill="#1f618d"/>
+<circle cx="366.4" cy="101.8" r="3.1" fill="#1f618d"/>
+<circle cx="487.7" cy="101.8" r="3.1" fill="#1f618d"/>
+<circle cx="522.2" cy="101.8" r="3.1" fill="#1f618d"/>
+<circle cx="530.8" cy="101.8" r="3.1" fill="#1f618d"/>
+<circle cx="125.0" cy="110.4" r="2.0" fill="#8d8d8d"/>
+<circle cx="394.9" cy="110.4" r="2.0" fill="#8d8d8d"/>
+<circle cx="448.8" cy="110.4" r="2.0" fill="#8d8d8d"/>
+<circle cx="487.7" cy="110.4" r="2.0" fill="#8d8d8d"/>
+<circle cx="522.2" cy="110.4" r="2.0" fill="#8d8d8d"/>
+<circle cx="125.0" cy="119.0" r="2.0" fill="#8d8d8d"/>
+<circle cx="269.8" cy="119.0" r="2.0" fill="#8d8d8d"/>
+<circle cx="352.6" cy="119.0" r="2.0" fill="#8d8d8d"/>
+<circle cx="407.9" cy="119.0" r="2.0" fill="#8d8d8d"/>
+<circle cx="487.7" cy="119.0" r="2.0" fill="#8d8d8d"/>
+<circle cx="522.2" cy="119.0" r="2.0" fill="#8d8d8d"/>
+<circle cx="125.0" cy="127.6" r="2.0" fill="#8d8d8d"/>
+<circle cx="269.8" cy="127.6" r="2.0" fill="#8d8d8d"/>
+<circle cx="412.6" cy="127.6" r="2.0" fill="#8d8d8d"/>
+<circle cx="487.7" cy="127.6" r="2.0" fill="#8d8d8d"/>
+<circle cx="522.2" cy="127.6" r="2.0" fill="#8d8d8d"/>
+<circle cx="125.0" cy="136.2" r="2.0" fill="#8d8d8d"/>
+<circle cx="352.6" cy="136.2" r="2.0" fill="#8d8d8d"/>
+<circle cx="487.7" cy="136.2" r="2.0" fill="#8d8d8d"/>
+<circle cx="522.2" cy="136.2" r="2.0" fill="#8d8d8d"/>
+<circle cx="530.8" cy="136.2" r="2.0" fill="#8d8d8d"/>
+<circle cx="125.0" cy="144.8" r="2.0" fill="#8d8d8d"/>
+<circle cx="394.9" cy="144.8" r="2.0" fill="#8d8d8d"/>
+<circle cx="125.0" cy="153.4" r="2.0" fill="#8d8d8d"/>
+<circle cx="394.9" cy="153.4" r="2.0" fill="#8d8d8d"/>
+<circle cx="446.6" cy="153.4" r="2.0" fill="#8d8d8d"/>
+<circle cx="523.1" cy="153.4" r="2.0" fill="#8d8d8d"/>
+<circle cx="530.8" cy="153.4" r="2.0" fill="#8d8d8d"/>
+<circle cx="131.6" cy="162.0" r="2.0" fill="#8d8d8d"/>
+<circle cx="269.8" cy="162.0" r="2.0" fill="#8d8d8d"/>
+<circle cx="407.9" cy="162.0" r="2.0" fill="#8d8d8d"/>
+<circle cx="490.8" cy="162.0" r="2.0" fill="#8d8d8d"/>
+<circle cx="522.2" cy="162.0" r="2.0" fill="#8d8d8d"/>
+<circle cx="131.6" cy="170.6" r="2.0" fill="#8d8d8d"/>
+<circle cx="380.2" cy="170.6" r="2.0" fill="#8d8d8d"/>
+<circle cx="476.9" cy="170.6" r="2.0" fill="#8d8d8d"/>
+<circle cx="159.2" cy="179.2" r="2.0" fill="#8d8d8d"/>
+<circle cx="394.1" cy="179.2" r="2.0" fill="#8d8d8d"/>
+<circle cx="476.9" cy="179.2" r="2.0" fill="#8d8d8d"/>
+<circle cx="522.2" cy="179.2" r="2.0" fill="#8d8d8d"/>
+<circle cx="269.8" cy="187.8" r="2.0" fill="#8d8d8d"/>
+<circle cx="394.1" cy="187.8" r="2.0" fill="#8d8d8d"/>
+<circle cx="476.9" cy="187.8" r="2.0" fill="#8d8d8d"/>
+<circle cx="522.2" cy="187.8" r="2.0" fill="#8d8d8d"/>
+<circle cx="269.8" cy="196.4" r="2.0" fill="#8d8d8d"/>
+<circle cx="407.9" cy="196.4" r="2.0" fill="#8d8d8d"/>
+<circle cx="269.8" cy="205.0" r="2.0" fill="#8d8d8d"/>
+<circle cx="407.9" cy="205.0" r="2.0" fill="#8d8d8d"/>
+<circle cx="476.9" cy="205.0" r="2.0" fill="#8d8d8d"/>
+<circle cx="518.4" cy="205.0" r="2.0" fill="#8d8d8d"/>
+<circle cx="325.0" cy="213.6" r="2.0" fill="#8d8d8d"/>
+<circle cx="394.1" cy="213.6" r="2.0" fill="#8d8d8d"/>
+<circle cx="476.9" cy="213.6" r="2.0" fill="#8d8d8d"/>
+<circle cx="518.4" cy="213.6" r="2.0" fill="#8d8d8d"/>
+<circle cx="394.1" cy="222.2" r="2.0" fill="#8d8d8d"/>
+<circle cx="412.6" cy="222.2" r="2.0" fill="#8d8d8d"/>
+<circle cx="448.8" cy="222.2" r="2.0" fill="#8d8d8d"/>
+<circle cx="487.7" cy="222.2" r="2.0" fill="#8d8d8d"/>
+<circle cx="494.9" cy="222.2" r="2.0" fill="#8d8d8d"/>
+<circle cx="407.9" cy="230.8" r="2.0" fill="#8d8d8d"/>
+<circle cx="446.6" cy="230.8" r="2.0" fill="#8d8d8d"/>
+<circle cx="479.7" cy="230.8" r="2.0" fill="#8d8d8d"/>
+<circle cx="522.2" cy="230.8" r="2.0" fill="#8d8d8d"/>
+<circle cx="523.1" cy="230.8" r="2.0" fill="#8d8d8d"/>
+<circle cx="530.8" cy="230.8" r="2.0" fill="#8d8d8d"/>
+<circle cx="407.9" cy="239.4" r="2.0" fill="#8d8d8d"/>
+<circle cx="446.6" cy="239.4" r="2.0" fill="#8d8d8d"/>
+<circle cx="479.7" cy="239.4" r="2.0" fill="#8d8d8d"/>
+<circle cx="522.2" cy="239.4" r="2.0" fill="#8d8d8d"/>
+<circle cx="523.1" cy="239.4" r="2.0" fill="#8d8d8d"/>
+<circle cx="530.8" cy="239.4" r="2.0" fill="#8d8d8d"/>
+<circle cx="543.5" cy="239.4" r="2.0" fill="#8d8d8d"/>
+<circle cx="407.9" cy="248.0" r="2.0" fill="#8d8d8d"/>
+<circle cx="448.8" cy="248.0" r="2.0" fill="#8d8d8d"/>
+<circle cx="487.7" cy="248.0" r="2.0" fill="#8d8d8d"/>
+<circle cx="522.2" cy="248.0" r="2.0" fill="#8d8d8d"/>
+<circle cx="530.8" cy="248.0" r="2.0" fill="#8d8d8d"/>
+<circle cx="407.9" cy="256.6" r="2.0" fill="#8d8d8d"/>
+<circle cx="476.9" cy="256.6" r="2.0" fill="#8d8d8d"/>
+<circle cx="522.2" cy="256.6" r="2.0" fill="#8d8d8d"/>
+<circle cx="530.8" cy="256.6" r="2.0" fill="#8d8d8d"/>
+<circle cx="407.9" cy="265.2" r="2.0" fill="#8d8d8d"/>
+<circle cx="490.8" cy="265.2" r="2.0" fill="#8d8d8d"/>
+<circle cx="522.2" cy="265.2" r="2.0" fill="#8d8d8d"/>
+<circle cx="530.8" cy="265.2" r="2.0" fill="#8d8d8d"/>
+<circle cx="407.9" cy="273.8" r="2.0" fill="#8d8d8d"/>
+<circle cx="518.4" cy="273.8" r="2.0" fill="#8d8d8d"/>
+<circle cx="530.8" cy="273.8" r="2.0" fill="#8d8d8d"/>
+<circle cx="446.6" cy="282.4" r="2.0" fill="#8d8d8d"/>
+<circle cx="487.7" cy="282.4" r="2.0" fill="#8d8d8d"/>
+<circle cx="523.1" cy="282.4" r="2.0" fill="#8d8d8d"/>
+<circle cx="446.6" cy="291.0" r="2.0" fill="#8d8d8d"/>
+<circle cx="523.1" cy="291.0" r="2.0" fill="#8d8d8d"/>
+<circle cx="446.6" cy="299.6" r="2.0" fill="#8d8d8d"/>
+<circle cx="523.1" cy="299.6" r="2.0" fill="#8d8d8d"/>
+<circle cx="530.8" cy="299.6" r="2.0" fill="#8d8d8d"/>
+<circle cx="476.9" cy="308.2" r="2.0" fill="#8d8d8d"/>
+<circle cx="485.2" cy="316.8" r="2.0" fill="#8d8d8d"/>
+<circle cx="487.7" cy="325.4" r="2.0" fill="#8d8d8d"/>
+<circle cx="504.0" cy="325.4" r="2.0" fill="#8d8d8d"/>
+<circle cx="511.5" cy="325.4" r="2.0" fill="#8d8d8d"/>
+<circle cx="522.2" cy="325.4" r="2.0" fill="#8d8d8d"/>
+<circle cx="490.8" cy="334.0" r="2.0" fill="#8d8d8d"/>
+<circle cx="523.1" cy="342.6" r="2.0" fill="#8d8d8d"/>
+<circle cx="530.8" cy="342.6" r="2.0" fill="#8d8d8d"/>
+<line x1="94" y1="76.0" x2="94" y2="101.8" stroke="#1f618d" stroke-width="1.4"/>
+<text class="sp" transform="translate(86,88.9) rotate(-90)" text-anchor="middle" fill="#1f618d">复用四套</text>
+<text class="lab" x="104" y="46" fill="#666">三十二套顶层切线；每行一套，点是 part 级边界年；蓝＝被复用</text>
+<text class="lab" x="628" y="74" fill="#666">解释力（780 对）</text>
+<text class="lab" x="628" y="104" text-anchor="end">传统</text>
+<rect x="636" y="92" width="33.7" height="15" fill="#1f618d"/>
+<text class="sp" x="673.7" y="104" fill="#333">28.6%</text>
+<text class="lab" x="628" y="132" text-anchor="end">范围</text>
+<rect x="636" y="120" width="12.4" height="15" fill="#1f618d"/>
+<text class="sp" x="652.4" y="132" fill="#333">10.5%</text>
+<text class="lab" x="628" y="164" text-anchor="end">残差</text>
+<rect x="636" y="152" width="84.3" height="15" fill="#c9c9c9"/>
+<text class="sp" x="724.3" y="164" fill="#333">71.4%</text>
+<text class="sp" x="628" y="196" fill="#666">三个数不构成一块饼。</text>
+<text class="sp" x="628" y="214" fill="#666">残差是“传统”之后剩下的；</text>
+<text class="sp" x="628" y="232" fill="#666">“范围”之后剩 89.5%。</text>
+<text class="sp" x="628" y="258" fill="#b03a2e">p=0.0005，显著但不多。</text>
+<text class="lab" x="24" y="398" fill="#666">左：40 部来源只用 32 套切线；蓝点为被 2—4 部共用的四套（×2、×3、×3、×4）。32 套展开共 124 条顶层切线。</text>
+<text class="lab" x="24" y="422" fill="#666">右：传统解释 28.6%，范围 10.5%，其余是组内差异——同一“传统”里各家切得也不一样。</text>
+<text class="lab" x="24" y="446" fill="#666">1500 与 1914 是仅有的两个穿透三组传统的门；1640 只在 9 部、1917 只在 10 部，都是中国教材。</text>
+</svg>

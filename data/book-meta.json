@@ -1,0 +1,20 @@
+{
+ "title": "裂图",
+ "subtitle": "切开之后，那道缝自己会怎样",
+ "author": "李毅芃",
+ "email": "1610369302@qq.com",
+ "date": "2026-11-29",
+ "license": "CC BY 4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "subjects": [
+  "复杂系统 Complex Systems",
+  "网络科学 Network Science",
+  "社会理论 Social Theory",
+  "科学方法论 Scientific Methodology",
+  "组织与审计 Organization and Audit"
+ ],
+ "abstract": "复杂系统的账天生两本：一本记实际发生的往来（Vol），一本记能被计入、能核对的部分（Cap）。差 Δ 不会消失，只会换出口：暗流、延迟、断裂、别人吞。把差换成比值 L = Vol/Cap，系统就能比较；把比值换成边界，就能问“它还撑得住吗”。本书给出三条边界：负载的平均线（L = 1）、断裂的峰值线（k = 2√c）、审计的覆盖率线（n/P）。三条线都不靠断言，靠可复算的表与可被否证的判断。八部分三十九章，从一台机器的账讲到文明的断代，末章列出五种零、十八份勘误与四处外部样本。",
+ "keywords": "两本账；接缝；负载；单缝容量；代数连通度；审计覆盖率；会师；边界动力学",
+ "title_en": "Graph Fracture",
+ "subtitle_en": "What the Seam Does After the Cut"
+}

@@ -1,0 +1,22 @@
+{
+ "generated_utc": "2026-11-27T16:16:24Z",
+ "root": "C:\\Users\\16103\\.pi\\agent\\sessions",
+ "n_files": 68,
+ "bytes": 450465611,
+ "n_sessions": 68,
+ "n_calls": 30694,
+ "n_user": 1234,
+ "n_tool": 31524,
+ "n_tool_err": 1451,
+ "n_req_err": 317,
+ "n_ctx_edit": 275,
+ "tok_total": 11802257909,
+ "tok_cache_r": 11744590463,
+ "tok_in": 33357011,
+ "cost_usd": 367.651132,
+ "cache_ratio": 0.9972,
+ "span": [
+  "2026-08-16T08:21:46Z",
+  "2026-11-27T16:16:21Z"
+ ]
+}

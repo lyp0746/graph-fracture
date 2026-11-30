@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="470" viewBox="0 0 780 470">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:"Noto Serif SC",serif;fill:#222}.lab{font-size:12px}.ttl{font-size:15px;font-weight:600}.sp{font-size:11.5px}.ax{stroke:#888}.g{stroke:#eee}</style>
+<text class="ttl" x="20" y="26">图 35.1　新码在边上：史料与拓扑各给一次</text>
+<text class="lab" x="24" y="86">边界落在哪个桶（长度归一为 100%）</text>
+<text class="lab" x="24" y="135">三传统 43 部</text>
+<rect x="170" y="120" width="340.0" height="22" fill="#1f618d" opacity="0.75"/>
+<text class="sp" x="215.0" y="135" text-anchor="middle" fill="#fff">189</text>
+<text class="lab" x="24" y="201">边缘 11 部</text>
+<rect x="170" y="186" width="99.5" height="22" fill="#1f618d" opacity="0.75"/>
+<rect x="269.5" y="186" width="240.5" height="22" fill="#b03a2e" opacity="0.75"/>
+<text class="sp" x="215.0" y="201" text-anchor="middle" fill="#fff">12</text>
+<text class="sp" x="389.8" y="201" text-anchor="middle" fill="#fff">29（70.7%）</text>
+<line x1="170" y1="248" x2="510" y2="248" stroke="#ddd"/>
+<text class="sp" x="170" y="268" fill="#666">蓝＝时代桶；红＝王朝/事件桶。两行共 230 条</text>
+<rect x="540" y="120" width="66" height="90" rx="6" fill="#eef3f7" stroke="#c9d6df"/>
+<rect x="676" y="120" width="66" height="90" rx="6" fill="#eef3f7" stroke="#c9d6df"/>
+<line x1="606" y1="145" x2="676" y2="145" stroke="#9fb6c6" stroke-width="1.6"/>
+<line x1="606" y1="165" x2="676" y2="165" stroke="#9fb6c6" stroke-width="1.6"/>
+<line x1="606" y1="185" x2="676" y2="185" stroke="#9fb6c6" stroke-width="1.6"/>
+<path d="M573,120 Q640,74 709,120" fill="none" stroke="#b03a2e" stroke-width="3"/>
+<text class="sp" x="640" y="76" text-anchor="middle" fill="#b03a2e">hub：38.8%｜12/12</text>
+<path d="M560,212 Q640,244 720,212" fill="none" stroke="#1f618d" stroke-width="2" stroke-dasharray="6 4"/>
+<text class="sp" x="640" y="264" text-anchor="middle" fill="#1f618d">bypass：20.0%｜4/12</text>
+<text class="sp" x="520" y="300" fill="#666">连两个度数最大的点，新边独吞近四成跨块往来，</text>
+<text class="sp" x="520" y="318" fill="#666">12 次里 12 次自己成为最大介数。</text>
+<text class="sp" x="520" y="342" fill="#666">连断口两端，份额两成，12 次里 4 次。</text>
+<text class="lab" x="24" y="420" fill="#666">左：三传统 189 条边界，王朝/事件桶 0 条；边缘 41 条里 29 条（70.7%）用这两个桶。新码只在边缘被记下来。</text>
+<text class="lab" x="24" y="444" fill="#666">右：中心的代偿把货吸到一条边上，边缘的代偿把它摊开——容量也一样：6 桥压到 3.08×封顶，摊成 54 桥 7.83×。</text>
+</svg>

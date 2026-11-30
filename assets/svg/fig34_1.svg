@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="470" viewBox="0 0 780 470">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:"Noto Serif SC",serif;fill:#222}.lab{font-size:12px}.ttl{font-size:15px;font-weight:600}.sp{font-size:11.5px}.ax{stroke:#888}.g{stroke:#eee}</style>
+<text class="ttl" x="20" y="26">图 34.1　词不共用，年也对不上：翻译的桥没有搭在词上</text>
+<line class="g" x1="171.9" y1="84" x2="171.9" y2="332"/>
+<text class="lab" x="171.9" y="350" text-anchor="middle" fill="#888">500</text>
+<line class="g" x1="281.2" y1="84" x2="281.2" y2="332"/>
+<text class="lab" x="281.2" y="350" text-anchor="middle" fill="#888">1000</text>
+<line class="g" x1="390.6" y1="84" x2="390.6" y2="332"/>
+<text class="lab" x="390.6" y="350" text-anchor="middle" fill="#888">1500</text>
+<line class="g" x1="478.1" y1="84" x2="478.1" y2="332"/>
+<text class="lab" x="478.1" y="350" text-anchor="middle" fill="#888">1900</text>
+<line class="ax" x1="150" y1="332" x2="500" y2="332"/>
+<text class="lab" x="325" y="372" text-anchor="middle">该词在各来源里起始的年份（点＝一部来源，横线＝中位）</text>
+<text class="lab" x="130" y="104" text-anchor="end">medieval</text>
+<circle cx="166.6" cy="91" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="166.6" cy="91" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="166.6" cy="91" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="166.6" cy="91" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="166.6" cy="91" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="166.6" cy="91" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="166.6" cy="91" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="166.6" cy="91" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="166.6" cy="91" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="166.6" cy="91" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="166.6" cy="109" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="171.9" cy="100" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="171.9" cy="100" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="191.3" cy="109" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="193.8" cy="100" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="272.5" cy="109" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="281.2" cy="100" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="281.2" cy="100" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="281.2" cy="100" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="281.2" cy="100" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="281.2" cy="100" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="281.2" cy="100" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="281.2" cy="100" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="325.0" cy="100" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<line x1="159.6" y1="91" x2="173.6" y2="91" stroke="#1f618d" stroke-width="3"/>
+<text class="sp" x="157.6" y="86" text-anchor="end" fill="#1f618d">476</text>
+<line x1="274.2" y1="100" x2="288.2" y2="100" stroke="#7f8c8d" stroke-width="3"/>
+<text class="sp" x="290.2" y="94" text-anchor="start" fill="#7f8c8d">1000</text>
+<line x1="184.3" y1="109" x2="198.3" y2="109" stroke="#b03a2e" stroke-width="3"/>
+<text class="sp" x="200.3" y="120" text-anchor="start" fill="#b03a2e">589</text>
+<text class="lab" x="130" y="162" text-anchor="end">early_modern</text>
+<circle cx="346.9" cy="149" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="346.9" cy="149" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="357.8" cy="149" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="357.8" cy="149" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="368.8" cy="158" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="379.7" cy="149" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="379.7" cy="158" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="379.7" cy="158" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="379.7" cy="158" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="380.3" cy="149" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="380.3" cy="149" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="380.3" cy="149" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="380.3" cy="149" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="380.3" cy="149" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="380.3" cy="167" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="390.6" cy="149" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="390.6" cy="149" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="390.6" cy="149" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="390.6" cy="158" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="390.6" cy="158" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="390.6" cy="158" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="390.6" cy="158" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="390.6" cy="158" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="390.6" cy="158" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="390.6" cy="158" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="390.6" cy="167" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="390.6" cy="167" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="390.6" cy="167" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="390.6" cy="167" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="390.6" cy="167" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="390.6" cy="167" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="394.3" cy="149" r="2.8" fill="#1f618d" opacity="0.5"/>
+<line x1="373.3" y1="149" x2="387.3" y2="149" stroke="#1f618d" stroke-width="3"/>
+<text class="sp" x="371.3" y="144" text-anchor="end" fill="#1f618d">1453</text>
+<line x1="383.6" y1="158" x2="397.6" y2="158" stroke="#7f8c8d" stroke-width="3"/>
+<text class="sp" x="399.6" y="152" text-anchor="start" fill="#7f8c8d">1500</text>
+<line x1="383.6" y1="167" x2="397.6" y2="167" stroke="#b03a2e" stroke-width="3"/>
+<text class="sp" x="399.6" y="178" text-anchor="start" fill="#b03a2e">1500</text>
+<text class="lab" x="130" y="220" text-anchor="end">modern</text>
+<circle cx="421.2" cy="225" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="421.2" cy="225" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="421.2" cy="225" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="421.2" cy="225" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="421.2" cy="225" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="421.2" cy="225" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="421.2" cy="225" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="421.2" cy="225" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="421.2" cy="225" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="445.3" cy="207" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="445.3" cy="216" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="445.3" cy="216" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="445.3" cy="216" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="445.3" cy="216" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="445.3" cy="216" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="445.3" cy="216" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="445.3" cy="216" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="445.3" cy="216" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="445.3" cy="216" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="445.3" cy="216" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="451.9" cy="216" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="453.8" cy="207" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="453.8" cy="207" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="453.8" cy="207" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="453.8" cy="207" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="453.8" cy="207" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="453.8" cy="207" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="453.8" cy="207" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="453.8" cy="207" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="453.8" cy="207" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="453.8" cy="207" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="453.8" cy="207" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="453.8" cy="207" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="456.2" cy="207" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="456.2" cy="216" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="456.2" cy="216" r="2.8" fill="#7f8c8d" opacity="0.5"/>
+<circle cx="465.0" cy="225" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="465.0" cy="225" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="478.1" cy="225" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="480.5" cy="225" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<line x1="446.8" y1="207" x2="460.8" y2="207" stroke="#1f618d" stroke-width="3"/>
+<text class="sp" x="444.8" y="202" text-anchor="end" fill="#1f618d">1789</text>
+<line x1="438.3" y1="216" x2="452.3" y2="216" stroke="#7f8c8d" stroke-width="3"/>
+<text class="sp" x="454.3" y="210" text-anchor="start" fill="#7f8c8d">1750</text>
+<line x1="414.2" y1="225" x2="428.2" y2="225" stroke="#b03a2e" stroke-width="3"/>
+<text class="sp" x="430.2" y="236" text-anchor="start" fill="#b03a2e">1640</text>
+<text class="lab" x="130" y="278" text-anchor="end">contemporary</text>
+<circle cx="481.8" cy="283" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="481.8" cy="283" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="481.8" cy="283" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="481.8" cy="283" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="481.8" cy="283" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="481.8" cy="283" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="481.8" cy="283" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="481.8" cy="283" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="481.8" cy="283" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="481.8" cy="283" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="488.0" cy="265" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="488.0" cy="265" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="488.0" cy="265" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="488.0" cy="265" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="488.0" cy="265" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="488.0" cy="265" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="488.0" cy="265" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="488.0" cy="265" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="488.0" cy="265" r="2.8" fill="#1f618d" opacity="0.5"/>
+<circle cx="488.0" cy="283" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<circle cx="488.8" cy="283" r="2.8" fill="#b03a2e" opacity="0.5"/>
+<line x1="481.0" y1="265" x2="495.0" y2="265" stroke="#1f618d" stroke-width="3"/>
+<text class="sp" x="479.0" y="260" text-anchor="end" fill="#1f618d">1945</text>
+<line x1="474.8" y1="283" x2="488.8" y2="283" stroke="#b03a2e" stroke-width="3"/>
+<text class="sp" x="490.8" y="294" text-anchor="start" fill="#b03a2e">1917</text>
+<circle cx="240" cy="404" r="4" fill="#1f618d"/>
+<text class="sp" x="248" y="408" fill="#666">欧洲中心</text>
+<circle cx="330" cy="404" r="4" fill="#7f8c8d"/>
+<text class="sp" x="338" y="408" fill="#666">全球史</text>
+<circle cx="420" cy="404" r="4" fill="#b03a2e"/>
+<text class="sp" x="428" y="408" fill="#666">中国教材</text>
+<text class="lab" x="560" y="86" fill="#666">102 个时期名怎么分</text>
+<text class="lab" x="552" y="118" text-anchor="end">欧洲独有</text>
+<rect x="560" y="106" width="180.0" height="16" fill="#1f618d" opacity="0.75"/>
+<text class="sp" x="746.0" y="118" fill="#333">37</text>
+<text class="lab" x="552" y="148" text-anchor="end">全球独有</text>
+<rect x="560" y="136" width="170.3" height="16" fill="#7f8c8d" opacity="0.75"/>
+<text class="sp" x="736.3" y="148" fill="#333">35</text>
+<text class="lab" x="552" y="178" text-anchor="end">中国独有</text>
+<rect x="560" y="166" width="87.6" height="16" fill="#b03a2e" opacity="0.75"/>
+<text class="sp" x="653.6" y="178" fill="#333">18</text>
+<text class="lab" x="552" y="208" text-anchor="end">三传统共用</text>
+<rect x="560" y="196" width="58.4" height="16" fill="#333" opacity="0.75"/>
+<text class="sp" x="624.4" y="208" fill="#333">12</text>
+<text class="sp" x="560" y="252" fill="#666">共用率 12/102 = 11.8%</text>
+<text class="sp" x="560" y="270" fill="#666">其中纯事件名 6 个</text>
+<text class="sp" x="560" y="296" fill="#666">类层上界：同刀对里</text>
+<text class="sp" x="560" y="314" fill="#666">308/668（46.1%）用同一类名字</text>
+<text class="lab" x="24" y="436" fill="#666">左：同一个词，三组起点。medieval 最大差 524 年（476 对 1000），modern 149 年，early_modern 47 年，contemporary 28 年。</text>
+<text class="lab" x="24" y="458" fill="#666">右：能共用的词只有一成，其中一半是事件专名。翻译的桥在事件上；时代只能折算——损耗就是左图那些横线的距离。</text>
+</svg>

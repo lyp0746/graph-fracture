@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="440" viewBox="0 0 700 440">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:"Noto Serif SC",serif;fill:#222}.lab{font-size:12px}.ttl{font-size:15px;font-weight:600}.sp{font-size:11.5px}.ax{stroke:#888}.g{stroke:#eee}</style>
+<text class="ttl" x="20" y="26">图 24.1　一成的捷径，四分之一到八成的货</text>
+<line class="g" x1="80" y1="352.0" x2="540" y2="352.0"/>
+<text class="lab" x="72" y="356.0" text-anchor="end">0</text>
+<line class="g" x1="80" y1="256.7" x2="540" y2="256.7"/>
+<text class="lab" x="72" y="260.7" text-anchor="end">30%</text>
+<line class="g" x1="80" y1="161.3" x2="540" y2="161.3"/>
+<text class="lab" x="72" y="165.3" text-anchor="end">60%</text>
+<line class="g" x1="80" y1="66.0" x2="540" y2="66.0"/>
+<text class="lab" x="72" y="70.0" text-anchor="end">90%</text>
+<text class="lab" x="80.0" y="368" text-anchor="middle">0</text>
+<text class="lab" x="150.8" y="368" text-anchor="middle">20</text>
+<text class="lab" x="292.3" y="368" text-anchor="middle">60</text>
+<text class="lab" x="504.6" y="368" text-anchor="middle">120</text>
+<line class="ax" x1="80" y1="352" x2="540" y2="352"/>
+<line class="ax" x1="80" y1="66" x2="80" y2="352"/>
+<text class="lab" x="310" y="390" text-anchor="middle">捷径条数</text>
+<text class="lab" transform="translate(34,209) rotate(-90)" text-anchor="middle">份额</text>
+<line x1="150.8" y1="352.0" x2="150.8" y2="331.0" stroke="#ddd"/>
+<line x1="292.3" y1="352.0" x2="292.3" y2="265.9" stroke="#ddd"/>
+<line x1="504.6" y1="352.0" x2="504.6" y2="190.6" stroke="#ddd"/>
+<path d="M80.0,352.0 L150.8,276.1 L292.3,162.9 L504.6,103.2" fill="none" stroke="#1f618d" stroke-width="2.4"/>
+<path d="M80.0,352.0 L150.8,331.0 L292.3,265.9 L504.6,190.6" fill="none" stroke="#b03a2e" stroke-width="2.4"/>
+<circle cx="150.8" cy="276.1" r="3.2" fill="#1f618d"/>
+<circle cx="150.8" cy="331.0" r="3.2" fill="#b03a2e"/>
+<text class="lab" x="156.8" y="270.1" fill="#1f618d">24%</text>
+<text class="lab" x="156.8" y="345.0" fill="#b03a2e">7%</text>
+<circle cx="292.3" cy="162.9" r="3.2" fill="#1f618d"/>
+<circle cx="292.3" cy="265.9" r="3.2" fill="#b03a2e"/>
+<text class="lab" x="298.3" y="156.9" fill="#1f618d">60%</text>
+<text class="lab" x="298.3" y="279.9" fill="#b03a2e">27%</text>
+<circle cx="504.6" cy="103.2" r="3.2" fill="#1f618d"/>
+<circle cx="504.6" cy="190.6" r="3.2" fill="#b03a2e"/>
+<text class="lab" x="510.6" y="97.2" fill="#1f618d">78%</text>
+<text class="lab" x="510.6" y="204.6" fill="#b03a2e">51%</text>
+<text class="lab" x="515.2" y="104.1" fill="#1f618d">暗流份额</text>
+<text class="lab" x="515.2" y="190.6" fill="#b03a2e">暗段份额</text>
+<text class="lab" x="80" y="404" fill="#666">同一棵树、同一批需求；蓝线是"多少货改道"，红线是"路有多少是新的"。两条线差 27 个百分点。</text>
+<text class="lab" x="80" y="426" fill="#666">绕行比（实际跳数/树路径跳数）：0.94 → 0.80 → 0.66。捷径越密，绕得越少。</text>
+</svg>

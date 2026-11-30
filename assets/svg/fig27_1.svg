@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="440" viewBox="0 0 700 440">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:"Noto Serif SC",serif;fill:#222}.lab{font-size:12px}.ttl{font-size:15px;font-weight:600}.sp{font-size:11.5px}.ax{stroke:#888}.g{stroke:#eee}</style>
+<text class="ttl" x="20" y="26">图 27.1　同一百条审计，池子一大就查不到</text>
+<line class="g" x1="90" y1="352.0" x2="530" y2="352.0"/>
+<text class="lab" x="82" y="356.0" text-anchor="end">0</text>
+<line class="g" x1="90" y1="270.3" x2="530" y2="270.3"/>
+<text class="lab" x="82" y="274.3" text-anchor="end">2%</text>
+<line class="g" x1="90" y1="188.6" x2="530" y2="188.6"/>
+<text class="lab" x="82" y="192.6" text-anchor="end">4%</text>
+<line class="g" x1="90" y1="106.9" x2="530" y2="106.9"/>
+<text class="lab" x="82" y="110.9" text-anchor="end">6%</text>
+<text class="lab" x="107.6" y="368" text-anchor="middle">64</text>
+<text class="lab" x="297.1" y="368" text-anchor="middle">128</text>
+<text class="lab" x="486.6" y="368" text-anchor="middle">256</text>
+<line class="ax" x1="90" y1="352" x2="530" y2="352"/>
+<line class="ax" x1="90" y1="66" x2="90" y2="352"/>
+<text class="lab" x="310" y="390" text-anchor="middle">叶子数 N（对数轴）</text>
+<text class="lab" transform="translate(44,209) rotate(-90)" text-anchor="middle">检出率（n=100 固定）</text>
+<path d="M107.6,110.0 L297.1,291.8 L486.6,337.0" fill="none" stroke="#b03a2e" stroke-width="2.4"/>
+<circle cx="107.6" cy="110.0" r="4" fill="#b03a2e"/>
+<text class="lab" x="115.6" y="102.0" fill="#b03a2e">5.9%</text>
+<circle cx="297.1" cy="291.8" r="4" fill="#b03a2e"/>
+<text class="lab" x="305.1" y="283.8" fill="#b03a2e">1.5%</text>
+<circle cx="486.6" cy="337.0" r="4" fill="#b03a2e"/>
+<text class="lab" x="494.6" y="329.0" fill="#b03a2e">0.4%</text>
+<text class="lab" x="90" y="404" fill="#666">固定查 100 条、m′=1.2；叶子从 64 翻到 128，命中从 5.7% 掉到 1.5%。</text>
+<text class="lab" x="90" y="426" fill="#666">这是推算（第 26 章的曲线 + P=C(N,2)），不是实测——外推方向可信，数值不可信。</text>
+</svg>

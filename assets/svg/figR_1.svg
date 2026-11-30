@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:"Noto Serif SC",serif;fill:#222}.lab{font-size:12px}.ttl{font-size:15px;font-weight:600}.sp{font-size:11.5px}.ax{stroke:#888}.g{stroke:#eee}</style>
+<text class="ttl" x="20" y="26">图 R.1　两书对偶：一张图，两个问法</text>
+<line x1="380" y1="86" x2="380" y2="360" stroke="#bbb" stroke-width="1.2"/>
+<text class="sp" x="380" y="74" text-anchor="middle" fill="#666">同一张图</text>
+<rect x="60" y="86" width="240" height="274" fill="#f7f9fb" stroke="#dde6ee"/>
+<text class="ttl" x="80" y="114" fill="#1f618d">另一侧：看见</text>
+<text class="sp" x="80" y="142" fill="#333">选码 q：切几块、按什么切</text>
+<text class="sp" x="80" y="166" fill="#333">代价：失真 D 与记号成本 R</text>
+<text class="sp" x="80" y="190" fill="#333">参数：预算 T、疲劳 λ、中心 μ</text>
+<text class="sp" x="80" y="214" fill="#333">极限：率—失真，内点解 v*</text>
+<rect x="460" y="86" width="240" height="274" fill="#fdf7f5" stroke="#f0ddd6"/>
+<text class="ttl" x="480" y="114" fill="#b03a2e">《裂图》：临界</text>
+<text class="sp" x="480" y="142" fill="#333">切开与补上：拆边、加边、加宽</text>
+<text class="sp" x="480" y="166" fill="#333">代价：Vol 与 Cap 的失配（L）</text>
+<text class="sp" x="480" y="190" fill="#333">参数：容量 c、谱隙 λ₂、介数</text>
+<text class="sp" x="480" y="214" fill="#333">极限：逾渗，角点解 k ≤ 2√c</text>
+<path d="M300,176 L460,176" stroke="#999" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#a)"/>
+<path d="M300,236 L460,236" stroke="#999" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#a)"/>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#999"/></marker></defs>
+<text class="lab" x="380" y="204" text-anchor="middle" fill="#777">同一批接缝</text>
+<text class="lab" x="380" y="262" text-anchor="middle" fill="#777">一个问"划在哪"，一个问"缝怎么裂"</text>
+<text class="sp" x="60" y="392" fill="#666">两处不可代入：内点解（v*）与角点解（k_eq）；连续失真（D）与无量纲负载（L）。</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="440" viewBox="0 0 700 440">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:"Noto Serif SC",serif;fill:#222}.lab{font-size:12px}.ttl{font-size:15px;font-weight:600}.sp{font-size:11.5px}.ax{stroke:#888}.g{stroke:#eee}</style>
+<text class="ttl" x="20" y="26">图 25.1　暗流按 1−e^(−κm) 长，κ=0.0137</text>
+<line class="g" x1="80" y1="352.0" x2="550" y2="352.0"/>
+<text class="lab" x="72" y="356.0" text-anchor="end">0</text>
+<line class="g" x1="80" y1="276.7" x2="550" y2="276.7"/>
+<text class="lab" x="72" y="280.7" text-anchor="end">25%</text>
+<line class="g" x1="80" y1="201.5" x2="550" y2="201.5"/>
+<text class="lab" x="72" y="205.5" text-anchor="end">50%</text>
+<line class="g" x1="80" y1="126.2" x2="550" y2="126.2"/>
+<text class="lab" x="72" y="130.2" text-anchor="end">75%</text>
+<text class="lab" x="80.0" y="368" text-anchor="middle">0</text>
+<text class="lab" x="147.1" y="368" text-anchor="middle">20</text>
+<text class="lab" x="281.4" y="368" text-anchor="middle">60</text>
+<text class="lab" x="415.7" y="368" text-anchor="middle">100</text>
+<text class="lab" x="550.0" y="368" text-anchor="middle">140</text>
+<line class="ax" x1="80" y1="352" x2="550" y2="352"/>
+<line class="ax" x1="80" y1="66" x2="80" y2="352"/>
+<text class="lab" x="315" y="390" text-anchor="middle">捷径条数 m</text>
+<text class="lab" transform="translate(34,209) rotate(-90)" text-anchor="middle">暗流份额</text>
+<path d="M80.0,352.0 L86.7,343.9 L93.4,335.9 L100.1,328.2 L106.9,320.7 L113.6,313.5 L120.3,306.4 L127.0,299.5 L133.7,292.7 L140.4,286.2 L147.1,279.8 L153.9,273.7 L160.6,267.6 L167.3,261.8 L174.0,256.1 L180.7,250.5 L187.4,245.1 L194.1,239.9 L200.9,234.8 L207.6,229.8 L214.3,225.0 L221.0,220.3 L227.7,215.7 L234.4,211.3 L241.1,206.9 L247.9,202.7 L254.6,198.6 L261.3,194.6 L268.0,190.7 L274.7,187.0 L281.4,183.3 L288.1,179.7 L294.9,176.2 L301.6,172.8 L308.3,169.5 L315.0,166.3 L321.7,163.2 L328.4,160.2 L335.1,157.2 L341.9,154.4 L348.6,151.6 L355.3,148.8 L362.0,146.2 L368.7,143.6 L375.4,141.1 L382.1,138.7 L388.9,136.3 L395.6,134.0 L402.3,131.8 L409.0,129.6 L415.7,127.4 L422.4,125.4 L429.1,123.4 L435.9,121.4 L442.6,119.5 L449.3,117.7 L456.0,115.8 L462.7,114.1 L469.4,112.4 L476.1,110.7 L482.9,109.1 L489.6,107.5 L496.3,106.0 L503.0,104.5 L509.7,103.1 L516.4,101.7 L523.1,100.3 L529.9,99.0 L536.6,97.7 L543.3,96.4 L550.0,95.2" fill="none" stroke="#1f618d" stroke-width="2"/>
+<circle cx="147.1" cy="280.0" r="4" fill="#b03a2e"/>
+<text class="lab" x="155.1" y="272.0" fill="#b03a2e">24%</text>
+<circle cx="281.4" cy="172.9" r="4" fill="#b03a2e"/>
+<text class="lab" x="289.4" y="164.9" fill="#b03a2e">60%</text>
+<circle cx="482.9" cy="116.3" r="4" fill="#b03a2e"/>
+<text class="lab" x="490.9" y="108.3" fill="#b03a2e">78%</text>
+<text class="lab" x="402.3" y="165.3" fill="#1f618d">拟合：1−e^(−0.0137m)</text>
+<text class="lab" x="90.1" y="81.1" fill="#666" font-size="11">1/κ ≈ 73</text>
+<text class="lab" x="80" y="404" fill="#666">红点是三个 q 的实测中位（20/60/120 条）；1/κ≈73 意为一条捷径平均接住七十三分之一；15 点平均误差 5.3%。</text>
+<text class="lab" x="80" y="426" fill="#666">曲线永远到不了 100%——所以暗流压不到零。</text>
+</svg>

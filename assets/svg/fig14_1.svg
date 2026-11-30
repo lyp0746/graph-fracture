@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="470" viewBox="0 0 780 470">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:"Noto Serif SC",serif;fill:#222}.lab{font-size:12px}.ttl{font-size:15px;font-weight:600}.sp{font-size:11.5px}.ax{stroke:#888}.g{stroke:#eee}</style>
+<text class="ttl" x="20" y="26">图 14.1　三条通道：省在一边，付在另一边</text>
+<rect x="24" y="62" width="172" height="80" rx="3" fill="#f7f9fb" stroke="#dbe4ea"/>
+<text class="lab" x="36" y="86">供应商</text>
+<text class="sp" x="36" y="106" fill="#555">省的：重算与赔付</text>
+<text class="sp" x="36" y="124" fill="#888">（价格账只记 +0.6%）</text>
+<line x1="204" y1="102" x2="272" y2="102" stroke="#9a9a9a"/>
+<path d="M272,102 l-7,-4 l0,8 z" fill="#9a9a9a"/>
+<text class="sp" x="238" y="94" text-anchor="middle" fill="#777">价格账不通</text>
+<rect x="286" y="62" width="222" height="80" rx="3" fill="#fbeeec" stroke="#e8cfcb"/>
+<text class="lab" x="298" y="86">用户</text>
+<text class="sp" x="298" y="106" fill="#8c3b2e">付的：8.90% 的活跃时间</text>
+<text class="sp" x="298" y="124" fill="#8c3b2e">其中 87.5% 在等超时</text>
+<rect x="24" y="172" width="172" height="80" rx="3" fill="#f7f9fb" stroke="#dbe4ea"/>
+<text class="lab" x="36" y="196">维护方</text>
+<text class="sp" x="36" y="216" fill="#555">省的：跨块边</text>
+<text class="sp" x="36" y="234" fill="#888">（一条折 441 条内部边）</text>
+<line x1="204" y1="212" x2="272" y2="212" stroke="#9a9a9a"/>
+<path d="M272,212 l-7,-4 l0,8 z" fill="#9a9a9a"/>
+<text class="sp" x="238" y="204" text-anchor="middle" fill="#777">应力留在原缝</text>
+<rect x="286" y="172" width="222" height="80" rx="3" fill="#fbeeec" stroke="#e8cfcb"/>
+<text class="lab" x="298" y="196">接缝</text>
+<text class="sp" x="298" y="216" fill="#8c3b2e">付的：92.8% 在同一处再断</text>
+<text class="sp" x="298" y="234" fill="#8c3b2e">断点不搬：1 处 vs 15 处</text>
+<rect x="24" y="282" width="172" height="80" rx="3" fill="#f7f9fb" stroke="#dbe4ea"/>
+<text class="lab" x="36" y="306">审计方</text>
+<text class="sp" x="36" y="326" fill="#555">省的：核验预算</text>
+<text class="sp" x="36" y="344" fill="#888">（把 64 格并成 8 格）</text>
+<line x1="204" y1="322" x2="272" y2="322" stroke="#9a9a9a"/>
+<path d="M272,322 l-7,-4 l0,8 z" fill="#9a9a9a"/>
+<text class="sp" x="238" y="314" text-anchor="middle" fill="#777">合并单元</text>
+<rect x="286" y="282" width="222" height="80" rx="3" fill="#fbeeec" stroke="#e8cfcb"/>
+<text class="lab" x="298" y="306">全网</text>
+<text class="sp" x="298" y="326" fill="#8c3b2e">付的：1,988 对进入盲区</text>
+<text class="sp" x="298" y="344" fill="#8c3b2e">= 98.6%（共 2,016 对）</text>
+<text class="lab" x="540" y="96" fill="#666">三种转移，不是三种腐败。</text>
+<text class="sp" x="540" y="116" fill="#666">一条是账不通，</text>
+<text class="sp" x="540" y="134" fill="#666">一条是应力没处走，</text>
+<text class="sp" x="540" y="152" fill="#666">一条是分母被改小。</text>
+<text class="sp" x="540" y="186" fill="#999">三条都无需恶意：</text>
+<text class="sp" x="540" y="204" fill="#999">只要账不共，</text>
+<text class="sp" x="540" y="222" fill="#999">成本就落在</text>
+<text class="sp" x="540" y="240" fill="#999">记了它的那本账上。</text>
+<text class="lab" x="24" y="404" fill="#666">三个数不可相加：8.90% 是一次中断占活跃时间；92.8% 是 24 轮里同一处再断的比例；98.6% 是未被核对的对数占比。</text>
+<text class="lab" x="24" y="428" fill="#666">硬度也不同：第一条 A 级（本机日志），后两条 C 级（合成图与推算）。本章不给合计数，只给三条通道。</text>
+<text class="sp" x="24" y="452" fill="#999">数据：表 25、表 4、第 27 章 27.4 节；脚本 analysis/derive_commontable.py、make_fig_p4.py。</text>
+</svg>

@@ -1,0 +1,64 @@
+<h2 class="chapter">术语与符号</h2>
+<p class="lead">一页纸。正文每章的"本章记号"框是这一页的切片；两者冲突时以本章框为准（它只在本章有效）。</p>
+<p class="lead">分级 A／B／C 的含义见 <code>MASTER.md</code> §1：A 官方可复现／B 稳定公开估计／C 稀疏·构造·思辨。</p>
+<h3>一　四个公理量</h3>
+<table class="nat">
+<thead><tr><th>记号</th><th>中文名</th><th>定义</th><th>出现</th></tr></thead>
+<tbody>
+<tr><td><b>Vol</b></td><td>体积账</td><td>一个系统里实际发生的往来量（按点对数计）</td><td>第 2 章</td></tr>
+<tr><td><b>Cap</b></td><td>割边账</td><td>接缝上能被计入、能核对的那部分往来量</td><td>第 2 章</td></tr>
+<tr><td><b>Δ</b></td><td>差</td><td>Vol − Cap</td><td>第 2 章</td></tr>
+<tr><td><b>L</b></td><td>负载</td><td>Vol ÷ Cap；<code>L > c</code> 即失效</td><td>第 3 章</td></tr>
+</tbody></table>
+<h3>二　切分与容量</h3>
+<table class="nat">
+<thead><tr><th>记号</th><th>中文名</th><th>定义</th><th>出现</th></tr></thead>
+<tbody>
+<tr><td><b>k</b></td><td>格数</td><td>码的粗细：把世界切成几块</td><td>3、4、8</td></tr>
+<tr><td><b>c</b></td><td>单缝容量</td><td>一条缝能吃多少次核实；<b>判据口径按对数计</b>；未自测，代理见 E.7 三档（ρ·r/b）</td><td>3、8、16、38</td></tr>
+<tr><td><b>K_code</b></td><td>码的上限</td><td>五道防线串联取 min，结果是个位数</td><td>第 8 章</td></tr>
+<tr><td><b>K_island</b></td><td>孤岛数</td><td>图碎成几块；<code>K_island ≈ k/(2√c)</code>，<code>k ≤ 2√c</code> 时为一</td><td>3、38</td></tr>
+<tr><td><b>λ₂</b></td><td>代数连通度</td><td>拉普拉斯矩阵第二小特征值（第 18 章用邻接，20 章起用拉普拉斯）</td><td>18 起</td></tr>
+<tr><td><b>λ₃</b></td><td>第三特征值</td><td>最慢的内部模式；<code>S = λ₃/λ₂</code> 量两块性</td><td>21</td></tr>
+<tr><td><b>W / R</b></td><td>窗口宽度 / 时标比</td><td><code>W = β₂ − β₁</code>，<code>R = β₂/β₁</code>；差不动、比在动</td><td>20</td></tr>
+<tr><td><b>γ</b></td><td>抓取率</td><td><code>λ₂ ÷ (4m/n)</code>；分解为跨块 0.563 ＋ 块内 0.188；随 m 的两段斜率 −0.02／−0.37</td><td>18</td></tr>
+<tr><td><b>ε</b></td><td>块内均方根差</td><td>Fiedler 向量把两块拉到 ±1 后，块内位移的均方根；中位 0.0939；比值 <code>4/ε²</code></td><td>18</td></tr>
+<tr><td><b>W（权）</b></td><td>跨块边权之和</td><td>加权上界 <code>λ₂ ≤ 4W/n</code>；与窗口 W 同名不同物，只在本页分开写</td><td>18</td></tr>
+<tr><td><b>ℓ</b></td><td>边界层厚度</td><td>每点的外部（跨块）伙伴数；<code>L = Nℓ/(Bc)</code>；ℓ/N→0 为稀疏相</td><td>3、18</td></tr>
+<tr><td><b>跨块均方差</b></td><td>接缝落差（实测）</td><td>两块均值拉到 ±1 后，跨块边两端差值的均方根；<b>满格 2</b></td><td>18</td></tr>
+<tr><td><b>满格率</b></td><td>落差 ÷ 满格</td><td>跨块均方差 ÷ 2；合成哑铃 100%，十个真实网络 0.8%—48%</td><td>18</td></tr>
+<tr><td><b>θ</b></td><td>ℓ 的标度</td><td><code>ℓ ∝ N^θ</code>；负载对 N 的指数 <code>α = 1 + θ</code></td><td>3</td></tr>
+</tbody></table>
+<h3>三　两条计数律</h3>
+<table class="nat">
+<thead><tr><th>记号</th><th>中文名</th><th>定义</th><th>出现</th></tr></thead>
+<tbody>
+<tr><td><b>κ</b></td><td>捷径捕获率</td><td>暗流份额 <code>1 − e^(−κm)</code>；实测 0.0137，<code>1/κ ≈ 73</code></td><td>25</td></tr>
+<tr><td><b>m′</b></td><td>有效指数</td><td>检出律 <code>1 − (1 − n/P)^m′</code>；<b>不是常数</b>：1.23 → 1.92</td><td>26</td></tr>
+<tr><td><b>P</b></td><td>潜在池</td><td>只知"可能连上"的叶对数</td><td>26</td></tr>
+</tbody></table>
+<h3>四　三个价</h3>
+<table class="nat">
+<thead><tr><th>记号</th><th>中文名</th><th>定义</th><th>出现</th></tr></thead>
+<tbody>
+<tr><td><b>Z</b></td><td>重连阻抗</td><td>断供后每 token 单价 ÷ 断供前；中位 1.006</td><td>9</td></tr>
+<tr><td><b>Z_m</b></td><td>冷热单价比</td><td>冷启动 ÷ 稳态；18.52（受控 17.84／17.42）</td><td>10</td></tr>
+<tr><td><b>囚禁强度</b></td><td>迁移价 ÷ 中断价</td><td>18.52 ÷ 1.006 = 18.4；<b>单价比，不是账单比</b></td><td>11</td></tr>
+</tbody></table>
+<h3>五　三处不许混的口径</h3>
+<ol>
+<li>1. <b>单价 vs 账单</b>：18.52 是每 token 的价比；换成全年账单只有 3.8%。凡倍数必问"分子分母各是什么"。</li>
+<li>2. <b>活跃时间 vs 墙钟</b>：7.57 h ÷ 85.1 h = 8.90%；换墙钟分母（893.4 h）是 0.85%；换日历（2,479.9 h）是 0.31%。</li>
+<li>3. <b>名 vs 桶</b>：词"中世纪"三组都落 476（差 0 年）；桶 <code>medieval</code> 的起点差 524 年。两层不能互相替代。</li>
+</ol>
+<h3>六　一符多义（三处，已标）</h3>
+<ul>
+<li><b>K</b>：正文分名 <code>K_island</code>／<code>K_code</code>；底稿 CSV 列名仍作 <code>K</code>（<code>fracture.csv</code>），理由见第 39 章 39.3。</li>
+<li><b>m</b>：第 3 章接缝条数、第 16 章跨块边数、第 24 章捷径条数——从未在同一章出现。</li>
+<li><b>W</b>：第 20 章窗口宽度、第 18 章跨块边权之和——同名不同物，同一章内不并写。</li>
+<li><b>R</b>：第 18 章 <code>R = λₙ/λ₂</code>（时标比）；第 11 章 <code>R_谱 = 236</code> 是同一件事的谱版说法；第 16 章 <code>R4</code> 是"承载力"缺口的编号，不是量。</li>
+</ul>
+<h3>七　与姊妹篇的对偶</h3>
+<p>姊妹篇的 <code>q / v / D / R / w / T / λ / μ</code> 与本书的 <code>k / L / Vol / Cap / c / λ₂</code> 是<b>同题异侧</b>：那一本问"划在哪"，本书问"缝怎么裂"。逐项对照见卷首表 R.2；<b>两处不能代入</b>：内点解（v\*）与角点解（k_eq = 2√c）；连续失真（D）与无量纲负载（L）。</p>
+<h3>八　表号分两段</h3>
+<p><b>0—45 是底稿号</b>（一份数据落地一个号；36—45 那十张另有印张题注）；<b>46—106 是印张号</b>（页上那张表一个号）。 一张底稿可对多张印张（表 9 在第 26 章有七张），所以两个号不能互相代入。读法见 39.2；全表见 <code>analysis/INDEX-BOOK.md</code>。</p>

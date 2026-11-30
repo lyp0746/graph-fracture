@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="400" viewBox="0 0 680 400">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:"Noto Serif SC",serif;fill:#222}.lab{font-size:12px}.ttl{font-size:15px;font-weight:600}.ax{stroke:#888}.g{stroke:#eee}</style>
+<text class="ttl" x="50" y="26">图 7.1　整数刀占比：按传统与体裁</text>
+<line class="g" x1="110.0" y1="46" x2="110.0" y2="350"/>
+<text class="lab" x="110.0" y="368" text-anchor="middle">0%</text>
+<line class="g" x1="215.0" y1="46" x2="215.0" y2="350"/>
+<text class="lab" x="215.0" y="368" text-anchor="middle">25%</text>
+<line class="g" x1="320.0" y1="46" x2="320.0" y2="350"/>
+<text class="lab" x="320.0" y="368" text-anchor="middle">50%</text>
+<line class="g" x1="425.0" y1="46" x2="425.0" y2="350"/>
+<text class="lab" x="425.0" y="368" text-anchor="middle">75%</text>
+<line class="g" x1="530.0" y1="46" x2="530.0" y2="350"/>
+<text class="lab" x="530.0" y="368" text-anchor="middle">100%</text>
+<text class="lab" x="102" y="58.7" text-anchor="end">全球史</text>
+<rect x="110" y="46.0" width="345.2" height="17.3" fill="#b03a2e" opacity="0.85"/>
+<text class="lab" x="461.2" y="58.7" fill="#b03a2e">82.2%　n=45</text>
+<text class="lab" x="102" y="84.0" text-anchor="end">专题论著</text>
+<rect x="110" y="71.3" width="186.5" height="17.3" fill="#b9770e" opacity="0.85"/>
+<text class="lab" x="302.5" y="84.0" fill="#b9770e">44.4%　n=9</text>
+<text class="lab" x="102" y="109.3" text-anchor="end">教科书</text>
+<rect x="110" y="96.7" width="152.9" height="17.3" fill="#b9770e" opacity="0.85"/>
+<text class="lab" x="268.9" y="109.3" fill="#b9770e">36.4%　n=33</text>
+<text class="lab" x="102" y="134.7" text-anchor="end">通史</text>
+<rect x="110" y="122.0" width="136.5" height="17.3" fill="#b9770e" opacity="0.85"/>
+<text class="lab" x="252.5" y="134.7" fill="#b9770e">32.5%　n=114</text>
+<text class="lab" x="102" y="160.0" text-anchor="end">工具书</text>
+<rect x="110" y="147.3" width="81.9" height="17.3" fill="#1f618d" opacity="0.85"/>
+<text class="lab" x="197.9" y="160.0" fill="#1f618d">19.5%　n=41</text>
+<text class="lab" x="102" y="185.3" text-anchor="end">欧洲史</text>
+<rect x="110" y="172.7" width="62.6" height="17.3" fill="#1f618d" opacity="0.85"/>
+<text class="lab" x="178.6" y="185.3" fill="#1f618d">14.9%　n=87</text>
+<text class="lab" x="102" y="210.7" text-anchor="end">伊斯兰</text>
+<rect x="110" y="198.0" width="52.5" height="17.3" fill="#1f618d" opacity="0.85"/>
+<text class="lab" x="168.5" y="210.7" fill="#1f618d">12.5%　n=8</text>
+<text class="lab" x="102" y="236.0" text-anchor="end">中国史</text>
+<rect x="110" y="223.3" width="51.7" height="17.3" fill="#1f618d" opacity="0.85"/>
+<text class="lab" x="167.7" y="236.0" fill="#1f618d">12.3%　n=57</text>
+<text class="lab" x="102" y="261.3" text-anchor="end">编年史</text>
+<rect x="110" y="248.7" width="12.6" height="17.3" fill="#117a65" opacity="0.85"/>
+<text class="lab" x="128.6" y="261.3" fill="#117a65">3.0%　n=33</text>
+<text class="lab" x="102" y="286.7" text-anchor="end">东亚前现代</text>
+<rect x="110" y="274.0" width="0.0" height="17.3" fill="#117a65" opacity="0.85"/>
+<text class="lab" x="116.0" y="286.7" fill="#117a65">0.0%　n=13</text>
+<text class="lab" x="102" y="312.0" text-anchor="end">美洲</text>
+<rect x="110" y="299.3" width="0.0" height="17.3" fill="#117a65" opacity="0.85"/>
+<text class="lab" x="116.0" y="312.0" fill="#117a65">0.0%　n=6</text>
+<text class="lab" x="102" y="337.3" text-anchor="end">非洲</text>
+<rect x="110" y="324.7" width="0.0" height="17.3" fill="#117a65" opacity="0.85"/>
+<text class="lab" x="116.0" y="337.3" fill="#117a65">0.0%　n=6</text>
+<line class="ax" x1="110" y1="46" x2="110" y2="350"/>
+</svg>

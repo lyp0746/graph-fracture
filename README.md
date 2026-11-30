@@ -4,7 +4,8 @@
 *What the Seam Does After the Cut*
 
 > **系列**：《有限系统的取舍》双子篇之一（《粗码》／《裂图》），与《粗码》**互为背景**——两本独立成书，可各自先读；不是续集，不是上下篇。
-> **当前版本**：**2026-11-30**（本地修订，尚未申请 DOI）——**8 部分 39 章**；正文 **261,758 汉字**；**45 图／46 张底稿表（0—45）＋61 张印张表（46—106）**；印刷版 **728 页**（A4）、电子阅读版 **1,031 页**（B5）；EPUB／网页版／Markdown 齐备。
+> **DOI**：[10.5281/zenodo.24681386](https://doi.org/10.5281/zenodo.24681386)（概念 DOI [10.5281/zenodo.24681385](https://doi.org/10.5281/zenodo.24681385)）
+> **当前版本**：**2026-11-30**——**8 部分 39 章**；正文 **261,758 汉字**；**45 图／46 张底稿表（0—45）＋61 张印张表（46—106）**；印刷版 **728 页**（A4）、电子阅读版 **1,031 页**（B5）；EPUB／网页版／Markdown 齐备。
 > **许可**：CC BY 4.0 ｜ **下载**：见 [Releases](../../releases)，先看 `graph-fracture-print.pdf`（印刷版）。
 > **可视化阅读台**：`graph-fracture-reader.html`（三档阅读＋章末审问卡＋公式推演）与 `graph-fracture-explorer.html`（章际引用／附录台账／图件账），均为离线单文件。
 
@@ -134,6 +135,6 @@ bash scripts/release.sh              # release/：PDF/EPUB/HTML/MD/可视化 + M
 > 李毅芃（2026）.《裂图：切开之后，那道缝自己会怎样》. GitHub.
 > Li Yipeng (2026). *Graph Fracture: What the Seam Does After the Cut*. GitHub.
 
-尚未申请 DOI。若引用某次具体修订，请附 tag（例如 `2026-11-30`）。
+DOI：[10.5281/zenodo.24681386](https://doi.org/10.5281/zenodo.24681386)（概念 DOI [10.5281/zenodo.24681385](https://doi.org/10.5281/zenodo.24681385)）。若引用某次具体修订，请附 tag（例如 `2026-11-30`）。
 
 **许可**：正文与图件 CC BY 4.0；代码 MIT（见 `LICENSE`、`LICENSE-MIT`）。

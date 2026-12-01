@@ -31,18 +31,18 @@ BACK = [
 ]
 
 # 特性开关：默认全关；打开即改变版式，改前先量页数
-MERGE_PARAGRAPHS = True
+MERGE_PARAGRAPHS = False
 FORMULA_LAB = True
 FLOW_TABLES = True
 PART_ART = True
 EXTRA_TERMS = True
 
 # 引擎读取的键名（小写）
-merge_paragraphs = MERGE_PARAGRAPHS
+merge_paragraphs = False
 formula_lab = FORMULA_LAB
 flow_tables = FLOW_TABLES
 part_art = PART_ART
 extra_terms = EXTRA_TERMS
-inject_titles = True
+inject_titles = False
 front = FRONT
 back = BACK

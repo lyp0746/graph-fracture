@@ -304,6 +304,10 @@ def main():
         html = inject_placeholders(html)
         all_assets |= collect_assets(html)
         md = html_to_md(html, chap_level)
+        if fname.startswith("ch") and not md.lstrip().startswith("#"):
+            # 本书的章标题只存在于 parts.json（源文件无 <h2>，由构建期注入）；
+            # 不补这一行，Markdown 版整本没有章标题、也没有目录。
+            md = ("#" * chap_level) + " " + title + "\n\n" + md
         files.append((anchor, title, md, fname))
 
     # 版权页
@@ -346,7 +350,11 @@ def main():
             with open(os.path.join(SOURCE, ch["file"]), encoding="utf-8") as f:
                 html = inject_placeholders(f.read())
             all_assets |= collect_assets(html)
-            combined.append(html_to_md(html, chap_level=2).strip() + "\n\n---\n")
+            head = f"## 第{ch['no']}章　{ch['title']}"
+            body = html_to_md(html, chap_level=2).strip()
+            if not body.lstrip().startswith("#"):
+                body = head + "\n\n" + body
+            combined.append(body + "\n\n---\n")
     combined.append("# 结语与附录\n")
     for title, fname, anchor in BACK:
         p = os.path.join(SOURCE, fname)

@@ -1,3 +1,10 @@
+## 2026-12-01　构建引擎收敛、EPUB 图片位图化、部分导语统一
+
+- **构建收敛**：`build_book.py / build_epub.py / build_markdown.py` 从 800—1070 行的独立副本改为三行薄壳，引擎只有一份（`_series/tools/bookkit/{book,epub,markdown}.py`）；本仓只保留 `build_config.py`（FRONT/BACK 清单 + 五个特性开关）。改版式请改 bookkit，不要再改本仓脚本。
+- **EPUB 图片**：读者端（Kindle／多看／部分 Kobo）不渲染 `<img src="*.svg">`，电子书此前实际是“无图”。现在打包前把每张 SVG 位图化为 2 倍 PNG（pymupdf；它不吃的 SVG 走“内联 → Chrome 一页 PDF → 位图”）。PDF/HTML 仍用矢量 SVG。
+- **部分导语统一**：五步骨架（上一部分的硬结论 → 未答问题 → 本部分的章序 → 到末拿到什么 → 让出什么），补上缺失的过渡句；最薄的部分补了实质段落。
+- 页数与章书签已复核；`release/` 已重建。
+
 ## 2026-12-01　场景标记与 Markdown 章标题
 
 - 第 1/13/14/15/18/20/25/27/38/39 章补 `class="lead"`：这十章的开篇引子此前没有场景标记（其余 29 章用 `<blockquote>场景｜…`），排版上被当成普通段落。

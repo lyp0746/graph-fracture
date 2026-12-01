@@ -1451,7 +1451,7 @@ a { color: #0066cc; text-decoration: none; }
 <p>本章只用得上"差"这个名字；其余三个在下一章定义。一个字母只在一个意思上用，两用的会在用到的那一章点名分开。</p>
 <div class="box box-do"><b>本章主张</b>　账对不上，是因为账本来就有两本：一本记实际发生的，一本记能被计入的。五个人的每一句话都能在他们的著作、账簿或史料里找到出处；这场见面是虚构的——用的是《故事新编》的老办法，让不同年代的人坐到最后一件当代事务前面，各自按自己那套码说话，说漏的地方由读者看。</div>
 <h3 id="sec1-1">1.1　桌上那两张纸</h3>
-<p>2026 年 11 月 27 日，晚上。一张长桌，五个人，他们不生活在同一个年代。</p>
+<p class="lead">2026 年 11 月 27 日，晚上。一张长桌，五个人，他们不生活在同一个年代。</p>
 <p>左手第一个是唐宪宗朝的中书舍人李吉甫（后来做到宰相），元和二年（807）十二月刚把《元和国计簿》呈上去；他旁边是意大利的方济各会修士卢卡·帕乔利，1494 年在威尼斯印了一本大书，其中一章讲怎么记账；再过去是苏格兰的亚当·斯密，1776 年刚写完那本讲国民财富的书；对面是德意志的马克斯·韦伯，1922 年他的《经济与社会》正在排印，人已经不在了；末座是美国的赫伯特·西蒙，1971 年他在一篇文章里写下了一句后来被引滥了的话。</p>
 <p>先说这两张纸是怎么到桌上的。唐那张，是我从《唐会要》卷八十四抄下来的。抄到"并不申户口数"五个字时停了一下，因为这句话不像账，像一句交代。2026 那张，是凌晨三点从日志里导出的。导出的时候我没想好要拿它做什么，只觉得三万次调用、三百多美元，总要留一份。现在它们并排摆在桌上，中间隔着五个人的手。</p>
 
@@ -4940,8 +4940,8 @@ B 臂： (0.58822 − 0.09923) / 46 = 1.06×10⁻²</code></pre>
 <p>本部分放开"两本账可以各记各的"这条假设。放开之后要付的账，从本章算到第 17 章。先把边界说清：<b>这里的"群体"不是一个新对象，是一个新单位</b>——同一批真实调用、同一张拓扑，换一个公共视角重算一遍。本书没有多主体实验，也不打算假装有。</p>
 <div class="box box-ledger"><b>本章记号（只在本章有效）</b>　Z：断供后单价 ÷ 断前单价；活跃时间：所有调用自身耗时之和（85.1 小时），不用墙钟跨度；三本账：价格（token 单价）、时间（秒）、缓存（token 复用）。级：<b>A（本机日志，单用户单年）</b>。</div>
 <h3 id="sec13-1">13.1　一次超时，三张纸</h3>
-<p>十月某天下午，一次调用超时。重试，两秒后回来。如果只看账单，这件事没有发生：断供后重发的单价与断前几乎一样（中位 1.01）——因为上下文还在缓存里，没有重新计价。如果看时钟，这件事发生了：两秒。如果看缓存，这件事也没发生：前缀还在，一个 token 都没丢。</p>
-
+<p class="lead">十月某天下午，一次调用超时。重试，两秒后回来。</p>
+<p>如果只看账单，这件事没有发生：断供后重发的单价与断前几乎一样（中位 1.01）——因为上下文还在缓存里，没有重新计价。如果看时钟，这件事发生了：两秒。如果看缓存，这件事也没发生：前缀还在，一个 token 都没丢。</p>
 
 
 <p>一年下来，这种事发生了 <b>317 次</b>。三张纸各自累出一个数，三个数彼此不认识。</p>
@@ -5173,7 +5173,7 @@ cache_lost    0            restore_calls 0</code></pre>
 <h2 class="chapter">第14章　转移：省下来的那部分，记在谁的账上</h2>
 <details class="audit" data-ch="13"><summary>审问第13章：带走什么 · 怎么推翻</summary><div class="abody"><div class="ar"><b>带走</b><p>不共账不是因为懒，是每本账只记自己单位里的事。</p></div><div class="ar"><b>封顶</b><p>C</p></div><div class="ar"><b>动手</b><p>本章主张 一次断供，价格账记 1.01（几乎等于没记），时间账记 8.90%，缓存账记 0/300。</p></div><button class="acopy" data-ch="13">复制这一章的对账指令</button></div></details><div id="ch14"><div class="epi"><p>利在势居，不在力耕也。——《盐铁论·通有》</p></div>
 <div class="box box-question"><b>主提问框</b>　系统在一本账上省下来的，去哪了？</div>
-<p>有没有哪一笔，是真的消失了？</p>
+<p class="lead">有没有哪一笔，是真的消失了？</p>
 <div class="box box-do"><b>本章主张</b>　转移不是搬运，是<b>归属</b>。</div>
 <p>三本账不通（上一章的 ρ = −0.06），成本就自动落在"记了它的那本账"上。三条通道，各有各的数：</p>
 <ul>
@@ -5416,8 +5416,8 @@ cache_lost    0            restore_calls 0</code></pre>
 <h2 class="chapter">第15章　跨格：两本账上都签名的人</h2>
 <details class="audit" data-ch="14"><summary>审问第14章：带走什么 · 怎么推翻</summary><div class="abody"><div class="ar"><b>带走</b><p>省下来的不会消失，只会记到别人的账上；而别人的账，通常不给你看。</p></div><div class="ar"><b>封顶</b><p>A</p></div><div class="ar"><b>动手</b><p>本章主张 转移不是搬运，是归属。</p></div><button class="acopy" data-ch="14">复制这一章的对账指令</button></div></details><div id="ch15"><div class="epi"><p>听称责以傅别。——《周礼·天官·小宰》</p></div>
 <div class="box box-question"><b>主提问框</b>　上一章说，成本转移是无声的。</div>
-<p>为什么没有机制、也没有一个角色，出来拦一下？本章主张。 因为拦截需要一个前提：有人同时站在两本账上。</p>
-
+<p class="lead">为什么没有机制、也没有一个角色，出来拦一下？</p>
+<p>本章主张。 因为拦截需要一个前提：有人同时站在两本账上。</p>
 <p>这个人，本书的账里数出来是 <b>0 个</b>。68 个会话，没有一次会话内跨供应商；300 条复原记录，没有一次跨供应商；44 个会话挤在同一个工作目录。</p>
 
 <p>放宽口径到"跨会话的变化"，有 <b>1 次</b>——那是第一个会话用了另一个版本，之后 67 个会话同模型。它是一次初始设定，不是迁移。</p>
@@ -6114,7 +6114,7 @@ min-cut ≡ 1   一个恒等式</code></pre>
 <h2 class="chapter">第18章　一条平的，一条斜的</h2>
 <details class="audit" data-ch="17"><summary>审问第17章：带走什么 · 怎么推翻</summary><div class="abody"><div class="ar"><b>带走</b><p>最省的维护不是不花钱，是把钱记在下一轮的账上——而写那一页的人，还没出现；就算出现了，他还得先有一条能读到"下一轮"的尺子（第 16 章：没有）。</p></div><div class="ar"><b>封顶</b><p>C</p></div><div class="ar"><b>动手</b><p>本章主张 三种省法，三种下一轮：</p></div><button class="acopy" data-ch="17">复制这一章的对账指令</button></div></details><div id="ch18"><div class="epi"><p>平，同高也。——《墨子·经上》</p></div>
 <div class="box box-question"><b>主提问框</b>　加固之后，图的瓶颈动了没有？</div>
-<p>如果动了，动的是哪一条线：是"平均多连了几条"，还是"最窄的那一处宽了一点"？</p>
+<p class="lead">如果动了，动的是哪一条线：是"平均多连了几条"，还是"最窄的那一处宽了一点"？</p>
 <div class="box box-do"><b>本章主张</b>　同一个失败节点，同样的预算，同样的二十四个回合，两种加固。一种把 λ₂ 按在原地（涨 0.15%），一种把它抬到五点九倍。两条都是单调的，没有拐点，也没有疲劳曲线的弯。</div>
 <p>所以这一部分要写两条斜率：一条平缓，一条陡直。差别不在形状。</p>
 <div class="box box-ledger"><b>本章记号（只在本章有效）</b>　m：跨块边数；n：节点数（本章恒为 240）；λ₂：Fiedler 值，图的代数连通度；λₙ：邻接矩阵最大特征值（第 20 章换成拉普拉斯的，两者差一倍，见 20.3 节）；4m/n：λ₂ 的上界；R = λₙ/λ₂：两个时标之比；W：跨块边的权之和；v₂：单位化的 Fiedler 向量；ε：块内节点在 v₂ 上的均方根差；γ：抓取率 = λ₂ ÷ 上界；δ = λ₃ − λ₂。级：<b>C（合成图）</b>。</div>
@@ -6790,7 +6790,7 @@ min-cut ≡ 1   一个恒等式</code></pre>
 <p>还有一层：按《区分的语言》自己的可见时长公式，参数轴上宽了 15% 的同时，<b>时间轴上窄了 14.5%</b>。同一件事的两面，不能只报一面。</p>
 <div class="box box-ledger"><b>本章记号（只在本章有效）</b>　α：解锁阈值（取 1，不失一般性）；β₁ = α/λₙ；β₂ = α/λ₂；W = β₂ − β₁：窗口宽度（差值口径）；R = β₂/β₁ = λₙ/λ₂：时标比（比值口径）；t_vis：可见时长。<b>本章的 λₙ、λ₂ 一律取拉普拉斯矩阵的谱</b>，取邻接谱的那一版见 20.3 节。级：<b>C（合成图）</b>。</div>
 <h3 id="sec20-1">20.1　千禧桥的那两天</h3>
-<p>2000 年 6 月 10 日，伦敦千禧桥开放。</p>
+<p class="lead">2000 年 6 月 10 日，伦敦千禧桥开放。</p>
 <p>第一天涌上桥的人数以万计。桥开始横向晃动。人们本能地调整脚步去平衡，脚步跟着桥的节奏走——<b>人把力加在了桥正在动的那一个方向上。</b> 两天之后桥关闭。2002 年 2 月重开。</p>
 <p>事后的分析（Dallard 等人 2001 年的报告，公开可查，B 级）指出，出问题的不是竖向刚度，是几条<b>横向</b>模态，频率在 0.5、0.95 与 1.3 赫兹附近。行人的横向步频大致落在这个范围里。当足够多的人以接近模态频率的节奏走，力与速度同相，等效阻尼变成负的：桥每晃一次，人补一点能量进去，幅度就长大一点，直到步频被桥"锁住"。</p>
 <p>修的时候没有把桥加硬。<b>加的是阻尼器。</b> 刚度没问题，是能量的收支不平衡。</p>
@@ -7902,7 +7902,7 @@ min-cut ≡ 1   一个恒等式</code></pre>
 <h2 class="chapter">第25章　指数律</h2>
 <details class="audit" data-ch="24"><summary>审问第24章：带走什么 · 怎么推翻</summary><div class="abody"><div class="ar"><b>带走</b><p>一条捷径改写几十对的路（平均 59 对，第一条的边际 73 对）；暗流的份额由骨架的绕行决定（根扛着七成六），不由人的品行决定。</p></div><div class="ar"><b>封顶</b><p>C</p></div><div class="ar"><b>动手</b><p>本章主张 只要 1% 的捷径，就有 23.9% 的流量改走暗路；到 6%，78.3%。</p></div><button class="acopy" data-ch="24">复制这一章的对账指令</button></div></details><div id="ch25"><div class="epi"><p>不积跬步，无以至千里；不积小流，无以成江海。——《荀子·劝学》</p></div>
 <div class="box box-question"><b>主提问框</b>　每多开一条捷径，能多接住多少？</div>
-<p>是线性的（一条接一条），还是越接越少？</p>
+<p class="lead">是线性的（一条接一条），还是越接越少？</p>
 <div class="box box-do"><b>本章主张</b>　越接越少。一条捷径平均只接住 <b>1/73</b> 的需求对；m 条捷径接住的份额，是</div>
 <div class="eq"><span class="body"><span class="mline"><math display="block"><mn>1</mn><mo>−</mo><msup><mi>e</mi><mo>−</mo><mi>κ</mi><mi>m</mi></msup><mo>,</mo><mi>κ</mi><mo>=</mo><mn>0.0137</mn></math></span></span><span class="num">(25.1)</span></div>
 <p>三点实测（20 / 60 / 120 条）落在曲线上，15 个点的平均绝对误差 5.3%。<b>这条曲线永远到不了 1</b>——所以暗流可以压到很小，压不到零。</p>
@@ -8623,7 +8623,7 @@ N(不值得) = √(200 / 0.0067) ≈ 173</code></pre>
 <h2 class="chapter">第27章　平方分母</h2>
 <details class="audit" data-ch="26"><summary>审问第26章：带走什么 · 怎么推翻</summary><div class="abody"><div class="ar"><b>带走</b><p>审计没有临界点，只有对角线；查了池子的多大比例，才拦住多大比例——分母一大，同样一百条就从九成掉到半成；而那个分母，下一章会证明它长得比人手快。</p></div><div class="ar"><b>封顶</b><p>C</p></div><div class="ar"><b>动手</b><p>本章主张 检出率不取决于你查了多少条，取决于你查了池子的多大比例：</p></div><button class="acopy" data-ch="26">复制这一章的对账指令</button></div></details><div id="ch27"><div class="epi"><p>吾生也有涯，而知也无涯。以有涯随无涯，殆已。——《庄子·养生主》</p></div>
 <div class="box box-question"><b>主提问框</b>　为什么越查越查不到？</div>
-<p>是人手不够，还是被查的人变狡猾了？</p>
+<p class="lead">是人手不够，还是被查的人变狡猾了？</p>
 <div class="box box-do"><b>本章主张</b>　都不是，是分母长得比人手快。潜在连线的数目按<b>平方</b>长（N²），审计预算按<b>一次方</b>长（N），于是覆盖率按 <b>1/N</b> 掉。规模翻一倍，覆盖率掉一半。</div>
 <div class="box box-ledger"><b>本章记号（只在本章有效）</b>　N：叶子数（第 26 章的 64）；P：潜在连线数（2,100 = 84 树边 + 2,016 叶对）；n：审计条数；覆盖率 = n/P；a：人均审计条数。级：<b>C（推算，基于第 26 章的实测曲线）</b>。</div>
 <h3 id="sec27-1">27.1　两个分母</h3>
@@ -11233,8 +11233,8 @@ early_modern 那 47 年之所以显得"差得少"，是因为三套系统的区�
 <h2 class="chapter">第38章　会师：k ≤ 2√c</h2>
 <details class="audit" data-ch="37"><summary>审问第37章：带走什么 · 怎么推翻</summary><div class="abody"><div class="ar"><b>带走</b><p>三处缺口，一处能测、一处三口径、一处没有尺子；分不清这三种，就会把"没做完"说成"做不到"，或者反过来。</p></div><div class="ar"><b>动手</b><p>本章主张 三处。本章把两处的形状量了出来，第三处量不动。</p></div><button class="acopy" data-ch="37">复制这一章的对账指令</button></div></details><div id="ch38"><div class="epi"><p>两刃相割，利钝乃知。——《论衡·案书》</p></div>
 <div class="box box-question"><b>主提问框</b>　一本书说：把世界切得越细越好，只要切细的收益盖过核对的成本。</div>
-<p>另一本书说：切到一定数目就切不动了，再接缝就断。两条判据碰在一起，会师在哪一点？</p>
-
+<p class="lead">另一本书说：切到一定数目就切不动了，再接缝就断。</p>
+<p>两条判据碰在一起，会师在哪一点？</p>
 <div class="box box-do"><b>本章主张</b>　会师在 <b>k ≤ 2√c</b>。</div>
 <p>左边是码的粗细，右边是单缝的容量。超过它，图自己会碎——<b>算出来的</b>。但这个"会师"有三层硬度，必须分开：</p>
 
@@ -11709,8 +11709,8 @@ c=36  → 2√c = 12：k = 12（1）、24（2）</code></pre>
 <h2 class="chapter">第39章　在哪里停</h2>
 <details class="audit" data-ch="38"><summary>审问第38章：带走什么 · 怎么推翻</summary><div class="abody"><div class="ar"><b>带走</b><p>两条判据会师在一个不等式上；不等式是硬的，它的右边（c）是软的，它的计数（K_island）还偏低——所以会师只是开始，不是结论。</p></div><div class="ar"><b>封顶</b><p>C</p></div><div class="ar"><b>动手</b><p>本章主张 会师在 k ≤ 2√c。</p></div><button class="acopy" data-ch="38">复制这一章的对账指令</button></div></details><div id="ch39"><div class="epi"><p>足之于地也践，虽践，恃其所不蹍而后善博也。——《庄子·徐无鬼》</p></div>
 <div class="box box-question"><b>主提问框</b>　这本书在哪里停？</div>
-<p>不是"还可以再写什么"，是<b>它凭什么停在这里</b>。本章主张。 停在三个地方：能测的测完了，测不动的写清楚了，不该测的让出去了。这一章不提新读数，只做五件事：还第 10 章欠的那句话、列两段表号并说明怎么读、把零分成三类对账、把两个 K 分开并交代底稿为什么不改列名、把七条边界与十八份勘误摆出来。</p>
-
+<p class="lead">不是"还可以再写什么"，是<b>它凭什么停在这里</b>。</p>
+<p>本章主张。 停在三个地方：能测的测完了，测不动的写清楚了，不该测的让出去了。这一章不提新读数，只做五件事：还第 10 章欠的那句话、列两段表号并说明怎么读、把零分成三类对账、把两个 K 分开并交代底稿为什么不改列名、把七条边界与十八份勘误摆出来。</p>
 
 <h3 id="sec39-1">39.1　一台机器搬到本地</h3>
 <p>第 10 章末尾留了一句：本地部署把价压到接近零——权重在自己手里，就没有"第一次"这个收费口。那句话后面跟着一个括号：<b>第 39 章会再提一次</b>。</p>
@@ -13520,111 +13520,4 @@ ta.select(); try{document.execCommand('copy'); done();}catch(err){}
 document.body.removeChild(ta);
 }
 });
-})();</script>
-<!-- flab: 公式推演（inject_formula_lab.py；幂等，勿手改） -->
-<div id="flab-btn" title="公式推演">∑ 公式推演</div>
-<div id="flab" hidden>
-  <div class="flab-box" role="dialog" aria-modal="true" aria-label="裂图公式推演">
-    <div class="flab-head">
-      <div><b>裂图 · 公式推演</b><span>拖动滑块；三张卡与正文 (3.1)、(38.2)、(38.12) 同一口径。</span></div>
-      <button id="flab-close" aria-label="关闭">×</button>
-    </div>
-    <div class="flab-grid">
-      <section class="flab-card">
-        <h4>1　负载：L = Vol / Cap</h4>
-        <label>Vol（实际往来）<input id="f-vol" type="range" min="10" max="1000" value="400"><output id="o-vol">400</output></label>
-        <label>Cap（能被计入）<input id="f-cap" type="range" min="10" max="1000" value="200"><output id="o-cap">200</output></label>
-        <div class="flab-out"><b id="o-L">2.00</b><span id="b-L">L &gt; 1：越过平均线</span></div>
-        <p>平均线 L = 1 只说明“平均而言已经超了”；首断看峰值线，见第 2 张卡。</p>
-      </section>
-      <section class="flab-card">
-        <h4>2　首断：k ≤ 2√c</h4>
-        <label>k（格数）<input id="f-k" type="range" min="1" max="120" value="40"><output id="o-k">40</output></label>
-        <label>c（单缝容量）<input id="f-c" type="range" min="1" max="100" value="25"><output id="o-c">25</output></label>
-        <div class="flab-out"><b id="o-th">10.0</b><span id="b-th">k / 2√c = 4.00</span></div>
-        <svg id="f-plot" viewBox="0 0 260 90" preserveAspectRatio="none" aria-label="K_island 随 k 变化">
-          <line x1="0" y1="45" x2="260" y2="45" stroke="#c9bda3" stroke-width="1" stroke-dasharray="4 4"/>
-          <polyline id="f-line" fill="none" stroke="#b8862f" stroke-width="2" points=""/>
-          <circle id="f-dot" r="3.5" fill="#1f3b57" cx="0" cy="45"/>
-        </svg>
-        <p>横轴 k，纵轴 K_island ≈ k/(2√c)；虚线 K=1。点过虚线，一块碎成多块。</p>
-      </section>
-      <section class="flab-card">
-        <h4>3　咬合：κ* = 2c / (d ln2)</h4>
-        <label>c（单缝容量）<input id="f-c2" type="range" min="1" max="100" value="25"><output id="o-c2">25</output></label>
-        <label>d（失真常数）<input id="f-d" type="range" min="10" max="200" value="83"><output id="o-d">0.083</output></label>
-        <label>κ = w/(T+λ)<input id="f-kap" type="range" min="1" max="1200" value="10"><output id="o-kap">10</output></label>
-        <div class="flab-out"><b id="o-ks">866</b><span id="b-ks">κ &lt; κ*：内点（粗码）</span></div>
-        <p>κ 越过 κ*，天花板才咬合：系统不经过渡，从内点直接落到角点，碎成 K_island 块。</p>
-      </section>
-    </div>
-  </div>
-</div>
-<style>
-#flab-btn{position:fixed;right:18px;bottom:18px;z-index:99998;background:#1f3b57;color:#fff;
-  border:0;border-radius:999px;padding:9px 15px;font:13px/1 "Noto Sans SC","Microsoft YaHei",sans-serif;
-  cursor:pointer;box-shadow:0 6px 18px rgba(31,59,87,.28)}
-#flab-btn:hover{background:#2f5677}
-#flab{position:fixed;inset:0;z-index:99999;background:rgba(20,22,26,.45);
-  display:flex;align-items:center;justify-content:center;padding:16px}
-#flab[hidden]{display:none}
-.flab-box{background:#fbfaf7;color:#1c1c1c;border:1px solid #e2dccd;border-radius:14px;
-  width:min(980px,100%);max-height:92vh;overflow:auto;padding:18px 20px 14px;
-  font:14px/1.65 "Noto Sans SC","Microsoft YaHei",sans-serif;box-shadow:0 18px 50px rgba(0,0,0,.25)}
-.flab-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;margin-bottom:12px}
-.flab-head b{font-size:17px;color:#1f3b57;display:block}
-.flab-head span{font-size:12px;color:#6b6255}
-#flab-close{border:1px solid #e2dccd;background:#fff;border-radius:8px;width:32px;height:32px;font-size:20px;cursor:pointer;color:#6b6255}
-.flab-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
-.flab-card{background:#fff;border:1px solid #e2dccd;border-radius:12px;padding:12px 14px}
-.flab-card h4{margin:0 0 8px;font-size:14px;color:#1f3b57}
-.flab-card label{display:grid;grid-template-columns:1fr 44px;gap:6px 8px;align-items:center;font-size:12px;color:#4a463d;margin:6px 0}
-.flab-card input[type=range]{grid-column:1/2;width:100%;accent-color:#b8862f}
-.flab-card output{grid-column:2/3;text-align:right;font-variant-numeric:tabular-nums;color:#1c1c1c}
-.flab-out{margin:10px 0 4px;padding:8px 10px;background:#faf8f3;border-left:3px solid #b8862f;border-radius:0 8px 8px 0}
-.flab-out b{font-size:22px;color:#1f3b57;display:block;font-family:"Times New Roman",serif}
-.flab-out span{font-size:12px;color:#6b6255}
-.flab-card p{margin:6px 0 0;font-size:11.5px;color:#8c8c8c;line-height:1.6}
-#f-plot{width:100%;height:70px;margin-top:8px;background:#faf8f3;border-radius:6px}
-</style>
-<script>
-(function(){
-  var by=function(id){return document.getElementById(id)};
-  function txt(id,v){var e=by(id);if(e)e.textContent=v}
-  function num(id){return parseFloat(by(id).value)}
-  function bind(id){var el=by('f-'+id); if(!el) return; el.addEventListener('input',function(){
-    var v=el.value; txt('o-'+id, id==='d'?(v/1000).toFixed(3):v); draw()})}
-  function draw(){
-    var vol=num('f-vol'), cap=num('f-cap');
-    var L=cap?vol/cap:0;
-    txt('o-L',L.toFixed(2));
-    txt('b-L',L>=1?'L ≥ 1：越过平均线':'L < 1：平均还没超');
-    var k=num('f-k'), c=num('f-c'), th=2*Math.sqrt(c);
-    txt('o-th',th.toFixed(1));
-    var K=k/th;
-    txt('b-th','k / 2√c = '+K.toFixed(2)+(K>1?'　→ 碎成 '+Math.ceil(K)+' 块':'　→ 仍是一块'));
-    // 曲线：K = k/(2√c)，横轴 k
-    var pts=[], maxK=6, W=260, H=90;
-    for(var x=1;x<=120;x++){var y=x/th; if(y>maxK) break; pts.push((x/120*W).toFixed(1)+','+(H-(y/maxK*H)).toFixed(1))}
-    by('f-line').setAttribute('points',pts.join(' '));
-    var yk=Math.min(K,maxK);
-    by('f-dot').setAttribute('cx',(k/120*W).toFixed(1));
-    by('f-dot').setAttribute('cy',(H-(yk/maxK*H)).toFixed(1));
-    var c2=num('f-c2'), d=num('f-d')/1000, kap=num('f-kap');
-    var ks=2*c2/(d*Math.LN2);
-    txt('o-ks',ks.toFixed(0));
-    txt('b-ks',kap<ks?'κ < κ*：内点（粗码）':'κ ≥ κ*：角点（裂图）');
-  }
-  ['vol','cap','k','c','c2','d','kap'].forEach(bind);
-  by('flab-btn').addEventListener('click',function(){by('flab').hidden=false;draw()});
-  by('flab-close').addEventListener('click',function(){by('flab').hidden=true});
-  by('flab').addEventListener('click',function(e){if(e.target===by('flab'))by('flab').hidden=true});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')by('flab').hidden=true});
-  txt('o-d','0.083');
-  draw();
-  if(location.hash==='#flab') by('flab').hidden=false;
-})();
-</script>
-<!-- /flab -->
-
-</body></html>
+})();</script></body></html>

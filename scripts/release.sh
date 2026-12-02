@@ -14,8 +14,8 @@ bash scripts/build.sh >/dev/null
 echo "== 刷新结构地图与阅读页 =="
 "$PY" ../_series/tools/make_atlas.py graph-fracture
 "$PY" ../_series/tools/make_reader.py graph-fracture
-cp interactive/graph-fracture-explorer.html assets/graph-fracture-explorer.html
-cp assets/graph-fracture-reader.html interactive/graph-fracture-reader.html
+# 旧页已停用（三合一）：cp interactive/graph-fracture-explorer.html assets/graph-fracture-explorer.html
+# 旧页已停用（三合一）：cp assets/graph-fracture-reader.html interactive/graph-fracture-reader.html
 "$PY" ../_series/tools/inject_formula_lab.py graph-fracture
 
 echo "== 组装 release/ =="

@@ -14,8 +14,7 @@
   output/book-ereader.html        -> graph-fracture-ereader.html
   output/markdown/                -> graph-fracture.md + graph-fracture-markdown/
   assets/svg/cover.svg            -> cover.svg
-  assets/<repo>-explorer.html     -> graph-fracture-explorer.html
-  assets/<repo>-reader.html        -> graph-fracture-reader.html
+  assets/<repo>-station.html      -> graph-fracture-station.html（三合一后唯一一张页）
   assets/charts|svg + 地图/阅读页  -> visuals -> graph-fracture-visuals.zip
   README.md                       -> release/README.md
   docs/RELEASE-NOTES.md           -> release/修订说明.md
@@ -52,8 +51,7 @@ MAIN = [
     (f"{SLUG}.md", OUT / "markdown" / "book.md"),
     (f"{SLUG}-markdown.zip", None),
     (f"{SLUG}-visuals.zip", None),
-    (f"{SLUG}-explorer.html", ROOT / "assets" / f"{SLUG}-explorer.html"),
-    (f"{SLUG}-reader.html", ROOT / "assets" / f"{SLUG}-reader.html"),
+    (f"{SLUG}-station.html", ROOT / "assets" / f"{SLUG}-station.html"),
     ("修订说明.md", ROOT / "docs" / "RELEASE-NOTES.md"),
     ("数据缺口清单.md", ROOT / "docs" / "DATA-GAPS.md"),
     ("欢迎补充数据.md", ROOT / "docs" / "REQUESTS.md"),
@@ -121,8 +119,11 @@ def main() -> int:
         shutil.copy2(p, vis / "charts" / p.name)
     for p in sorted((ROOT / "assets" / "svg").glob("*.svg")):
         shutil.copy2(p, vis / "svg" / p.name)
-    shutil.copy2(ROOT / "assets" / f"{SLUG}-explorer.html", vis / f"{SLUG}-explorer.html")
-    shutil.copy2(ROOT / "assets" / f"{SLUG}-reader.html", vis / f"{SLUG}-reader.html")
+    # 三合一后只有一张工作台页；旧的 explorer / reader 若存在也一并带上
+    for name in (f"{SLUG}-station.html", f"{SLUG}-explorer.html", f"{SLUG}-reader.html"):
+        src = ROOT / "assets" / name
+        if src.exists():
+            shutil.copy2(src, vis / name)
     zip_dir(vis, REL / f"{SLUG}-visuals.zip")
 
     # 2) 主文件（有来源的复制；无来源的必须已存在，不静默跳过）

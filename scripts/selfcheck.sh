@@ -3,7 +3,7 @@
 set -uo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
-PY="${PYTHON:-/mnt/d/0_Code/Iris Series/.venv/Scripts/python.exe}"
+PY="${PYTHON:-D:/0_Code/Iris Series/.venv/Scripts/python.exe}"
 export PYTHONIOENCODING=utf-8
 fail=0
 say() { printf '\n== %s\n' "$1"; }

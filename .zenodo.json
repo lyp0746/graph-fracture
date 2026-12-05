@@ -1,170 +1,281 @@
 {
-  "title": "裂图：切开之后，那道缝自己会怎样 / Graph Fracture: What the Seam Does After the Cut",
-  "description": "<p><b>中文摘要。</b>复杂系统的账天生两本：一本记实际发生的往来（Vol），一本记能被计入、能核对的部分（Cap）。差 Δ 不会消失，只会换出口：暗流、延迟、断裂、别人吞。把差换成比值 L = Vol/Cap，系统就能比较；把比值换成边界，就能问“它还撑得住吗”。本书给出三条边界：负载的平均线（L = 1）、断裂的峰值线（k = 2√c）、审计的覆盖率线（n/P）。三条线都不靠断言，靠可复算的表与可被否证的判断。八部分三十九章，沿一根层轴展开：舞台（两本账与一个比值）、个人（切、记、忘、出手、分身）、过缝的价（中断、迁移、囚禁、补丁落点）、群体（共账、转移、跨格、谁付账、维护）、演化（谱、窗口、两块性、级联、重连）、社会（暗流、抽样、巡审、池子、证据、可测）、文明（断代、模板、分辨率、词、边缘、多值）、边界（缺的三处、会师、停在哪）。四层不是阶梯，是一张有环的图：上行送参数，下行换可行集；第五部分不是第五层，是四层共用的运动方程。书里的读数都带分母：一次 2026 年的会话快照（68 个会话、30,694 次调用、$367.65）、一百三十三条真实网络、二百五十二条断代边界、十八对语言版本、十二万条词条的两年对照；另有四十五张图、一百零六张表（底稿 0—45＋印张 46—106）。每一章末尾列“本章否证线”，附录 F 收成总表；附录 D 记十八份勘误与五条撤回的读法；第 39 章把这本书自己放上桌，列出五种零与 232 条事实自审。结论强度不超过证据强度：A 官方可复现、B 稳定公开估计、C 稀疏·构造·思辨；C 级一律写成条件句。读者可以是做架构与组织设计的人、做审计与合规的人，也可以是读科学史与制度史的人。三条路互不依赖，见卷首路线图与书末阅读指南。</p>\n<p><b>核心主张。</b>两本账是公理：体积账 Vol 记实际发生的往来，割边账 Cap 记能被计入、能核对的部分；差 Δ = Vol − Cap 不会消失，只会换出口——暗流、延迟、断裂、别人吞。把差换成比值 <i>L</i> = Vol / Cap，系统就能比较。三条边界都不靠断言：负载的平均线 <i>L</i> = 1；首断的峰值线 <i>k</i> = 2√<i>c</i>，孤岛数 <i>K</i><sub>island</sub> ≈ <i>k</i> / (2√<i>c</i>)；审计的覆盖率线 <i>n</i> / <i>P</i>。与姊妹篇的会师写在量化版（<i>D</i> = <i>d</i> / <i>k</i><sup>2</sup>）：<i>κ</i>∗ = 2<i>c</i> / (<i>d</i> ln 2)；<i>c</i> = 25、<i>d</i> = 1/12 时 <i>κ</i>∗ = 866。低于 <i>κ</i>∗，连续侧的内点解统治、接缝有富余；高于 <i>κ</i>∗，天花板咬合，系统不经过渡，直接落到角点，碎成 <i>K</i><sub>island</sub> 块。</p>\n<p><b>结构。</b>八部分三十九章：一 舞台（1—3）两本账与一个比值；二 个人（4—8）格数、槽位、遗忘、手脚、极限；三 过缝的价（9—12）中断、迁移、囚禁、补丁落点；四 群体（13—17）共账、转移、跨格、谁付账、维护；五 演化（18—23）谱、不动点、窗口、两块性、级联、重连；六 社会（24—30）捷径、指数律、抽样、平方分母、知道与不知道、元审计、审计的边界；七 文明（31—36）断代、分期、长时段、翻译、边缘、语义；八 边界（37—39）三处缺口、会师、在哪里停。四层不是阶梯，是一张有环的图：上行送参数，下行换可行集；第五部分不是第五层，是四层共用的运动方程。附录 A 形式化与证明、B 数据与复现、C 协议与稳健性、D 可证伪登记簿、E 工具与清单、F 否证线总表；另有结论、证据矩阵、术语表、参考文献、阅读指南与本系列页。</p>\n<p><b>故事轨与读法。</b>第 1 章把五个人放在同一张桌上：李吉甫（元和二年呈《元和国计簿》）、帕乔利（1494 年复式记账）、斯密（1776 年分工）、韦伯（1922 年官僚制）、西蒙（1971 年注意力）。人、事、话都有出处；那场见面是虚构的（《故事新编》式）。两条轨：故事轨看处境，证据轨看凭什么；三条路线：诊断线（1→3→13→16→24→27→38）、推导线（2→3→18→38→37）、账本线（9→10→11→12→24→30→39）。卷首《怎么读这本书》给两条轨与三条路线，书末《阅读指南》给四条路与可跳过的章节。</p>\n<p><b>证据与可复现读数。</b>书里的定量材料都带快照日与等级：一次 2026 年的会话快照（68 个会话、30,694 次调用、$367.65；判断输出 24,310,435 token，占 0.206%；缓存读 11.74 亿 token，占 99.51%；冷启动单价 ÷ 稳态单价 18.52×；断供单价 ÷ 断前 1.01×；断供耗掉活跃时间 8.90%，其中 87.5% 在等超时）；133 个真实网络；六十部世界史的 252 条断代边界；18 对语言版本；12 万条词条的两年对照；61 个派生 CSV 与同名 <code>_readings.md</code>。派生读数在 <code>data/derived/</code>，由脚本生成、不手改；原始快照不入版本，登记在 <code>data/MANIFEST.tsv</code>。每章末尾列“本章否证线”，附录 F 收成总表；结论强度不超过证据强度：A 官方可复现、B 稳定公开估计、C 稀疏·构造·思辨，C 级一律写成条件句。</p>\n<p><b>本版（2026-11-30）。</b>第一，封面归队为系列浅色模板：大字书名＋金线、断口母题（四条在 x=520 处断开的横线＋一道竖缝），不放公式、不放口号。第二，卷首补齐题记、怎么读、五个人五张脸、术语与符号；书末补本系列页；附录 A—F 重新进入成书；自动索引 74 条。第三，显示公式统一为 MathML，章内按 (章.序) 编号（如 (3.1)、(38.10)），附录与卷首不编号。第四，阅读页与结构地图重出：三档阅读、39 张章末审问卡、附录台账 76 张表、∑ 公式推演（L = Vol / Cap、k ≤ 2√c、κ∗ = 2c/(d ln2)）。第五，修复十本 explorer 的表格行提取（老书无 <code>tbody</code>）。页数 802 → 728（A4），阅读版 1,031 页（B5），EPUB 113 条目，Markdown 61 件。</p>\n<p><b>诚实纪律。</b>第 39 章把这本书自己放上桌：列五种零（结构零、未测零、样本零、口径零、真零），十八份勘误，五条撤回的读法，八条未测，232 条事实自审。附录 D 是 append-only 登记簿；附录 F 是否证线总表。七份预注册协议在 <code>analysis/PROTOCOL-&lt;name&gt;.md</code>；没有预注册的读数只称读数。本书不主张新第一性，不主张人群参数、因果方向、全球普适或政策可操作性。</p>\n<p><b>边界。</b>四层与重整化流的关系是形式类比，不是定理；社会与文明两层是结构慢通、时刻开环。最薄的一层是“谁在选”：模型能说方向与位置，说不出“为什么是这个人、这一年”。<i>c</i> 仍是自由参数，只有 B/C 级代理；外部冲击只经接触面进来，时刻不可预测。</p>\n<p><b>交付包。</b>印刷版 PDF（A4，679 页，含封面与四级书签）、电子阅读版 PDF（B5，1,031 页）、EPUB 3（nav＋NCX，113 条目）、网页版 HTML（两版）、Markdown（单文件＋61 个分章文件）、分章 Markdown zip、可视化包（45 图＋54 SVG＋阅读页与结构地图）、封面 SVG、MANIFEST 与 SHA256SUMS。正文与图表 CC BY 4.0，代码 MIT。</p>\n<p><b>版本与系列。</b>2026-11-30；本版首次发布，版本 DOI 10.5281/zenodo.24681386；概念 DOI 10.5281/zenodo.24681385。系列为九本书＋十五篇工作论文＋一部合集，共用同一母题：复杂系统如何保持结构、如何变化、如何生成新结构。本书是系列之外的第十一册，与《粗码》为双子篇，互为背景；尚未并入合集，也不计入 <code>inventory.tsv</code> 的二十四件。</p>\n<p><b>Abstract.</b>Every complex system keeps two ledgers: Vol, what actually happened, and Cap, what can be counted and checked. Their difference does not vanish; it changes exit - dark flow, delay, fracture, or absorption by someone else. Divide the two and you get the seam load <i>L</i> = Vol / Cap. Three boundaries follow: the average line <i>L</i> = 1; the first-break line <i>k</i> = 2√<i>c</i> with <i>K</i><sub>island</sub> ≈ <i>k</i> / (2√<i>c</i>); the audit-coverage line <i>n</i> / <i>P</i>. The meeting point with the twin volume, under the quantified rate-distortion version, is <i>κ</i>∗ = 2<i>c</i> / (<i>d</i> ln 2); at <i>c</i> = 25 and <i>d</i> = 1/12, <i>κ</i>∗ = 866. Eight parts, thirty-nine chapters, 261,758 Chinese characters, 45 figures, 46 source-table numbers (0-45) plus 61 printed-table numbers (46-106), 728 A4 pages and 1,031 B5 pages.</p>\n<p><b>Central claim.</b>Two ledgers are axiomatic; the ratio <i>L</i> makes systems comparable; three boundaries are recomputable rather than asserted. The twin volume asks how finely a code cuts; this one asks what the seam does after the cut - how it loads, breaks, reroutes and is audited. Below <i>κ</i>∗ the continuous interior solution rules and the seam has spare capacity; above it the ceiling bites and the system falls to the corner, not in a smooth transition but into <i>K</i><sub>island</sub> islands.</p>\n<p><b>Structure.</b>Eight parts: I Stage (1-3); II Person (4-8); III The price of crossing (9-12); IV Group (13-17); V Evolution (18-23); VI Society (24-30); VII Civilisation (31-36); VIII Limits (37-39). The four layers are not a ladder but a graph with loops: upward, slow variables enter fast layers as parameters; downward, thresholds rewrite the feasible set. Part V is not a fifth layer but the shared equation of motion. Appendices A (formalisation and proofs), B (data and reproduction), C (protocols and robustness), D (falsification ledger), E (tools and checklists), F (refutation lines), plus conclusion, evidence matrix, glossary, references, reading guide and series page.</p>\n<p><b>Story track and reading paths.</b>Chapter 1 seats five people at one table: Li Jifu (the 807 <i>Yuanhe Register</i>), Pacioli (1494 double-entry), Smith (1776 division of labour), Weber (1922 bureaucracy) and Simon (1971 attention). Persons, events and words are sourced; the meeting is fiction. Two tracks: the story track shows the situation, the evidence track says why it should be believed. Three routes: diagnosis (1-3-13-16-24-27-38), derivation (2-3-18-38-37), ledger (9-10-11-12-24-30-39).</p>\n<p><b>Evidence and reproducible readings.</b>Quantitative material carries snapshot dates and grades: a 2026 session snapshot (68 sessions, 30,694 calls, $367.65; 24,310,435 output tokens, 0.206%; 11.74 billion cached tokens, 99.51%; cold/steady unit price 18.52x; outage/before 1.01x; outage takes 8.90% of active time, 87.5% of it waiting for timeouts); 133 real networks; 252 periodisation boundaries from sixty world histories; 18 language versions; 120,000 dictionary entries over two years; 61 derived CSVs with human-readable <code>_readings.md</code>. Derived readings live in <code>data/derived/</code> and are never hand-edited; raw snapshots are logged in <code>data/MANIFEST.tsv</code>. Every chapter ends with refutation lines; Appendix F collects them. Conclusion strength never exceeds evidence strength: A official/reproducible, B stable public estimate, C sparse, constructed or speculative; C claims are written as conditionals.</p>\n<p><b>This edition (2026-11-30).</b>First, the cover returns to the series template: large title with a gold rule, and a seam motif of four rules broken at x = 520 plus a vertical cut; no formula and no slogan on the cover. Second, the front matter adds epigraph, how-to-read, five faces and terms; a series page is added at the back; Appendices A-F return to the bound book; the automatic index has 74 terms. Third, display formulas are MathML with chapter-sequence numbers such as (3.1) and (38.10); appendices and front matter are unnumbered. Fourth, reader and structure map are rebuilt: three reading modes, 39 end-of-chapter interrogation cards, a 76-table ledger, and a formula lab for <i>L</i>, <i>k</i> ≤ 2√<i>c</i> and <i>κ</i>∗. Fifth, table-row extraction is fixed for the nine older books that lack <code>tbody</code>. Pages 802 to 728 (A4), 1,031 (B5), EPUB 113 entries, Markdown 61 files.</p>\n<p><b>Honest discipline.</b>Chapter 39 puts the book itself on the table: five kinds of zero (structural, untested, sample, definitional, true), eighteen errata, five retracted readings, eight untested items, 232 self-audited facts. Appendix D is an append-only register; Appendix F is the refutation table. Seven preregistration protocols are in <code>analysis/PROTOCOL-&lt;name&gt;.md</code>; readings without preregistration are called readings only. The book claims no new first principle, no population parameters, no causal direction, no global universality and no policy prescription.</p>\n<p><b>Boundaries.</b>The four layers are a formal analogy to renormalisation, not a theorem; the social and civilisational layers are structurally slow-coupled but open in timing. The weakest layer is the selector: the model gives direction and position, not the person or the year. <i>c</i> remains a free parameter with only B/C proxies; exogenous shocks enter only through interfaces and their timing is unpredictable.</p>\n<p><b>Package.</b>Print PDF (A4, 728 pages, cover and four-level bookmarks), e-reader PDF (B5, 1,031 pages), EPUB 3 (nav and NCX, 113 entries), web HTML (two layouts), Markdown (single file plus 61 chapter files), chapter Markdown zip, visuals package (45 figures, 54 SVGs, reader and structure map), cover SVG, MANIFEST and SHA256SUMS. Text and figures CC BY 4.0; code MIT.</p>\n<p><b>Version and series.</b>2026-11-30; first release of this volume; version DOI 10.5281/zenodo.24681386; concept DOI 10.5281/zenodo.24681385. The series contains nine books, fifteen working papers and one collection, sharing one motif: how complex systems keep structure, change, and generate new structure. This is the eleventh volume outside the registered twenty-four, a twin of <i>Coarse Codes</i>; it is not in the collection and does not count toward <code>inventory.tsv</code>.</p>",
-  "creators": [
-    {
-      "name": "李毅芃",
-      "affiliation": "独立研究者 / Independent Researcher"
-    }
-  ],
-  "keywords": [
-    "两本账",
-    "two ledgers",
-    "体积账",
-    "Vol",
-    "割边账",
-    "Cap",
-    "接缝",
-    "seam",
-    "接缝负载",
-    "load",
-    "单缝容量",
-    "capacity",
-    "首断线",
-    "first break",
-    "孤岛数",
-    "islands",
-    "代数连通度",
-    "spectral gap",
-    "审计覆盖率",
-    "audit coverage",
-    "暗流",
-    "dark flow",
-    "捷径",
-    "shortcut",
-    "级联",
-    "cascade",
-    "重连",
-    "rewiring",
-    "断代",
-    "periodisation",
-    "长时段",
-    "longue durée",
-    "翻译",
-    "translation",
-    "语义",
-    "semantics",
-    "复杂系统",
-    "complex systems",
-    "网络科学",
-    "network science",
-    "图论",
-    "graph theory",
-    "社会理论",
-    "social theory",
-    "组织与审计",
-    "organization and audit",
-    "证据分级",
-    "evidence grading",
-    "可证伪",
-    "falsifiability",
-    "可复现",
-    "reproducibility"
-  ],
-  "subjects": [
-    {
-      "term": "Complex Systems",
-      "scheme": "custom"
-    },
-    {
-      "term": "Network Science",
-      "scheme": "custom"
-    },
-    {
-      "term": "Graph Theory",
-      "scheme": "custom"
-    },
-    {
-      "term": "Spectral Graph Theory",
-      "scheme": "custom"
-    },
-    {
-      "term": "Social Theory",
-      "scheme": "custom"
-    },
-    {
-      "term": "Organization and Audit",
-      "scheme": "custom"
-    },
-    {
-      "term": "Scientific Methodology",
-      "scheme": "custom"
-    },
-    {
-      "term": "Evidence Grading",
-      "scheme": "custom"
-    },
-    {
-      "term": "Falsifiability",
-      "scheme": "custom"
-    },
-    {
-      "term": "Computational Social Science",
-      "scheme": "custom"
-    },
-    {
-      "term": "Information Theory",
-      "scheme": "custom"
-    },
-    {
-      "term": "Boundary Dynamics",
-      "scheme": "custom"
-    }
-  ],
-  "notes": "学术专著（双子篇之一）。2026-11-30；印刷版 679 页（A4），阅读版 1,031 页（B5）；8 部分 39 章；261,758 汉字；45 图；46 张底稿表（0—45）＋61 张印张表（46—106）；附录 A—F；18 份勘误、5 条撤回、8 条未测、232 条事实自审；结论强度不超过证据强度；未并入二十四件合集。",
-  "license": "CC-BY-4.0",
-  "upload_type": "publication",
-  "publication_type": "book",
-  "language": "zho",
-  "access_right": "open",
-  "publication_date": "2026-11-30",
-  "version": "2026-11-30",
-  "related_identifiers": [
-    {
-      "identifier": "https://github.com/lyp0746/graph-fracture",
-      "scheme": "url",
-      "relation": "isSupplementedBy"
-    },
-    {
-      "identifier": "https://github.com/lyp0746/series-workspace",
-      "scheme": "url",
-      "relation": "isPartOf"
-    },
-    {
-      "identifier": "10.5281/zenodo.24029909",
-      "scheme": "doi",
-      "relation": "isPartOf"
-    },
-    {
-      "identifier": "10.5281/zenodo.24029873",
-      "scheme": "doi",
-      "relation": "isPartOf"
-    },
-    {
-      "identifier": "10.5281/zenodo.24029812",
-      "scheme": "doi",
-      "relation": "isPartOf"
-    },
-    {
-      "identifier": "10.5281/zenodo.24030720",
-      "scheme": "doi",
-      "relation": "isPartOf"
-    },
-    {
-      "identifier": "10.5281/zenodo.24029980",
-      "scheme": "doi",
-      "relation": "isPartOf"
-    },
-    {
-      "identifier": "10.5281/zenodo.24030004",
-      "scheme": "doi",
-      "relation": "isPartOf"
-    },
-    {
-      "identifier": "10.5281/zenodo.24339909",
-      "scheme": "doi",
-      "relation": "references"
-    }
-  ],
-  "publisher": "独立出版 / Independently published"
+ "title": "裂图：切开之后，那道缝自己会怎样 / Graph Fracture: What the Seam Does After the Cut",
+ "description": "<p><b>中文摘要。</b>复杂系统的账天生两本：一本记实际发生的往来（Vol），一本记能被计入、能核对的部分（Cap）。差 Δ 不会消失，只会换出口：暗流、延迟、断裂、别人吞。把差换成比值 L = Vol/Cap，系统就能比较；把比值换成边界，就能问“它还撑得住吗”。本书给出三条边界：负载的平均线（L = 1）、断裂的峰值线（k = 2√c）、审计的覆盖率线（n/P）。三条线都不靠断言，靠可复算的表与可被否证的判断。八部分三十九章，沿一根层轴展开：舞台（两本账与一个比值）、个人（切、记、忘、出手、分身）、过缝的价（中断、迁移、囚禁、补丁落点）、群体（共账、转移、跨格、谁付账、维护）、演化（谱、窗口、两块性、级联、重连）、社会（暗流、抽样、巡审、池子、证据、可测）、文明（断代、模板、分辨率、词、边缘、多值）、边界（缺的三处、会师、停在哪）。四层不是阶梯，是一张有环的图：上行送参数，下行换可行集；第五部分不是第五层，是四层共用的运动方程。书里的读数都带分母：一次 2026 年的会话快照（68 个会话、30,694 次调用、$367.65）、一百三十三条真实网络、二百五十二条断代边界、十八对语言版本、十二万条词条的两年对照；另有四十五张图、一百零六张表（底稿 0—45＋印张 46—106）。每一章末尾列“本章否证线”，附录 F 收成总表；附录 D 记十八份勘误与五条撤回的读法；第 39 章把这本书自己放上桌，列出五种零与 232 条事实自审。结论强度不超过证据强度：A 官方可复现、B 稳定公开估计、C 稀疏·构造·思辨；C 级一律写成条件句。读者可以是做架构与组织设计的人、做审计与合规的人，也可以是读科学史与制度史的人。三条路互不依赖，见卷首路线图与书末阅读指南。</p>\n<p><b>核心主张。</b>两本账是公理：体积账 Vol 记实际发生的往来，割边账 Cap 记能被计入、能核对的部分；差 Δ = Vol − Cap 不会消失，只会换出口——暗流、延迟、断裂、别人吞。把差换成比值 <i>L</i> = Vol / Cap，系统就能比较。三条边界都不靠断言：负载的平均线 <i>L</i> = 1；首断的峰值线 <i>k</i> = 2√<i>c</i>，孤岛数 <i>K</i><sub>island</sub> ≈ <i>k</i> / (2√<i>c</i>)；审计的覆盖率线 <i>n</i> / <i>P</i>。与姊妹篇的会师写在量化版（<i>D</i> = <i>d</i> / <i>k</i><sup>2</sup>）：<i>κ</i>∗ = 2<i>c</i> / (<i>d</i> ln 2)；<i>c</i> = 25、<i>d</i> = 1/12 时 <i>κ</i>∗ = 866。低于 <i>κ</i>∗，连续侧的内点解统治、接缝有富余；高于 <i>κ</i>∗，天花板咬合，系统不经过渡，直接落到角点，碎成 <i>K</i><sub>island</sub> 块。</p>\n<p><b>结构。</b>八部分三十九章：一 舞台（1—3）两本账与一个比值；二 个人（4—8）格数、槽位、遗忘、手脚、极限；三 过缝的价（9—12）中断、迁移、囚禁、补丁落点；四 群体（13—17）共账、转移、跨格、谁付账、维护；五 演化（18—23）谱、不动点、窗口、两块性、级联、重连；六 社会（24—30）捷径、指数律、抽样、平方分母、知道与不知道、元审计、审计的边界；七 文明（31—36）断代、分期、长时段、翻译、边缘、语义；八 边界（37—39）三处缺口、会师、在哪里停。四层不是阶梯，是一张有环的图：上行送参数，下行换可行集；第五部分不是第五层，是四层共用的运动方程。附录 A 形式化与证明、B 数据与复现、C 协议与稳健性、D 可证伪登记簿、E 工具与清单、F 否证线总表；另有结论、证据矩阵、术语表、参考文献、阅读指南与本系列页。</p>\n<p><b>故事轨与读法。</b>第 1 章把五个人放在同一张桌上：李吉甫（元和二年呈《元和国计簿》）、帕乔利（1494 年复式记账）、斯密（1776 年分工）、韦伯（1922 年官僚制）、西蒙（1971 年注意力）。人、事、话都有出处；那场见面是虚构的（《故事新编》式）。两条轨：故事轨看处境，证据轨看凭什么；三条路线：诊断线（1→3→13→16→24→27→38）、推导线（2→3→18→38→37）、账本线（9→10→11→12→24→30→39）。卷首《怎么读这本书》给两条轨与三条路线，书末《阅读指南》给四条路与可跳过的章节。</p>\n<p><b>证据与可复现读数。</b>书里的定量材料都带快照日与等级：一次 2026 年的会话快照（68 个会话、30,694 次调用、$367.65；判断输出 24,310,435 token，占 0.206%；缓存读 11.74 亿 token，占 99.51%；冷启动单价 ÷ 稳态单价 18.52×；断供单价 ÷ 断前 1.01×；断供耗掉活跃时间 8.90%，其中 87.5% 在等超时）；133 个真实网络；六十部世界史的 252 条断代边界；18 对语言版本；12 万条词条的两年对照；61 个派生 CSV 与同名 <code>_readings.md</code>。派生读数在 <code>data/derived/</code>，由脚本生成、不手改；原始快照不入版本，登记在 <code>data/MANIFEST.tsv</code>。每章末尾列“本章否证线”，附录 F 收成总表；结论强度不超过证据强度：A 官方可复现、B 稳定公开估计、C 稀疏·构造·思辨，C 级一律写成条件句。</p>\n<p><b>本版（2026-11-30）。</b>第一，封面归队为系列浅色模板：大字书名＋金线、断口母题（四条在 x=520 处断开的横线＋一道竖缝），不放公式、不放口号。第二，卷首补齐题记、怎么读、五个人五张脸、术语与符号；书末补本系列页；附录 A—F 重新进入成书；自动索引 74 条。第三，显示公式统一为 MathML，章内按 (章.序) 编号（如 (3.1)、(38.10)），附录与卷首不编号。第四，阅读页与结构地图重出：三档阅读、39 张章末审问卡、附录台账 76 张表、∑ 公式推演（L = Vol / Cap、k ≤ 2√c、κ∗ = 2c/(d ln2)）。第五，修复十本 explorer 的表格行提取（老书无 <code>tbody</code>）。页数 802 → 728（A4），阅读版 1,031 页（B5），EPUB 113 条目，Markdown 61 件。</p>\n<p><b>诚实纪律。</b>第 39 章把这本书自己放上桌：列五种零（结构零、未测零、样本零、口径零、真零），十八份勘误，五条撤回的读法，八条未测，232 条事实自审。附录 D 是 append-only 登记簿；附录 F 是否证线总表。七份预注册协议在 <code>analysis/PROTOCOL-&lt;name&gt;.md</code>；没有预注册的读数只称读数。本书不主张新第一性，不主张人群参数、因果方向、全球普适或政策可操作性。</p>\n<p><b>边界。</b>四层与重整化流的关系是形式类比，不是定理；社会与文明两层是结构慢通、时刻开环。最薄的一层是“谁在选”：模型能说方向与位置，说不出“为什么是这个人、这一年”。<i>c</i> 仍是自由参数，只有 B/C 级代理；外部冲击只经接触面进来，时刻不可预测。</p>\n<p><b>交付包。</b>印刷版 PDF（A4，679 页，含封面与四级书签）、电子阅读版 PDF（B5，1,031 页）、EPUB 3（nav＋NCX，113 条目）、网页版 HTML（两版）、Markdown（单文件＋61 个分章文件）、分章 Markdown zip、可视化包（45 图＋54 SVG＋阅读页与结构地图）、封面 SVG、MANIFEST 与 SHA256SUMS。正文与图表 CC BY 4.0，代码 MIT。</p>\n<p><b>版本与系列。</b>2026-11-30；本版首次发布，版本 DOI 10.5281/zenodo.24681386；概念 DOI 10.5281/zenodo.24681385。系列为九本书＋十五篇工作论文＋一部合集，共用同一母题：复杂系统如何保持结构、如何变化、如何生成新结构。本书是系列之外的第十一册，与《粗码》为双子篇，互为背景；尚未并入合集，也不计入 <code>inventory.tsv</code> 的二十四件。</p>\n<p><b>Abstract.</b>Every complex system keeps two ledgers: Vol, what actually happened, and Cap, what can be counted and checked. Their difference does not vanish; it changes exit - dark flow, delay, fracture, or absorption by someone else. Divide the two and you get the seam load <i>L</i> = Vol / Cap. Three boundaries follow: the average line <i>L</i> = 1; the first-break line <i>k</i> = 2√<i>c</i> with <i>K</i><sub>island</sub> ≈ <i>k</i> / (2√<i>c</i>); the audit-coverage line <i>n</i> / <i>P</i>. The meeting point with the twin volume, under the quantified rate-distortion version, is <i>κ</i>∗ = 2<i>c</i> / (<i>d</i> ln 2); at <i>c</i> = 25 and <i>d</i> = 1/12, <i>κ</i>∗ = 866. Eight parts, thirty-nine chapters, 261,758 Chinese characters, 45 figures, 46 source-table numbers (0-45) plus 61 printed-table numbers (46-106), 728 A4 pages and 1,031 B5 pages.</p>\n<p><b>Central claim.</b>Two ledgers are axiomatic; the ratio <i>L</i> makes systems comparable; three boundaries are recomputable rather than asserted. The twin volume asks how finely a code cuts; this one asks what the seam does after the cut - how it loads, breaks, reroutes and is audited. Below <i>κ</i>∗ the continuous interior solution rules and the seam has spare capacity; above it the ceiling bites and the system falls to the corner, not in a smooth transition but into <i>K</i><sub>island</sub> islands.</p>\n<p><b>Structure.</b>Eight parts: I Stage (1-3); II Person (4-8); III The price of crossing (9-12); IV Group (13-17); V Evolution (18-23); VI Society (24-30); VII Civilisation (31-36); VIII Limits (37-39). The four layers are not a ladder but a graph with loops: upward, slow variables enter fast layers as parameters; downward, thresholds rewrite the feasible set. Part V is not a fifth layer but the shared equation of motion. Appendices A (formalisation and proofs), B (data and reproduction), C (protocols and robustness), D (falsification ledger), E (tools and checklists), F (refutation lines), plus conclusion, evidence matrix, glossary, references, reading guide and series page.</p>\n<p><b>Story track and reading paths.</b>Chapter 1 seats five people at one table: Li Jifu (the 807 <i>Yuanhe Register</i>), Pacioli (1494 double-entry), Smith (1776 division of labour), Weber (1922 bureaucracy) and Simon (1971 attention). Persons, events and words are sourced; the meeting is fiction. Two tracks: the story track shows the situation, the evidence track says why it should be believed. Three routes: diagnosis (1-3-13-16-24-27-38), derivation (2-3-18-38-37), ledger (9-10-11-12-24-30-39).</p>\n<p><b>Evidence and reproducible readings.</b>Quantitative material carries snapshot dates and grades: a 2026 session snapshot (68 sessions, 30,694 calls, $367.65; 24,310,435 output tokens, 0.206%; 11.74 billion cached tokens, 99.51%; cold/steady unit price 18.52x; outage/before 1.01x; outage takes 8.90% of active time, 87.5% of it waiting for timeouts); 133 real networks; 252 periodisation boundaries from sixty world histories; 18 language versions; 120,000 dictionary entries over two years; 61 derived CSVs with human-readable <code>_readings.md</code>. Derived readings live in <code>data/derived/</code> and are never hand-edited; raw snapshots are logged in <code>data/MANIFEST.tsv</code>. Every chapter ends with refutation lines; Appendix F collects them. Conclusion strength never exceeds evidence strength: A official/reproducible, B stable public estimate, C sparse, constructed or speculative; C claims are written as conditionals.</p>\n<p><b>This edition (2026-11-30).</b>First, the cover returns to the series template: large title with a gold rule, and a seam motif of four rules broken at x = 520 plus a vertical cut; no formula and no slogan on the cover. Second, the front matter adds epigraph, how-to-read, five faces and terms; a series page is added at the back; Appendices A-F return to the bound book; the automatic index has 74 terms. Third, display formulas are MathML with chapter-sequence numbers such as (3.1) and (38.10); appendices and front matter are unnumbered. Fourth, reader and structure map are rebuilt: three reading modes, 39 end-of-chapter interrogation cards, a 76-table ledger, and a formula lab for <i>L</i>, <i>k</i> ≤ 2√<i>c</i> and <i>κ</i>∗. Fifth, table-row extraction is fixed for the nine older books that lack <code>tbody</code>. Pages 802 to 728 (A4), 1,031 (B5), EPUB 113 entries, Markdown 61 files.</p>\n<p><b>Honest discipline.</b>Chapter 39 puts the book itself on the table: five kinds of zero (structural, untested, sample, definitional, true), eighteen errata, five retracted readings, eight untested items, 232 self-audited facts. Appendix D is an append-only register; Appendix F is the refutation table. Seven preregistration protocols are in <code>analysis/PROTOCOL-&lt;name&gt;.md</code>; readings without preregistration are called readings only. The book claims no new first principle, no population parameters, no causal direction, no global universality and no policy prescription.</p>\n<p><b>Boundaries.</b>The four layers are a formal analogy to renormalisation, not a theorem; the social and civilisational layers are structurally slow-coupled but open in timing. The weakest layer is the selector: the model gives direction and position, not the person or the year. <i>c</i> remains a free parameter with only B/C proxies; exogenous shocks enter only through interfaces and their timing is unpredictable.</p>\n<p><b>Package.</b>Print PDF (A4, 728 pages, cover and four-level bookmarks), e-reader PDF (B5, 1,031 pages), EPUB 3 (nav and NCX, 113 entries), web HTML (two layouts), Markdown (single file plus 61 chapter files), chapter Markdown zip, visuals package (45 figures, 54 SVGs, reader and structure map), cover SVG, MANIFEST and SHA256SUMS. Text and figures CC BY 4.0; code MIT.</p>\n<p><b>Version and series.</b>2026-11-30; first release of this volume; version DOI 10.5281/zenodo.24681386; concept DOI 10.5281/zenodo.24681385. The series contains nine books, fifteen working papers and one collection, sharing one motif: how complex systems keep structure, change, and generate new structure. This is the eleventh volume outside the registered twenty-four, a twin of <i>Coarse Codes</i>; it is not in the collection and does not count toward <code>inventory.tsv</code>.</p>",
+ "creators": [
+  {
+   "name": "李毅芃",
+   "affiliation": "独立研究者 / Independent Researcher"
+  }
+ ],
+ "keywords": [
+  "两本账",
+  "two ledgers",
+  "体积账",
+  "Vol",
+  "割边账",
+  "Cap",
+  "接缝",
+  "seam",
+  "接缝负载",
+  "load",
+  "单缝容量",
+  "capacity",
+  "首断线",
+  "first break",
+  "孤岛数",
+  "islands",
+  "代数连通度",
+  "spectral gap",
+  "审计覆盖率",
+  "audit coverage",
+  "暗流",
+  "dark flow",
+  "捷径",
+  "shortcut",
+  "级联",
+  "cascade",
+  "重连",
+  "rewiring",
+  "断代",
+  "periodisation",
+  "长时段",
+  "longue durée",
+  "翻译",
+  "translation",
+  "语义",
+  "semantics",
+  "复杂系统",
+  "complex systems",
+  "网络科学",
+  "network science",
+  "图论",
+  "graph theory",
+  "社会理论",
+  "social theory",
+  "组织与审计",
+  "organization and audit",
+  "证据分级",
+  "evidence grading",
+  "可证伪",
+  "falsifiability",
+  "可复现",
+  "reproducibility"
+ ],
+ "subjects": [
+  {
+   "term": "Complex Systems",
+   "scheme": "custom"
+  },
+  {
+   "term": "Network Science",
+   "scheme": "custom"
+  },
+  {
+   "term": "Graph Theory",
+   "scheme": "custom"
+  },
+  {
+   "term": "Spectral Graph Theory",
+   "scheme": "custom"
+  },
+  {
+   "term": "Social Theory",
+   "scheme": "custom"
+  },
+  {
+   "term": "Organization and Audit",
+   "scheme": "custom"
+  },
+  {
+   "term": "Scientific Methodology",
+   "scheme": "custom"
+  },
+  {
+   "term": "Evidence Grading",
+   "scheme": "custom"
+  },
+  {
+   "term": "Falsifiability",
+   "scheme": "custom"
+  },
+  {
+   "term": "Computational Social Science",
+   "scheme": "custom"
+  },
+  {
+   "term": "Information Theory",
+   "scheme": "custom"
+  },
+  {
+   "term": "Boundary Dynamics",
+   "scheme": "custom"
+  }
+ ],
+ "notes": "学术专著（双子篇，裂图）。印刷版 679 页，8 部分 39 章，附录 A–F、共 6 件。版本 2026-12-02。时间线：近未来情景（2026）；公开记录不可核的条目按 C 级读。",
+ "license": "CC-BY-4.0",
+ "upload_type": "publication",
+ "publication_type": "book",
+ "language": "zho",
+ "access_right": "open",
+ "publication_date": "2026-12-02",
+ "version": "2026-12-02",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/lyp0746/graph-fracture",
+   "relation": "isSupplementedBy",
+   "resource_type": "software",
+   "scheme": "url"
+  },
+  {
+   "identifier": "https://github.com/lyp0746/series-workspace",
+   "relation": "isPartOf",
+   "resource_type": "software",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.24739556",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24739681",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24739716",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24739795",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24739872",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740014",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740187",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740221",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740306",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740356",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740412",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740492",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740530",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740596",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740695",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740798",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740844",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740881",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740926",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740987",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24741024",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24741071",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24741100",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24741125",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  }
+ ],
+ "publisher": "独立出版 / Independently published"
 }

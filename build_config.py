@@ -19,7 +19,7 @@ BACK = [
     ('证据矩阵', 'back_matrix.html', 'matrix'),
     ('术语表', 'back_glossary.html', 'glossary'),
     ('附录 A\u3000形式化与证明', 'appendix_a.html', 'apxA'),
-    ('附录 B\u3000数据、脚本与复现指南', 'appendix_b.html', 'apxB'),
+    ('附录 B\u3000数据与复现', 'appendix_b.html', 'apxB'),
     ('附录 C\u3000协议与稳健性', 'appendix_c.html', 'apxC'),
     ('附录 D\u3000可证伪登记簿', 'appendix_d.html', 'apxD'),
     ('附录 E\u3000工具与清单', 'appendix_e.html', 'apxE'),

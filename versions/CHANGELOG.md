@@ -1,5 +1,9 @@
 ## 2026-12-04（晚）　交付链修到能跑：退休工具与单页工作台
 
+## 2026-12-06　结语与附录隔页
+
+- `BACK_TITLE` 改为与部分扉页同版式的隔页（`BACK MATTER` 小标 + 标题 + 金线），不再与上一部分小结同页。页 **680**（本版重建）。
+
 - `scripts/release.sh` 仍在调用 2026-11 退休的两个工具（`make_atlas.py` / `make_reader.py`），release 直接失败。改为 `make_station.py`（三合一工作台）+ `inject_formula_lab.py`。
 - `scripts/build_release.py` 清单里还挂着 `-explorer.html` / `-reader.html`；改为 `-station.html`（存在才带）。
 - 产物重建：印刷版 **679 页**／阅读版 959 页／EPUB／Markdown／release。

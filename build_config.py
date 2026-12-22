@@ -18,6 +18,7 @@ BACK = [
     ('结论', 'back_conclusion.html', 'conclusion'),
     ('证据矩阵', 'back_matrix.html', 'matrix'),
     ('术语表', 'back_glossary.html', 'glossary'),
+    ('主题索引', 'back_index.html', 'termindex'),
     ('附录 A\u3000形式化与证明', 'appendix_a.html', 'apxA'),
     ('附录 B\u3000数据与复现', 'appendix_b.html', 'apxB'),
     ('附录 C\u3000协议与稳健性', 'appendix_c.html', 'apxC'),
